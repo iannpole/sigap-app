@@ -1,5 +1,6 @@
 import 'reflect-metadata';
 import { DataSource } from 'typeorm';
+import pg from 'pg';
 import { entities } from '../entities';
 import { LokasiLayanan, BerandaSection, BerandaGambar } from '../entities';
 
@@ -35,6 +36,7 @@ export async function getDataSource(): Promise<DataSource> {
   const dataSource = new DataSource({
     type: 'postgres',
     url,
+    driver: pg,
     ssl: { rejectUnauthorized: false },
     entities,
     synchronize: false,
