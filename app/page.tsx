@@ -94,11 +94,11 @@ export default function Page() {
   }, [attempt, origin]);
 
   const kategoriPublik = useMemo(
-    () => kategori.filter((k) => ["kesehatan", "keamanan", "olahraga", "hiburan"].includes(k.namaKategori.toLowerCase())),
+    () => kategori.filter((k) => ["kesehatan", "keamanan", "keselamatan", "olahraga", "hiburan"].includes(k.namaKategori.toLowerCase())),
     [kategori]
   );
   const lokasiPublik = useMemo(
-    () => lokasi.filter((item) => ["kesehatan", "keamanan", "olahraga", "hiburan"].includes(item.kategori.toLowerCase())),
+    () => lokasi.filter((item) => ["kesehatan", "keamanan", "keselamatan", "olahraga", "hiburan"].includes(item.kategori.toLowerCase())),
     [lokasi]
   );
   const colors = useMemo(() => colorById(kategoriPublik), [kategoriPublik]);

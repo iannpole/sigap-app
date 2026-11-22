@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi fasilitas keselamatan brick</title>
+  <desc id="desc">Pos pemadam kebakaran hijau dengan truk pemadam bergaya balok susun.</desc>
+  <rect width="640" height="360" fill="#F2FAF3"/>
+  <circle cx="104" cy="70" r="32" fill="#F5C400"/>
+  <path d="M0 286h640v74H0z" fill="#D6ECD9"/>
+  <path d="M44 303h552v18H44z" fill="#1B7F37" opacity=".2"/>
+  <g stroke="#1B2433" stroke-width="6" stroke-linejoin="round">
+    <path d="M167 132h306v168H167z" fill="#FBFDFB"/>
+    <path d="M145 108h350v34H145z" fill="#1B7F37"/>
+    <path d="M176 92h34v16h-34zm64 0h34v16h-34zm64 0h34v16h-34zm64 0h34v16h-34zm64 0h34v16h-34z" fill="#38A45A"/>
+    <path d="M284 156h72v40h-72z" fill="#FFF"/>
+    <path d="M320 160c9 10 15 17 15 25a15 15 0 0 1-30 0c0-8 6-15 15-25z" fill="#1B7F37"/>
+    <path d="M200 212h56v56h-56zm184 0h56v56h-56z" fill="#BFE4C7"/>
+    <path d="M288 208h64v92h-64z" fill="#BFE4C7"/>
+    <path d="M288 238h64M288 267h64" fill="none" stroke="#1B7F37" stroke-width="5"/>
+    <path d="M69 258h124v42H69z" fill="#C8261E"/>
+    <path d="M93 234h64l36 24H69z" fill="#C8261E"/>
+    <path d="M105 243h44l21 15H95z" fill="#B9D7FF"/>
+    <path d="M109 267h53" fill="none" stroke="#F5C400" stroke-width="12"/>
+    <path d="M124 225h25v9h-25z" fill="#F5C400"/>
+    <circle cx="96" cy="302" r="15" fill="#1B2433"/>
+    <circle cx="171" cy="302" r="15" fill="#1B2433"/>
+    <path d="M521 207h26v93h-26z" fill="#8A5A35"/>
+    <path d="M489 214l45-78 45 78z" fill="#1B7F37"/>
+  </g>
+</svg>

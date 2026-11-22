@@ -78,6 +78,7 @@ export async function GET(req: NextRequest) {
   const bboxRaw = sp.get("bbox");
   const limitRaw = sp.get("limit");
   const cursorRaw = sp.get("cursor");
+  const pageRaw = sp.get("page");
   const urut = sp.get("urut");
 
   if (search && search.length > 100) return bad("q maksimal 100 karakter");
@@ -147,6 +148,13 @@ export async function GET(req: NextRequest) {
     if (urut === "jarak") return bad("cursor belum didukung bersama urut=jarak");
   }
 
+  let page: number | null = null;
+  if (pageRaw !== null) {
+    page = parseInt32(pageRaw);
+    if (page === null || page < 1) return bad("page harus integer minimal 1");
+    if (cursor !== null) return bad("page dan cursor tidak bisa digabung");
+  }
+
   try {
     const ds = await getDataSource();
     const qb = ds
@@ -182,10 +190,17 @@ export async function GET(req: NextRequest) {
       qb.orderBy("l.id", "ASC");
     }
 
-    qb.take(limit + 1);
+    let total: number | null = null;
+    if (page !== null) {
+      total = await qb.getCount();
+      qb.skip((page - 1) * limit).take(limit);
+    } else {
+      qb.take(limit + 1);
+    }
+
     const { entities, raw } = await qb.getRawAndEntities();
-    const page = entities.slice(0, limit);
-    const features = page.map((e, i) =>
+    const rows = entities.slice(0, limit);
+    const features = rows.map((e, i) =>
       toFeature(e, hasGeo ? Number(raw[i].jarak) : undefined)
     );
 
@@ -195,7 +210,11 @@ export async function GET(req: NextRequest) {
       metadata: {
         jumlah: features.length,
         limit,
-        nextCursor: entities.length > limit ? page[page.length - 1]?.id ?? null : null,
+        nextCursor:
+          page === null && entities.length > limit ? rows[rows.length - 1]?.id ?? null : null,
+        ...(total === null
+          ? {}
+          : { total, page, totalPages: Math.max(1, Math.ceil(total / limit)) }),
       },
     });
   } catch (err) {

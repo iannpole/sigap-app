@@ -7,6 +7,7 @@ import {
   Check,
   CheckCircle2,
   Compass,
+  Flame,
   HeartPulse,
   MapPin,
   Pencil,
@@ -842,7 +843,7 @@ export default function LokasiManager() {
       </header>
 
       {/* Kartu Ringkasan Filter Cepat */}
-      <section aria-label="Statistik Fasilitas" className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <section aria-label="Statistik Fasilitas" className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-5">
         <button
           type="button"
           onClick={() => {
@@ -898,6 +899,26 @@ export default function LokasiManager() {
             <Shield size={16} aria-hidden="true" />
           </div>
           <p className="mt-2 text-2xl font-extrabold text-[#1B2433]">{jumlahPerKategori.Keamanan || 0}</p>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => {
+            const kat = kategori.find((k) => k.namaKategori.toLowerCase() === 'keselamatan');
+            setFilterKategori(kat ? kat.id : '');
+            setHalaman(1);
+          }}
+          className={`rounded-2xl border p-4 text-left transition ${
+            filterKategori !== '' && kategori.find((k) => k.id === filterKategori)?.namaKategori.toLowerCase() === 'keselamatan'
+              ? 'border-[#1B7F37] bg-white shadow-sm ring-2 ring-[#1B7F37]'
+              : 'border-[#DFE5F1] bg-white hover:border-[#C3CADA]'
+          }`}
+        >
+          <div className="flex items-center justify-between text-[#1B7F37]">
+            <span className="text-xs font-bold">Keselamatan</span>
+            <Flame size={16} aria-hidden="true" />
+          </div>
+          <p className="mt-2 text-2xl font-extrabold text-[#1B2433]">{jumlahPerKategori.Keselamatan || 0}</p>
         </button>
 
         <button

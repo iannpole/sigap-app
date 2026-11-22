@@ -42,6 +42,12 @@ const GAMBAR: Record<IkonKey, React.ReactNode> = {
       <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z" />
     </>
   ),
+  keselamatan: (
+    <>
+      <path d="M12 3c3 3.5 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5.5 5-9z" />
+      <path d="M12 13c1.2 1.2 2 2.2 2 3.4a2 2 0 0 1-4 0c0-1.2.8-2.2 2-3.4z" />
+    </>
+  ),
   olahraga: (
     <>
       <circle cx="12" cy="12" r="8" />

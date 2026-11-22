@@ -12,13 +12,30 @@ import type { Kategori, Lokasi } from "@/lib/types";
 
 type Status = "loading" | "ready" | "error";
 
-const PUBLIK = ["kesehatan", "keamanan", "olahraga", "hiburan"];
+const PUBLIK = ["kesehatan", "keamanan", "keselamatan", "olahraga", "hiburan"];
+const PAGE_SIZE = 12;
+
+function halamanTampil(aktif: number, totalPages: number): (number | "…")[] {
+  if (totalPages <= 7) return Array.from({ length: totalPages }, (_, i) => i + 1);
+  const nomor = [...new Set([1, aktif - 1, aktif, aktif + 1, totalPages])]
+    .filter((n) => n >= 1 && n <= totalPages)
+    .sort((a, b) => a - b);
+  const hasil: (number | "…")[] = [];
+  nomor.forEach((n, i) => {
+    if (i > 0 && n - nomor[i - 1] > 1) hasil.push("…");
+    hasil.push(n);
+  });
+  return hasil;
+}
 
 export default function DaftarLayanan() {
   const [kategori, setKategori] = useState<Kategori[]>([]);
   const [items, setItems] = useState<Lokasi[]>([]);
-  const [cursor, setCursor] = useState<number | null>(null);
+  const [page, setPage] = useState(1);
+  const [total, setTotal] = useState(0);
+  const [totalPages, setTotalPages] = useState(1);
   const [status, setStatus] = useState<Status>("loading");
+  const atasRef = useRef<HTMLDivElement>(null);
   const daftarRef = useRef<HTMLUListElement>(null);
 
   useEffect(() => {
@@ -40,7 +57,6 @@ export default function DaftarLayanan() {
   const [query, setQuery] = useState("");
   const [debounced, setDebounced] = useState("");
   const [kategoriId, setKategoriId] = useState<number | null>(null);
-  const [loadingMore, setLoadingMore] = useState(false);
   const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
@@ -51,7 +67,15 @@ export default function DaftarLayanan() {
   useEffect(() => {
     const ac = new AbortController();
     fetchKategori(ac.signal)
-      .then((data) => setKategori(data.filter((k) => PUBLIK.includes(k.namaKategori.toLowerCase()))))
+      .then((data) => {
+        const publik = data.filter((k) => PUBLIK.includes(k.namaKategori.toLowerCase()));
+        setKategori(publik);
+        const diminta = new URLSearchParams(window.location.search).get("kategori");
+        const cocok = diminta
+          ? publik.find((k) => k.namaKategori.toLowerCase() === diminta.toLowerCase())
+          : undefined;
+        if (cocok) setKategoriId(cocok.id);
+      })
       .catch(() => {});
     return () => ac.abort();
   }, []);
@@ -59,10 +83,11 @@ export default function DaftarLayanan() {
   useEffect(() => {
     const ac = new AbortController();
     setStatus("loading");
-    fetchLokasiPage({ q: debounced, kategori: kategoriId, limit: 12 }, ac.signal)
-      .then((page) => {
-        setItems(page.items);
-        setCursor(page.nextCursor);
+    fetchLokasiPage({ q: debounced, kategori: kategoriId, page, limit: PAGE_SIZE }, ac.signal)
+      .then((result) => {
+        setItems(result.items);
+        setTotal(result.total);
+        setTotalPages(result.totalPages);
         setErrorMsg("");
         setStatus("ready");
       })
@@ -72,33 +97,35 @@ export default function DaftarLayanan() {
         setStatus("error");
       });
     return () => ac.abort();
-  }, [debounced, kategoriId, attempt]);
+  }, [debounced, kategoriId, page, attempt]);
 
   const colors = useMemo(() => colorById(kategori), [kategori]);
 
-  const loadMore = async () => {
-    if (cursor === null) return;
-    setLoadingMore(true);
-    try {
-      const page = await fetchLokasiPage({ q: debounced, kategori: kategoriId, cursor, limit: 12 });
-      setItems((prev) => [...prev, ...page.items]);
-      setCursor(page.nextCursor);
-    } catch (err) {
-      setErrorMsg(err instanceof Error ? err.message : "Halaman berikutnya gagal dimuat.");
-    } finally {
-      setLoadingMore(false);
-    }
+  const gantiHalaman = (berikut: number) => {
+    const target = Math.min(Math.max(berikut, 1), totalPages);
+    if (target === page) return;
+    setPage(target);
+    atasRef.current?.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start",
+    });
   };
 
+  const mulai = (page - 1) * PAGE_SIZE + 1;
+  const akhir = mulai + items.length - 1;
+
   return (
-    <div className="space-y-6">
+    <div ref={atasRef} style={{ scrollMarginTop: 88 }} className="space-y-6">
       <div className="flex flex-col gap-3 sm:flex-row">
         <label className="flex min-h-14 flex-1 items-center gap-3 rounded-2xl bg-[var(--panel)] px-5 shadow-soft focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#1F5FD1]">
           <Search size={20} className="shrink-0 text-brand" aria-hidden="true" />
           <span className="sr-only">Cari nama atau alamat layanan</span>
           <input
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => {
+              setQuery(event.target.value);
+              setPage(1);
+            }}
             placeholder="Cari nama atau alamat layanan"
             maxLength={100}
             className="w-full bg-transparent py-4 text-[15px] text-[var(--tinta)] outline-none placeholder:text-[var(--abu)]"
@@ -108,7 +135,10 @@ export default function DaftarLayanan() {
           <span className="shrink-0 text-xs font-bold text-[var(--abu)]">Kategori</span>
           <select
             value={kategoriId ?? ""}
-            onChange={(event) => setKategoriId(event.target.value ? Number(event.target.value) : null)}
+            onChange={(event) => {
+              setKategoriId(event.target.value ? Number(event.target.value) : null);
+              setPage(1);
+            }}
             className="min-h-14 bg-transparent pr-2 text-sm font-bold text-[var(--tinta)] outline-none"
           >
             <option value="">Semua</option>
@@ -138,7 +168,8 @@ export default function DaftarLayanan() {
       {status === "ready" && items.length > 0 && (
         <>
           <p className="text-sm text-[var(--abu)]" aria-live="polite">
-            <span className="font-bold text-[var(--tinta)]">{items.length}</span> layanan ditampilkan.
+            Menampilkan <span className="font-bold text-[var(--tinta)]">{mulai}–{akhir}</span> dari{" "}
+            <span className="font-bold text-[var(--tinta)]">{total}</span> layanan.
           </p>
           <ul ref={daftarRef} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {items.map((item) => (
@@ -169,18 +200,49 @@ export default function DaftarLayanan() {
               </li>
             ))}
           </ul>
+          {totalPages > 1 && (
+            <nav aria-label="Navigasi halaman" className="flex flex-wrap items-center justify-center gap-2">
+              <button
+                type="button"
+                onClick={() => gantiHalaman(page - 1)}
+                disabled={page === 1}
+                className="min-h-11 rounded-lg border border-black/10 bg-[var(--panel)] px-4 text-sm font-bold text-[var(--tinta)] hover:bg-[var(--mist)] disabled:opacity-40"
+              >
+                Sebelumnya
+              </button>
+              {halamanTampil(page, totalPages).map((nomor, index) =>
+                nomor === "…" ? (
+                  <span key={`jeda-${index}`} className="px-1 text-[var(--abu)]" aria-hidden="true">
+                    …
+                  </span>
+                ) : (
+                  <button
+                    key={nomor}
+                    type="button"
+                    onClick={() => gantiHalaman(nomor)}
+                    aria-current={nomor === page ? "page" : undefined}
+                    aria-label={`Halaman ${nomor}`}
+                    className={`grid h-11 w-11 place-items-center rounded-lg text-sm font-bold ${
+                      nomor === page
+                        ? "bg-brand text-white"
+                        : "border border-black/10 bg-[var(--panel)] text-[var(--tinta)] hover:bg-[var(--mist)]"
+                    }`}
+                  >
+                    {nomor}
+                  </button>
+                )
+              )}
+              <button
+                type="button"
+                onClick={() => gantiHalaman(page + 1)}
+                disabled={page === totalPages}
+                className="min-h-11 rounded-lg border border-black/10 bg-[var(--panel)] px-4 text-sm font-bold text-[var(--tinta)] hover:bg-[var(--mist)] disabled:opacity-40"
+              >
+                Berikutnya
+              </button>
+            </nav>
+          )}
         </>
-      )}
-
-      {cursor !== null && (
-        <button
-          type="button"
-          onClick={loadMore}
-          disabled={loadingMore}
-          className="min-h-11 rounded-lg border border-black/10 bg-[var(--panel)] px-5 py-2 text-sm font-bold text-[var(--tinta)] disabled:opacity-60"
-        >
-          {loadingMore ? "Memuat…" : "Muat lebih banyak"}
-        </button>
       )}
 
       {errorMsg && status === "ready" && <p role="alert" className="text-sm text-[#C8261E]">{errorMsg}</p>}

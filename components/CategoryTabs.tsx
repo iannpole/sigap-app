@@ -19,7 +19,7 @@ const chip = (on: boolean) =>
 
 const ikonKategori = (nama: string) => {
   const key = nama.toLowerCase();
-  return ["kesehatan", "keamanan", "olahraga", "hiburan"].includes(key) ? key : "kategori";
+  return ["kesehatan", "keamanan", "keselamatan", "olahraga", "hiburan"].includes(key) ? key : "kategori";
 };
 
 export default function CategoryTabs({ kategori, colors, filter, counts, onKategori, onSub }: Props) {

@@ -37,6 +37,7 @@ const LABEL_SOSIAL: Record<string, string> = {
 const kategori = [
   { label: "Kesehatan", warna: "#C8261E" },
   { label: "Keamanan", warna: "#1F5FD1" },
+  { label: "Keselamatan", warna: "#1B7F37" },
   { label: "Hiburan", warna: "#F5C400" },
 ];
 
@@ -64,6 +65,7 @@ export default function Footer() {
           <span className="h-5 w-5 rotate-[-8deg] rounded-sm border-2 border-[#070A18] bg-[#C8261E] shadow-[2px_2px_0_#070A18]" />
           <span className="h-5 w-5 rotate-[6deg] rounded-sm border-2 border-[#070A18] bg-[#1F5FD1] shadow-[2px_2px_0_#070A18]" />
           <span className="h-5 w-5 rotate-[-4deg] rounded-sm border-2 border-[#070A18] bg-[#F5C400] shadow-[2px_2px_0_#070A18]" />
+          <span className="h-5 w-5 rotate-[3deg] rounded-sm border-2 border-[#070A18] bg-[#1B7F37] shadow-[2px_2px_0_#070A18]" />
         </div>
         <div className="isolate relative grid gap-10 border-b border-white/15 pb-12 sm:grid-cols-2 lg:grid-cols-[1.25fr_0.8fr_0.8fr_1fr] lg:gap-14">
           <Image

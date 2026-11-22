@@ -12,6 +12,7 @@ interface Props {
 const ASET: Record<string, string> = {
   kesehatan: "/facilities/kesehatan-brick.svg",
   keamanan: "/facilities/keamanan-brick.svg",
+  keselamatan: "/facilities/keselamatan-brick.svg",
   olahraga: "/facilities/olahraga-brick.svg",
   hiburan: "/facilities/hiburan-brick.svg",
 };

@@ -107,6 +107,9 @@ export async function fetchLokasi(
 export interface LokasiPage {
   items: Lokasi[];
   nextCursor: number | null;
+  total: number;
+  page: number;
+  totalPages: number;
 }
 
 export async function fetchLokasiPage(
@@ -115,20 +118,29 @@ export async function fetchLokasiPage(
     kategori?: number | null;
     subkategori?: number | null;
     cursor?: number | null;
+    page?: number | null;
     limit?: number;
   },
   signal?: AbortSignal
 ): Promise<LokasiPage> {
-  const sp = new URLSearchParams({ limit: String(params.limit ?? 12) });
+  const limit = params.limit ?? 12;
+  const sp = new URLSearchParams({ limit: String(limit) });
   if (params.q) sp.set("q", params.q);
   if (params.kategori != null) sp.set("kategori", String(params.kategori));
   if (params.subkategori != null) sp.set("subkategori", String(params.subkategori));
   if (params.cursor != null) sp.set("cursor", String(params.cursor));
+  if (params.page != null) sp.set("page", String(params.page));
 
   const body = await getJson(`/api/lokasi?${sp}`, signal);
   const items = parseLokasi(body);
   const meta = isObj(body) && isObj(body.metadata) ? body.metadata : null;
   const nextCursor =
     meta && typeof meta.nextCursor === "number" && Number.isSafeInteger(meta.nextCursor) ? meta.nextCursor : null;
-  return { items, nextCursor };
+  const total = meta && typeof meta.total === "number" ? meta.total : items.length;
+  const page = meta && typeof meta.page === "number" ? meta.page : params.page ?? 1;
+  const totalPages =
+    meta && typeof meta.totalPages === "number"
+      ? meta.totalPages
+      : Math.max(1, Math.ceil(total / limit));
+  return { items, nextCursor, total, page, totalPages };
 }

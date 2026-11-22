@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, Building, Compass, ExternalLink, HeartPulse, MapPin, Plus, Shield } from 'lucide-react';
+import { ArrowRight, Building, Compass, ExternalLink, Flame, HeartPulse, MapPin, Plus, Shield } from 'lucide-react';
 import { getDataSource } from '@/lib/data-source';
 import { Kategori, LokasiLayanan } from '@/entities';
 
@@ -79,7 +79,7 @@ export default async function DashboardPage() {
       ) : (
         <>
           {/* Stat Cards */}
-          <section aria-label="Statistik Fasilitas" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <section aria-label="Statistik Fasilitas" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             <div className="rounded-2xl border border-[#DFE5F1] bg-white p-5 shadow-sm">
               <div className="flex items-center justify-between text-[#5A6478]">
                 <p className="text-xs font-bold uppercase tracking-wider">Total Fasilitas</p>
@@ -111,6 +111,17 @@ export default async function DashboardPage() {
               </div>
               <p className="mt-3 text-3xl font-extrabold text-[#1B2433]">{getJumlah('Keamanan')}</p>
               <p className="mt-1 text-[11px] text-[#5A6478]">Polres, Polsek, dan Pos Polisi</p>
+            </div>
+
+            <div className="rounded-2xl border border-[#DFE5F1] bg-white p-5 shadow-sm">
+              <div className="flex items-center justify-between text-[#1B7F37]">
+                <p className="text-xs font-bold uppercase tracking-wider">Keselamatan</p>
+                <div className="grid h-8 w-8 place-items-center rounded-lg bg-[#DCF3E3] text-[#1B7F37]">
+                  <Flame size={16} aria-hidden="true" />
+                </div>
+              </div>
+              <p className="mt-3 text-3xl font-extrabold text-[#1B2433]">{getJumlah('Keselamatan')}</p>
+              <p className="mt-1 text-[11px] text-[#5A6478]">Damkar dan layanan keselamatan</p>
             </div>
 
             <div className="rounded-2xl border border-[#DFE5F1] bg-white p-5 shadow-sm">
@@ -149,6 +160,8 @@ export default async function DashboardPage() {
                           ? 'bg-[#DDF5EA] text-[#005144]'
                           : f.subKategori.kategori.namaKategori.toLowerCase() === 'keamanan'
                           ? 'bg-[#EFF4FF] text-[#1F5FD1]'
+                          : f.subKategori.kategori.namaKategori.toLowerCase() === 'keselamatan'
+                          ? 'bg-[#DCF3E3] text-[#14672C]'
                           : 'bg-[#FFF3D6] text-[#8C6D00]'
                       }`}
                     >

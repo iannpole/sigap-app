@@ -24,6 +24,7 @@ const IKON_LABEL: Record<string, string> = {
   '3d': 'Mode 3D',
   kesehatan: 'Kesehatan',
   keamanan: 'Keamanan',
+  keselamatan: 'Keselamatan',
   olahraga: 'Olahraga',
   info: 'Info',
 };

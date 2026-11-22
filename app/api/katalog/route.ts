@@ -9,7 +9,8 @@ export const dynamic = "force-dynamic";
 
 const KOLOM: { kunci: string; kategori: string[] }[] = [
   { kunci: "kesehatan", kategori: ["kesehatan"] },
-  { kunci: "keselamatan", kategori: ["keselamatan", "keamanan"] },
+  { kunci: "keamanan", kategori: ["keamanan"] },
+  { kunci: "keselamatan", kategori: ["keselamatan"] },
   { kunci: "hiburan", kategori: ["hiburan", "olahraga"] },
 ];
 

@@ -7,7 +7,8 @@ import type { Kategori } from "@/lib/types";
 
 const KOLOM = [
   { nama: "Kesehatan", warna: "#C8261E", cocok: ["kesehatan"] },
-  { nama: "Keselamatan", warna: "#1F5FD1", cocok: ["keselamatan", "keamanan"] },
+  { nama: "Keamanan", warna: "#1F5FD1", cocok: ["keamanan"] },
+  { nama: "Keselamatan", warna: "#1B7F37", cocok: ["keselamatan"] },
   { nama: "Hiburan", warna: "#F5C400", cocok: ["hiburan", "olahraga"] },
 ];
 
@@ -32,7 +33,7 @@ export default function KatalogData() {
         <div>
           <h2 id="judul-katalog" className="text-lg font-extrabold text-[var(--tinta)]">Katalog data fasilitas</h2>
           <p className="mt-1 text-sm text-[var(--abu)]">
-            {total} fasilitas terdaftar, dalam format GeoJSON dengan tiga kolom kategori.
+            {total} fasilitas terdaftar, dalam format GeoJSON dengan {KOLOM.length} kolom kategori.
           </p>
         </div>
         <a
@@ -44,7 +45,7 @@ export default function KatalogData() {
         </a>
       </div>
 
-      <dl className="mt-6 grid gap-4 sm:grid-cols-3">
+      <dl className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {KOLOM.map((k) => (
           <div key={k.nama} className="rounded-xl border border-black/10 p-4">
             <dt className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--abu)]">

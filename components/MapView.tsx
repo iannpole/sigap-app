@@ -4,12 +4,11 @@ import "leaflet/dist/leaflet.css";
 import L from "leaflet";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Circle, GeoJSON, MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
+import { Circle, MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
 import { Check, Layers, LocateFixed, Maximize2, Minus, Plus } from "lucide-react";
 import FacilityVisual from "@/components/FacilityVisual";
 import TombolRute from "@/components/TombolRute";
 import { teksDiAtasKategori } from "@/lib/category-color";
-import { area } from "@/data/area";
 import type { LokasiView } from "@/lib/types";
 
 const BASES = {
@@ -200,7 +199,6 @@ function UserMarker({ user }: { user: Props["user"] }) {
 export default function MapView({ facilities, selectedId, onSelect, user, radiusKm, focus, onFullscreen, colors }: Props) {
   const [map, setMap] = useState<L.Map | null>(null);
   const [base, setBase] = useState<BaseKey>("standar");
-  const [showArea, setShowArea] = useState(true);
   const [showRadius, setShowRadius] = useState(true);
   const [menu, setMenu] = useState(false);
   const [gelap, setGelap] = useState(false);
@@ -218,7 +216,6 @@ export default function MapView({ facilities, selectedId, onSelect, user, radius
     <div className="relative h-full w-full">
       <MapContainer ref={setMap} center={[user.lat, user.lng]} zoom={14} zoomControl={false} className="h-full w-full">
         <TileLayer key={`${base}-${gelap}`} url={peta.url} attribution={peta.attr} />
-        {showArea && <GeoJSON data={area} style={{ color: "#005144", weight: 2, dashArray: "6 6", fillColor: "#005144", fillOpacity: 0.06 }} />}
         {showRadius && <Circle center={[user.lat, user.lng]} radius={radiusKm * 1000} pathOptions={{ color: "#005144", weight: 1.5, fillColor: "#005144", fillOpacity: 0.07 }} />}
         <UserMarker user={user} />
         {facilities.map((f) => <FacilityMarker key={f.id} f={f} selected={selectedId === f.id} onSelect={onSelect} color={colors[f.kategoriId] ?? "#005144"} user={user} />)}
@@ -229,7 +226,6 @@ export default function MapView({ facilities, selectedId, onSelect, user, radius
           <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--abu)]">Peta Dasar</p>
           {(Object.keys(BASES) as BaseKey[]).map((k) => <button type="button" key={k} onClick={() => setBase(k)} className="flex w-full items-center justify-between rounded-lg px-2 py-2 font-bold hover:bg-[var(--mist)]">{BASES[k].name}{base === k && <Check size={14} className="text-brand" />}</button>)}
           <p className="mb-2 mt-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--abu)]">Lapisan</p>
-          <label className="flex items-center justify-between rounded-lg px-2 py-2 font-bold">Batas Wilayah<input type="checkbox" checked={showArea} onChange={() => setShowArea((v) => !v)} /></label>
           <label className="flex items-center justify-between rounded-lg px-2 py-2 font-bold">Radius {radiusKm} km<input type="checkbox" checked={showRadius} onChange={() => setShowRadius((v) => !v)} /></label>
         </div>}
         <button type="button" aria-label="Pusatkan titik acuan" className={btn} onClick={() => map.flyTo([user.lat, user.lng], 15, { duration: 0.8 })}><LocateFixed size={18} /></button>

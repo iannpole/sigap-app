@@ -34,7 +34,6 @@ async function ambilLokasi(id: number) {
     .addSelect("ST_Distance(dekat.koordinat::geography, lokasi.koordinat::geography)", "jarak")
     .innerJoin("lokasi_layanans", "lokasi", "lokasi.id = :id", { id })
     .where("dekat.id <> :id", { id })
-    .andWhere("dk.namaKategori <> :tersembunyi", { tersembunyi: "Keselamatan" })
     .andWhere("ST_DWithin(dekat.koordinat::geography, lokasi.koordinat::geography, 1000)")
     .orderBy("jarak", "ASC").take(5).getRawAndEntities();
 

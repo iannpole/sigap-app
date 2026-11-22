@@ -16,6 +16,7 @@ type Status = "memuat" | "siap" | "gagal";
 const WARNA_IKON: Record<string, string> = {
   kesehatan: "bg-[#C8261E] text-white",
   keamanan: "bg-[#1F5FD1] text-white",
+  keselamatan: "bg-[#1B7F37] text-white",
   olahraga: "bg-[#1B7F37] text-white",
   hiburan: "bg-[#F5C400] text-ink",
   peta: "bg-[#F5C400] text-ink",

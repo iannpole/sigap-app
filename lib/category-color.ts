@@ -1,6 +1,7 @@
 const WARNA: Record<string, string> = {
   kesehatan: "#C8261E",
   keamanan: "#1F5FD1",
+  keselamatan: "#1B7F37",
   olahraga: "#1B7F37",
   hiburan: "#F5C400",
 };
@@ -21,6 +22,7 @@ export function warnaKategori(nama: string): string {
 const WARNA_GELAP: Record<string, string> = {
   kesehatan: "#FF8A82",
   keamanan: "#8FB4FF",
+  keselamatan: "#7BD69B",
   olahraga: "#7BD69B",
   hiburan: "#FFD84D",
 };

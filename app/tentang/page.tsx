@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Building2, Cross, Gamepad2, Map, MapPin, Shield, Siren, Waypoints } from "lucide-react";
+import { Building2, Cross, Flame, Gamepad2, Map, MapPin, Shield, Siren } from "lucide-react";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const layanan = [
   { nama: "Kesehatan", keterangan: "Rumah sakit dan fasilitas kesehatan", ikon: Cross, warna: "#C8261E", teks: "#FFFFFF" },
   { nama: "Keamanan", keterangan: "Kantor polisi dan layanan keamanan", ikon: Shield, warna: "#1F5FD1", teks: "#FFFFFF" },
-  { nama: "Olahraga", keterangan: "Fasilitas olahraga yang didukung sistem", ikon: Waypoints, warna: "#1B7F37", teks: "#FFFFFF" },
+  { nama: "Keselamatan", keterangan: "Markas dan pos pemadam kebakaran", ikon: Flame, warna: "#1B7F37", teks: "#FFFFFF" },
   { nama: "Hiburan", keterangan: "Taman dan tempat rekreasi", ikon: Gamepad2, warna: "#F5C400", teks: "#1B2433" },
 ];
 
