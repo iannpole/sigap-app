@@ -8,9 +8,9 @@ export const dynamic = 'force-dynamic';
 async function hitung() {
   try {
     const ds = await getDataSource();
-    const total = await ds.getRepository<LokasiLayanan>('LokasiLayanan').count();
+    const total = await ds.getRepository<LokasiLayanan>(LokasiLayanan).count();
     const perKategori = await ds
-      .getRepository<Kategori>('Kategori')
+      .getRepository<Kategori>(Kategori)
       .createQueryBuilder('k')
       .leftJoin('k.subKategori', 's')
       .leftJoin('s.lokasiLayanan', 'l')
@@ -20,13 +20,13 @@ async function hitung() {
       .getRawMany<{ nama: string; jumlah: string }>();
 
     const tanpaKoordinat = await ds
-      .getRepository<LokasiLayanan>('LokasiLayanan')
+      .getRepository<LokasiLayanan>(LokasiLayanan)
       .createQueryBuilder('l')
       .where('l.deskripsi IS NULL AND l.alamat IS NULL')
       .getCount();
 
     const terbaru = await ds
-      .getRepository<LokasiLayanan>('LokasiLayanan')
+      .getRepository<LokasiLayanan>(LokasiLayanan)
       .createQueryBuilder('l')
       .innerJoinAndSelect('l.subKategori', 's')
       .innerJoinAndSelect('s.kategori', 'k')

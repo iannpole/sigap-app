@@ -24,12 +24,12 @@ function parseId(value: string): number | null {
 
 async function ambilLokasi(id: number) {
   const ds = await getDataSource();
-  const lokasi = await ds.getRepository<LokasiLayanan>("LokasiLayanan").createQueryBuilder("l")
+  const lokasi = await ds.getRepository<LokasiLayanan>(LokasiLayanan).createQueryBuilder("l")
     .innerJoinAndSelect("l.subKategori", "s").innerJoinAndSelect("s.kategori", "k")
     .where("l.id = :id", { id }).getOne();
   if (!lokasi) return null;
 
-  const sekitar = await ds.getRepository<LokasiLayanan>("LokasiLayanan").createQueryBuilder("dekat")
+  const sekitar = await ds.getRepository<LokasiLayanan>(LokasiLayanan).createQueryBuilder("dekat")
     .innerJoinAndSelect("dekat.subKategori", "ds").innerJoinAndSelect("ds.kategori", "dk")
     .addSelect("ST_Distance(dekat.koordinat::geography, lokasi.koordinat::geography)", "jarak")
     .innerJoin("lokasi_layanans", "lokasi", "lokasi.id = :id", { id })

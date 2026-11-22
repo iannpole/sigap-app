@@ -158,7 +158,7 @@ export async function GET(req: NextRequest) {
   try {
     const ds = await getDataSource();
     const qb = ds
-      .getRepository<LokasiLayanan>("LokasiLayanan")
+      .getRepository<LokasiLayanan>(LokasiLayanan)
       .createQueryBuilder("l")
       .innerJoinAndSelect("l.subKategori", "s")
       .innerJoinAndSelect("s.kategori", "k");

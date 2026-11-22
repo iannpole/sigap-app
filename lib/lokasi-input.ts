@@ -175,13 +175,13 @@ export function parseLokasiBody(
 }
 
 export async function subKategoriExists(ds: DataSource, id: number) {
-  return ds.getRepository<SubKategori>("SubKategori").existsBy({ id });
+  return ds.getRepository<SubKategori>(SubKategori).existsBy({ id });
 }
 
 /** Ambil lokasi + relasi, kembalikan `properties` GeoJSON-nya (atau null). */
 export async function loadLokasiProps(ds: DataSource, id: number) {
   const l = await ds
-    .getRepository<LokasiLayanan>("LokasiLayanan")
+    .getRepository<LokasiLayanan>(LokasiLayanan)
     .createQueryBuilder("l")
     .innerJoinAndSelect("l.subKategori", "s")
     .innerJoinAndSelect("s.kategori", "k")

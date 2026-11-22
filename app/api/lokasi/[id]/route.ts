@@ -30,7 +30,7 @@ export async function PUT(req: Request, ctx: Ctx) {
     if (Object.keys(set).length === 0) return fail("Tidak ada field yang diubah", 400);
 
     const ds = await getDataSource();
-    const repo = ds.getRepository<LokasiLayanan>("LokasiLayanan");
+    const repo = ds.getRepository<LokasiLayanan>(LokasiLayanan);
     if (!(await repo.existsBy({ id }))) return fail("Lokasi tidak ditemukan", 404);
     if (rest.subKategoriId !== undefined && !(await subKategoriExists(ds, rest.subKategoriId))) {
       return fail("subKategoriId tidak ditemukan", 400);
@@ -53,7 +53,7 @@ export async function DELETE(req: Request, ctx: Ctx) {
     if (id === null) return fail("id harus integer valid", 400);
 
     const ds = await getDataSource();
-    const res = await ds.getRepository<LokasiLayanan>("LokasiLayanan").delete({ id });
+    const res = await ds.getRepository<LokasiLayanan>(LokasiLayanan).delete({ id });
     if (!res.affected) return fail("Lokasi tidak ditemukan", 404);
     return ok(null, "Lokasi dihapus");
   } catch (err) {
@@ -72,7 +72,7 @@ export async function GET(_req: NextRequest, ctx: { params: Promise<{ id: string
   try {
     const ds = await getDataSource();
     const lokasi = await ds
-      .getRepository<LokasiLayanan>("LokasiLayanan")
+      .getRepository<LokasiLayanan>(LokasiLayanan)
       .createQueryBuilder("l")
       .innerJoinAndSelect("l.subKategori", "s")
       .innerJoinAndSelect("s.kategori", "k")

@@ -18,7 +18,7 @@ export async function POST(req: Request) {
     if (nama.length > 50) return fail("namaKategori maksimal 50 karakter", 400);
 
     const ds = await getDataSource();
-    const repo = ds.getRepository<Kategori>("Kategori");
+    const repo = ds.getRepository<Kategori>(Kategori);
     if (await repo.existsBy({ namaKategori: nama })) {
       return fail("Kategori sudah ada", 409);
     }
@@ -39,7 +39,7 @@ export async function GET() {
   try {
     const ds = await getDataSource();
     const rows = await ds
-      .getRepository<Kategori>("Kategori")
+      .getRepository<Kategori>(Kategori)
       .createQueryBuilder("k")
       .leftJoin("k.subKategori", "s")
       .leftJoin("s.lokasiLayanan", "l")
