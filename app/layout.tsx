@@ -9,6 +9,10 @@ const font = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta" 
 export const metadata: Metadata = {
   title: "SIGAP Bogor",
   description: "Peta layanan kesehatan, keamanan, olahraga, dan hiburan di Bogor.",
+  icons: {
+    icon: [{ url: "/logo/logo-browser.png", type: "image/png" }],
+    apple: [{ url: "/logo/logo-browser.png", type: "image/png" }],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
