@@ -143,7 +143,7 @@ export default function Footer() {
       <div className="border-t border-white/15 bg-[#0B0E21]">
         <div className="mx-auto flex max-w-[1400px] flex-col gap-2 px-4 py-4 text-[11px] text-[#ABB5D3] md:flex-row md:items-center md:justify-between md:px-8">
           <p>{data?.hakCipta ?? "© 2026 SIGAP Bogor"}</p>
-          <p>SIGAP bukan layanan tanggap darurat. Data peta © <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C400]">OpenStreetMap contributors</a></p>
+          <p>SIGAP bukan layanan tanggap darurat. Peta &amp; data geospasial © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C400]">OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C400]">Lisensi ODbL</a>)</p>
         </div>
       </div>
     </footer>

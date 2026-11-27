@@ -39,6 +39,9 @@ export async function GET() {
       metadata: {
         jumlah: features.length,
         kolom: kolom.map((k) => ({ kolom: k.kolom, jumlah: k.features.length })),
+        sumber: "OpenStreetMap via Overpass API & Basis Data SIGAP Bogor",
+        atribusi: "© OpenStreetMap contributors (https://www.openstreetmap.org/copyright)",
+        lisensi: "Open Data Commons Open Database License (ODbL) v1.0 (https://opendatacommons.org/licenses/odbl/)",
         dibuat: new Date().toISOString(),
       },
       features,

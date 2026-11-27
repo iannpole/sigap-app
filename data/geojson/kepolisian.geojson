@@ -1,387 +1,1066 @@
 {
-    "type": "FeatureCollection",
-    "name": "kantor_polisi_bogor",
-    "crs": {
-        "type": "name",
-        "properties": {
-            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-        }
+  "type": "FeatureCollection",
+  "name": "kantor_polisi_bogor",
+  "metadata": {
+    "source": "OpenStreetMap via Overpass API",
+    "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "fetchedAt": "2026-11-26T19:10:51.042Z",
+    "osmBaseTimestamp": "2026-11-26T19:08:51Z",
+    "bbox": [
+      -6.788516,
+      106.40122,
+      -6.302249,
+      107.227782
+    ],
+    "license": "Open Data Commons Open Database License (ODbL) v1.0 - https://opendatacommons.org/licenses/odbl/",
+    "attribution": "© OpenStreetMap contributors - https://www.openstreetmap.org/copyright"
+  },
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Lapas Cibinong Klas IIA",
+        "tingkat": "Lapas / Rutan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Chedi, Pondok Rajeg, Bogor, 16914",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 162782648
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.816616,
+          -6.462803
+        ]
+      }
     },
-    "features": [
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polresta Bogor Kota (Kapten Muslihat)",
-                "tingkat": "Polresta",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.790750,
-                    -6.594800
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polresta Bogor Kota (Kedunghalang)",
-                "tingkat": "Polresta",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.812300,
-                    -6.550200
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polres Bogor (Cibinong)",
-                "tingkat": "Polres",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.828400,
-                    -6.483700
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Bogor Tengah",
-                "tingkat": "Polsek",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.791500,
-                    -6.591200
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Bogor Timur",
-                "tingkat": "Polsek",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.817400,
-                    -6.611000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Bogor Selatan",
-                "tingkat": "Polsek",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.809000,
-                    -6.626500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Bogor Utara",
-                "tingkat": "Polsek",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.814200,
-                    -6.574600
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Bogor Barat",
-                "tingkat": "Polsek",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.764500,
-                    -6.579100
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Tanah Sareal",
-                "tingkat": "Polsek",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.790100,
-                    -6.561500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Cibinong",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.852100,
-                    -6.480500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Ciawi",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.851000,
-                    -6.657200
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Cisarua",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.931800,
-                    -6.691400
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Megamendung",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.892500,
-                    -6.659000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Babakan Madang (Sentul)",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.862300,
-                    -6.554000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Sukaraja",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.827900,
-                    -6.541500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Citeureup",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.877000,
-                    -6.487500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Gunung Putri",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.906500,
-                    -6.442100
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Cileungsi",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.960200,
-                    -6.401100
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Jonggol",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    107.051000,
-                    -6.467800
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Bojong Gede",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.797200,
-                    -6.495300
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Dramaga",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.732000,
-                    -6.574200
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Ciampea",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.696100,
-                    -6.558000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Leuwiliang",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.627500,
-                    -6.574500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Parung",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.731500,
-                    -6.425800
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_kantor": "Polsek Kemang",
-                "tingkat": "Polsek",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.753800,
-                    -6.502100
-                ]
-            }
-        }
-    ]
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Lapas Narkotika Kelas IIA Gunung Sindur",
+        "tingkat": "Lapas / Rutan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cendrawasih, Kemang, Cibinong, Bogor, 16340",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1050557727
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.692135,
+          -6.390467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polres Bogor",
+        "tingkat": "Polres",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan \"Tes Kesehatan\", Tengah, Bogor, 16914",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 224315955
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.825229,
+          -6.482161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "POS 8B Satlantas Polres Bogor",
+        "tingkat": "Polres",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Tugu Utara, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1301865961
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.993599,
+          -6.700546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Satlantas Polres Bogor Pos 6B",
+        "tingkat": "Polres",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Tugu Selatan, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1002158071
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.980913,
+          -6.702072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Babakan Madang",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Babakan Madang, Babakan Madang, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1361089471
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.865166,
+          -6.571521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Caringin",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Kolonel Bustomi, Caringin, Kec. Caringin, Kabupaten Bogor, Jawa Barat, Kabupaten Bogor",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "node",
+        "osm_id": 10153857567
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.822655,
+          -6.709553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Ciampea",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Letnan Sukarna No. 16, Ciampea, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1072525843
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.692917,
+          -6.544994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Ciawi",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Puncak No. 5, Bendungan, Ciawi, Kabupaten Bogor, Kabupaten Bogor",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "node",
+        "osm_id": 10153857568
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.849241,
+          -6.65764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Cijeruk",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "8, Watesjaya, Bogor, 16110",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "node",
+        "osm_id": 10153857566
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.811068,
+          -6.741456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Cileungsi",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Transyogi, Cileungsi, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 327364225
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.958869,
+          -6.394853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Ciomas",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Harmoni, Ciapus, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287002619
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.756146,
+          -6.600456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Citeureup",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Mayor Oking, Citeureup, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2337321787
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.881942,
+          -6.488129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Jasinga",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jasinga–Tenjo, Bojong, Pamagersari, Bogor, 16670",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 514925513
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.466831,
+          -6.481269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Kemang",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Telaga Kahuripan Bulevard, Jampang Kulon, Jampang, Bogor, 16310",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11944342973
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.723486,
+          -6.478769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "POLSEK Leuwiliang",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Labuan-Cianjur, Parungpanjang Lebak, Leuwiliang, Bogor, 16640",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1752486426
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.638923,
+          -6.57314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Megamedung",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak Megamendung",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1047028505
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.903199,
+          -6.649635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Parung",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Parung, Parung, Bogor, 16330",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 333112817
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.732957,
+          -6.419713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Parungpanjang",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Mohamad Toha, Hegarmanah, Cibunar, Bogor, 16361",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1284654148
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.567554,
+          -6.341416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Rumpin",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kampung Sawah–Janala, Kebonkalapa, Rumpin, Bogor, 16350",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1296218250
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.640222,
+          -6.443749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Tajurhalang",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Tonjong, Tonjong, Bogor, 16924",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 829541909
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.767382,
+          -6.493141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Tamansari",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kota Batu/Batas Kota Bogor–Ciapus, Sirnagalih, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 5214677972
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.765389,
+          -6.645679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Tenjo",
+        "tingkat": "Polsek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jasinga–Tenjo, Tegalsari, Singabraja, Bogor, 16370",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1478497311
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.440869,
+          -6.339141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Badan Narkotika Nasional",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Ciawai-Benda, Watesjaya, Bogor, 16110",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1282229422
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.815718,
+          -6.745052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Citra Indah Security",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Bukit Menteng, Sukamaju, Bogor, 16830",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1783251011
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.048535,
+          -6.43983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Kantor Polisi Bojong Gede",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan KH Mudham, Bojongbaru, Bogor, 16926",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2050605938
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.806129,
+          -6.476091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "POLISI CIAWI",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jenderal Hoegeng Iman Santoso, Ciawi, Bogor, 16720",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 164453664
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.849372,
+          -6.657636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polisi Gadog",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jenderal Hoegeng Iman Santoso, Pandan Sari, Bogor, 16720",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 201055200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.858776,
+          -6.65568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "POLRI Daerah Jawa Barat Sektor Dramaga",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Leuwikopo, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286483709
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.724616,
+          -6.562895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pos Polisi Cibinong",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Mayor Oking, Cirimekar, Bogor, 16917",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 698094793
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.856813,
+          -6.466824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pos Polisi Parung",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Parung, Parung, Bogor, 16330",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 3396874255
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.732812,
+          -6.421213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pos Polisi Vila Nusa Indah 2 Bojongkulur",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Ciangsana, Bojongkulur, Gunungputri, Kabupaten Bogor, 16969",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 3737569312
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.968751,
+          -6.319641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pusat Latihan Multifungsi Polri",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Masjid Al-Mubarokah, Cikeas Udik, Bogor, 16966",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 492980621
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.922801,
+          -6.398443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "PUSLITBANG POLRI",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Tonjong, Cimanggis, Bogor, 16924",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9979011273
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775017,
+          -6.506434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "SPN Polda Metro Jaya",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Ciawai-Benda, Srogol, Bogor, 16110",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 166431633
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.819353,
+          -6.739084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "SATPAS CIBINONG",
+        "tingkat": "Satuan / Mako Polri",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan \"Tes Kesehatan\", Tengah, Bogor, 16914",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13772935710
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.825002,
+          -6.482211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Lapas Paledang",
+        "tingkat": "Lapas / Rutan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kapten Muslihat",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 585279022
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.789544,
+          -6.59609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Lembaga Pemasyarakatan Klas IIA Bogor",
+        "tingkat": "Lapas / Rutan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Paledang",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 123168309
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.789265,
+          -6.59633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polresta Bogor Kota",
+        "tingkat": "Polresta",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kapten Muslihat",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 141357130
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791392,
+          -6.596597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polresta Bogor Kota Mako Kedunghalang",
+        "tingkat": "Polresta",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor, Kedung Halang, Bogor Utara, Bogor, 16151",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 5842183685
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.814801,
+          -6.556791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pos 11 A Polresta Kota Bogor",
+        "tingkat": "Polresta",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kyai Haji Raden Abdullah Bin Nuh, Sindang Barang, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286799532
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.751886,
+          -6.573422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "POLSEK BOGOR TENGAH",
+        "tingkat": "Polsek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan RE Martadinata",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1043742121
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.793569,
+          -6.58221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Bogor Timur",
+        "tingkat": "Polsek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 161991664
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.810292,
+          -6.609187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Bogor Utara",
+        "tingkat": "Polsek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 473368147
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.806741,
+          -6.579205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Sukaraja",
+        "tingkat": "Polsek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan KS Tubun rt 02/ rw 04",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519545374
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.821547,
+          -6.551749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polsek Tanah Sareal",
+        "tingkat": "Polsek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Bukit Cimanggu City Raya, Mekar Wangi, Tanah Sareal, Bogor, 16168",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 451154351
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.784211,
+          -6.542582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polisi Sektor Kota Bogor",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kota Bogor",
+        "alamat": "Brigjen Saptaji Hadiprawira",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142691276
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775775,
+          -6.580182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Polisi Sektor Kota Bogor Selatan",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan no. 100 RT 01/16",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519201221
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.800688,
+          -6.611929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pos 8A",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6227362800
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808871,
+          -6.569002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pos Polisi 4A",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Empang, Empang, Bogor Selatan, Bogor, 16132",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9028609318
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.794877,
+          -6.607809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pos Polisi Terminal Baranangsiang",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 3905984051
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.806783,
+          -6.604497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_kantor": "Pos Polisi Tugu Kujang",
+        "tingkat": "Pos Polisi",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Tegallega, Bogor Tengah, Bogor, 16127",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 3905984052
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.805336,
+          -6.601314
+        ]
+      }
+    }
+  ]
 }

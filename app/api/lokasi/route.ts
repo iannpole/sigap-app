@@ -4,7 +4,7 @@ import { authorizeWrite } from "@/lib/auth";
 import { LokasiLayanan } from "@/entities";
 import { toFeature } from "@/lib/geojson";
 import { ok, fail, readJson, serverError } from "@/lib/api";
-import { parseLokasiBody, subKategoriExists, loadLokasiProps, pointSql } from "@/lib/lokasi-input";
+import { parseLokasiBody, subKategoriExists, loadLokasiProps, pointSql, WILAYAH } from "@/lib/lokasi-input";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -40,6 +40,7 @@ export async function POST(req: Request) {
         jamOperasional: v.jamOperasional ?? null,
         fotoUrl: v.fotoUrl ?? null,
         deskripsi: v.deskripsi ?? null,
+        detailFasilitas: v.detailFasilitas ?? null,
         createdById: admin.id,
       } as Record<string, unknown>)
       .execute();
@@ -72,6 +73,7 @@ export async function GET(req: NextRequest) {
   const kategoriRaw = sp.get("kategori") ?? sp.get("kategoriId");
   const subRaw = sp.get("subkategori") ?? sp.get("subKategoriId");
   const search = (sp.get("q") ?? sp.get("search"))?.trim() || null;
+  const wilayahRaw = sp.get("wilayah");
   const latRaw = sp.get("lat");
   const lngRaw = sp.get("lng");
   const radiusRaw = sp.get("radius");
@@ -92,6 +94,15 @@ export async function GET(req: NextRequest) {
   if (subRaw !== null) {
     subKategoriId = parseInt32(subRaw);
     if (subKategoriId === null) return bad("subkategori harus berupa integer valid");
+  }
+
+  let wilayah: string | null = null;
+  if (wilayahRaw !== null && wilayahRaw.trim() !== "") {
+    const trimmed = wilayahRaw.trim();
+    if (!WILAYAH.includes(trimmed)) {
+      return bad(`wilayah harus salah satu dari: ${WILAYAH.join(", ")}`);
+    }
+    wilayah = trimmed;
   }
 
   if ((latRaw === null) !== (lngRaw === null)) {
@@ -118,7 +129,7 @@ export async function GET(req: NextRequest) {
   let limit = 100;
   if (limitRaw !== null) {
     const parsed = parseInt32(limitRaw);
-    if (parsed === null || parsed < 1 || parsed > 100) return bad("limit harus integer antara 1 dan 100");
+    if (parsed === null || parsed < 1 || parsed > 2000) return bad("limit harus integer antara 1 dan 2000");
     limit = parsed;
   }
 
@@ -138,14 +149,18 @@ export async function GET(req: NextRequest) {
     bbox = [minLng, minLat, maxLng, maxLat];
   }
 
-  if (urut !== null && urut !== "jarak") return bad('urut yang didukung hanya "jarak"');
+  if (urut !== null && urut !== "jarak" && urut !== "terbaru") {
+    return bad('urut yang didukung hanya "jarak" atau "terbaru"');
+  }
   if (urut === "jarak" && lat === null) return bad("urut=jarak memerlukan lat dan lng");
 
   let cursor: number | null = null;
   if (cursorRaw !== null) {
     cursor = parseInt32(cursorRaw);
     if (cursor === null) return bad("cursor harus berupa integer valid");
-    if (urut === "jarak") return bad("cursor belum didukung bersama urut=jarak");
+    if (urut === "jarak" || urut === "terbaru") {
+      return bad(`cursor belum didukung bersama urut=${urut}`);
+    }
   }
 
   let page: number | null = null;
@@ -165,6 +180,7 @@ export async function GET(req: NextRequest) {
 
     if (kategoriId !== null) qb.andWhere("k.id = :kategoriId", { kategoriId });
     if (subKategoriId !== null) qb.andWhere("l.subKategoriId = :subKategoriId", { subKategoriId });
+    if (wilayah !== null) qb.andWhere("l.wilayah = :wilayah", { wilayah });
     if (search) {
       const escaped = search.replace(/[\\%_]/g, "\\$&");
       qb.andWhere("(l.nama ILIKE :q OR l.alamat ILIKE :q)", { q: `%${escaped}%` });
@@ -185,6 +201,8 @@ export async function GET(req: NextRequest) {
         qb.andWhere(`ST_DWithin(l.koordinat::geography, ${point}, :radius)`, { radius });
       }
       qb.orderBy("jarak", "ASC").addOrderBy("l.id", "ASC");
+    } else if (urut === "terbaru") {
+      qb.orderBy("l.id", "DESC");
     } else {
       if (cursor !== null) qb.andWhere("l.id > :cursor", { cursor });
       qb.orderBy("l.id", "ASC");

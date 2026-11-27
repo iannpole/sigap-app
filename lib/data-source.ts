@@ -1,13 +1,17 @@
 import 'reflect-metadata';
 import { DataSource } from 'typeorm';
 import pg from 'pg';
-import { entities } from '../entities';
-import { LokasiLayanan, BerandaSection, BerandaGambar } from '../entities';
+import { entities, LokasiLayanan } from '../entities';
 
 declare global {
-  var __typeormDataSourcePromise: Promise<DataSource> | undefined;
+  var __typeormDataSourceCache: WeakMap<object, Map<string, Promise<DataSource>>> | undefined;
 }
 
+/**
+ * Mengembalikan singleton TypeORM DataSource per set class entity dan DATABASE_URL.
+ * Menggunakan WeakMap berbasis referensi class entity agar chunk server Next.js (SSR vs API)
+ * maupun HMR dev tidak saling memanggil ds.destroy() pada pool yang masih digunakan request lain.
+ */
 export async function getDataSource(): Promise<DataSource> {
   const url = process.env.DATABASE_URL;
   if (!url) {
@@ -16,21 +20,26 @@ export async function getDataSource(): Promise<DataSource> {
     );
   }
 
-  if (globalThis.__typeormDataSourcePromise) {
+  const cache = (globalThis.__typeormDataSourceCache ??= new WeakMap());
+  let byUrl = cache.get(LokasiLayanan);
+  if (!byUrl) {
+    byUrl = new Map();
+    cache.set(LokasiLayanan, byUrl);
+  }
+
+  const existingPromise = byUrl.get(url);
+  if (existingPromise) {
     try {
-      const ds = await globalThis.__typeormDataSourcePromise;
+      const ds = await existingPromise;
       if (ds.isInitialized) {
-        // Dev server hot reload caches old entity metadata; recreate when a known column is missing.
-        const meta = ds.hasMetadata(LokasiLayanan) ? ds.getMetadata(LokasiLayanan) : null;
-        if (meta && meta.findColumnWithPropertyName('detailFasilitas') && ds.hasMetadata(BerandaSection) && ds.hasMetadata(BerandaGambar)) {
-          return ds;
-        }
-        await ds.destroy().catch(() => {});
+        return ds;
       }
     } catch {
-      // Reset if the cached promise failed
+      // Reset jika inisialisasi sebelumnya gagal
     }
-    globalThis.__typeormDataSourcePromise = undefined;
+    if (byUrl.get(url) === existingPromise) {
+      byUrl.delete(url);
+    }
   }
 
   const dataSource = new DataSource({
@@ -50,10 +59,12 @@ export async function getDataSource(): Promise<DataSource> {
   });
 
   const initPromise = dataSource.initialize().catch((err) => {
-    globalThis.__typeormDataSourcePromise = undefined;
+    if (byUrl.get(url) === initPromise) {
+      byUrl.delete(url);
+    }
     throw err;
   });
 
-  globalThis.__typeormDataSourcePromise = initPromise;
+  byUrl.set(url, initPromise);
   return initPromise;
 }

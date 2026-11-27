@@ -151,45 +151,83 @@ const PER_HALAMAN = 10;
 export default function LokasiManager() {
   const [kategori, setKategori] = useState<Kategori[]>([]);
   const [items, setItems] = useState<ItemLokasi[]>([]);
+  const [totalItems, setTotalItems] = useState(0);
+  const [totalHalaman, setTotalHalaman] = useState(1);
   const [status, setStatus] = useState<'memuat' | 'siap' | 'gagal'>('memuat');
   const [errorMsg, setErrorMsg] = useState('');
   const [cari, setCari] = useState('');
+  const [cariDebounced, setCariDebounced] = useState('');
   const [filterKategori, setFilterKategori] = useState<number | ''>('');
   const [filterWilayah, setFilterWilayah] = useState<string>('');
   const [halaman, setHalaman] = useState(1);
   const [editId, setEditId] = useState<number | 'baru' | null>(null);
+  const [editNama, setEditNama] = useState('');
   const [form, setForm] = useState<Form>(KOSONG);
   const [formErr, setFormErr] = useState('');
   const [pending, setPending] = useState(false);
   const [suksesMsg, setSuksesMsg] = useState('');
   const [hapusId, setHapusId] = useState<number | null>(null);
 
+  useEffect(() => {
+    const timer = window.setTimeout(() => setCariDebounced(cari.trim()), 250);
+    return () => window.clearTimeout(timer);
+  }, [cari]);
+
+  const muatKategori = useCallback(async () => {
+    const resKategori = await fetch('/api/kategori', { cache: 'no-store' });
+    const jsonKategori = await resKategori.json().catch(() => null);
+    if (!resKategori.ok || !jsonKategori?.success) {
+      throw new Error(jsonKategori?.message || 'Gagal memuat kategori');
+    }
+    setKategori(jsonKategori.data as Kategori[]);
+  }, []);
+
   const muat = useCallback(async () => {
     setStatus('memuat');
     try {
-      const [resKategori, resLokasi] = await Promise.all([
-        fetch('/api/kategori', { cache: 'no-store' }),
-        fetch('/api/lokasi?limit=100', { cache: 'no-store' }),
-      ]);
-      const jsonKategori = await resKategori.json().catch(() => null);
-      const jsonLokasi = await resLokasi.json().catch(() => null);
-      if (!resKategori.ok || !jsonKategori?.success) throw new Error(jsonKategori?.message || 'Gagal memuat kategori');
-      if (!resLokasi.ok || jsonLokasi?.type !== 'FeatureCollection') throw new Error(jsonLokasi?.error || 'Gagal memuat lokasi');
+      const sp = new URLSearchParams({
+        page: String(halaman),
+        limit: String(PER_HALAMAN),
+        urut: 'terbaru',
+      });
+      if (cariDebounced) sp.set('q', cariDebounced);
+      if (filterKategori !== '') sp.set('kategori', String(filterKategori));
+      if (filterWilayah) sp.set('wilayah', filterWilayah);
 
-      setKategori(jsonKategori.data as Kategori[]);
-      setItems(
-        (jsonLokasi.features as { properties: Record<string, unknown>; geometry: { coordinates: number[] } }[]).map((f) => ({
-          ...(f.properties as unknown as Omit<ItemLokasi, 'lat' | 'lng'>),
-          lat: f.geometry.coordinates[1],
-          lng: f.geometry.coordinates[0],
-        }))
-      );
+      const [, resLokasi] = await Promise.all([
+        muatKategori(),
+        fetch(`/api/lokasi?${sp.toString()}`, { cache: 'no-store' }),
+      ]);
+      const jsonLokasi = await resLokasi.json().catch(() => null);
+      if (!resLokasi.ok || jsonLokasi?.type !== 'FeatureCollection') {
+        throw new Error(jsonLokasi?.error || 'Gagal memuat lokasi');
+      }
+
+      const mapped = (
+        jsonLokasi.features as { properties: Record<string, unknown>; geometry: { coordinates: number[] } }[]
+      ).map((f) => ({
+        ...(f.properties as unknown as Omit<ItemLokasi, 'lat' | 'lng'>),
+        lat: f.geometry.coordinates[1],
+        lng: f.geometry.coordinates[0],
+      }));
+      const meta = jsonLokasi.metadata as { total?: number; totalPages?: number } | undefined;
+      const nextTotal = typeof meta?.total === 'number' ? meta.total : mapped.length;
+      const nextPages = Math.max(1, typeof meta?.totalPages === 'number' ? meta.totalPages : Math.ceil(nextTotal / PER_HALAMAN));
+
+      if (halaman > nextPages) {
+        setHalaman(nextPages);
+        return;
+      }
+
+      setItems(mapped);
+      setTotalItems(nextTotal);
+      setTotalHalaman(nextPages);
       setStatus('siap');
     } catch (e) {
       setErrorMsg(e instanceof Error ? e.message : 'Gagal memuat lokasi');
       setStatus('gagal');
     }
-  }, []);
+  }, [halaman, cariDebounced, filterKategori, filterWilayah, muatKategori]);
 
   useEffect(() => {
     const timer = window.setTimeout(muat, 0);
@@ -197,12 +235,13 @@ export default function LokasiManager() {
   }, [muat]);
 
   const jumlahPerKategori = useMemo(() => {
-    const counts: Record<string, number> = { total: items.length };
-    for (const item of items) {
-      counts[item.kategori] = (counts[item.kategori] || 0) + 1;
+    const counts: Record<string, number> = { total: 0 };
+    for (const k of kategori) {
+      counts[k.namaKategori] = k.jumlahLokasi;
+      counts.total += k.jumlahLokasi;
     }
     return counts;
-  }, [items]);
+  }, [kategori]);
 
   const subOptions = useMemo(
     () => kategori.flatMap((k) => k.subKategori.map((s) => ({ ...s, kategoriId: k.id, kategori: k.namaKategori }))),
@@ -214,25 +253,12 @@ export default function LokasiManager() {
     return subOptions.filter((s) => s.kategoriId === form.kategoriId);
   }, [subOptions, form.kategoriId]);
 
-  const terlihat = useMemo(() => {
-    const q = cari.trim().toLowerCase();
-    return items.filter(
-      (item) =>
-        (filterKategori === '' || item.kategoriId === filterKategori) &&
-        (filterWilayah === '' || item.wilayah === filterWilayah) &&
-        (!q || `${item.nama} ${item.alamat ?? ''} ${item.sub}`.toLowerCase().includes(q))
-    );
-  }, [items, cari, filterKategori, filterWilayah]);
-
-  const totalHalaman = Math.max(1, Math.ceil(terlihat.length / PER_HALAMAN));
   const halamanAman = Math.min(halaman, totalHalaman);
-  const paginasiItems = useMemo(() => {
-    const mulai = (halamanAman - 1) * PER_HALAMAN;
-    return terlihat.slice(mulai, mulai + PER_HALAMAN);
-  }, [terlihat, halamanAman]);
+  const paginasiItems = items;
 
   function mulaiTambah() {
     setEditId('baru');
+    setEditNama('');
     setForm(KOSONG);
     setFormErr('');
     setSuksesMsg('');
@@ -241,6 +267,7 @@ export default function LokasiManager() {
 
   function mulaiEdit(item: ItemLokasi) {
     setEditId(item.id);
+    setEditNama(item.nama);
     setForm({
       nama: item.nama,
       kategoriId: item.kategoriId,
@@ -262,6 +289,7 @@ export default function LokasiManager() {
 
   function batalEdit() {
     setEditId(null);
+    setEditNama('');
     setFormErr('');
   }
 
@@ -319,9 +347,15 @@ export default function LokasiManager() {
         setFormErr(json?.message || 'Gagal menyimpan fasilitas');
         return;
       }
-      setSuksesMsg(editId === 'baru' ? 'Fasilitas baru berhasil ditambahkan!' : 'Perubahan fasilitas berhasil disimpan!');
+      const wasNew = editId === 'baru';
+      setSuksesMsg(wasNew ? 'Fasilitas baru berhasil ditambahkan!' : 'Perubahan fasilitas berhasil disimpan!');
       setEditId(null);
-      await muat();
+      setEditNama('');
+      if (wasNew && halaman !== 1) {
+        setHalaman(1);
+      } else {
+        await muat();
+      }
     } catch {
       setFormErr('Tidak bisa terhubung ke server. Periksa koneksi internet Anda.');
     } finally {
@@ -350,7 +384,7 @@ export default function LokasiManager() {
     }
   }
 
-  const itemDiedit = typeof editId === 'number' ? items.find((x) => x.id === editId) : null;
+  const namaDiedit = editNama || (typeof editId === 'number' ? items.find((x) => x.id === editId)?.nama : '') || 'Fasilitas';
 
   /* ========================================================================= */
   /* FORM VIEW: TAMBAH / EDIT FASILITAS (Screen 13 & 14)                      */
@@ -367,7 +401,7 @@ export default function LokasiManager() {
             <ArrowLeft size={14} aria-hidden="true" /> Kembali ke Kelola Fasilitas
           </button>
           <h1 className="mt-2 text-2xl font-extrabold text-[#1B2433] md:text-3xl">
-            {editId === 'baru' ? 'Tambah Fasilitas Baru' : `Edit Fasilitas: ${itemDiedit?.nama ?? 'Fasilitas'}`}
+            {editId === 'baru' ? 'Tambah Fasilitas Baru' : `Edit Fasilitas: ${namaDiedit}`}
           </h1>
           <p className="mt-1 text-sm text-[#5A6478]">
             {editId === 'baru'
@@ -1144,14 +1178,14 @@ export default function LokasiManager() {
           </div>
 
           {/* Pagination Footer */}
-          {terlihat.length > 0 && (
+          {totalItems > 0 && (
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#DFE5F1] bg-[#F8FAFC] px-5 py-3.5 text-xs">
               <p className="text-[#5A6478]">
                 Menampilkan <span className="font-bold text-[#1B2433]">{(halamanAman - 1) * PER_HALAMAN + 1}</span> -{' '}
                 <span className="font-bold text-[#1B2433]">
-                  {Math.min(halamanAman * PER_HALAMAN, terlihat.length)}
+                  {Math.min(halamanAman * PER_HALAMAN, totalItems)}
                 </span>{' '}
-                dari <span className="font-bold text-[#1B2433]">{terlihat.length}</span> fasilitas
+                dari <span className="font-bold text-[#1B2433]">{totalItems}</span> fasilitas
               </p>
 
               <div className="flex items-center gap-1">

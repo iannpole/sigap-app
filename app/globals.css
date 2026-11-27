@@ -211,6 +211,41 @@ label:has(> input[type="radio"]),
   transform: scale(1.2);
 }
 
+.cluster-pin {
+  display: grid;
+  place-items: center;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  background: var(--c);
+  color: var(--tc, #fff);
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: 0 6px 14px rgba(15, 31, 38, 0.35), 3px 3px 0 #1b2433;
+  transition: transform 0.15s ease;
+}
+
+.cluster-pin:hover {
+  transform: scale(1.08);
+}
+
+.cluster-pin-sm {
+  width: 36px;
+  height: 36px;
+  font-size: 12px;
+}
+
+.cluster-pin-md {
+  width: 42px;
+  height: 42px;
+  font-size: 13px;
+}
+
+.cluster-pin-lg {
+  width: 48px;
+  height: 48px;
+  font-size: 14px;
+}
+
 .user-dot {
   width: 18px;
   height: 18px;

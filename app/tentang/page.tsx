@@ -126,10 +126,15 @@ export default function TentangPage() {
             <div>
               <p className="text-sm font-extrabold text-[#1B7F37]">Data dan ketepatan informasi</p>
               <h2 id="data" className="mt-3 text-3xl font-extrabold tracking-tight text-[var(--tinta)] md:text-4xl">Peta terbuka, data yang terus dirawat.</h2>
-              <p className="mt-5 max-w-2xl leading-8 text-[var(--abu)]">Peta dasar menggunakan OpenStreetMap. Detail fasilitas berasal dari basis data SIGAP dan dapat berubah mengikuti pembaruan pengelola.</p>
-              <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-2 font-bold text-[#1F5FD1] underline decoration-2 underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1F5FD1] dark:text-[#8FB4FF]">
-                <Map size={18} aria-hidden="true" /> Atribusi OpenStreetMap
-              </a>
+              <p className="mt-5 max-w-2xl leading-8 text-[var(--abu)]">Peta dasar dan data geospasial lokasi fasilitas bersumber dari kontributor OpenStreetMap (diekstrak melalui Overpass API) serta dikelola di basis data SIGAP Bogor. Seluruh data turunan OpenStreetMap tersedia di bawah lisensi terbuka Open Data Commons Open Database License (ODbL).</p>
+              <div className="mt-6 flex flex-wrap gap-5">
+                <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-bold text-[#1F5FD1] underline decoration-2 underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1F5FD1] dark:text-[#8FB4FF]">
+                  <Map size={18} aria-hidden="true" /> © OpenStreetMap contributors
+                </a>
+                <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-bold text-[#1F5FD1] underline decoration-2 underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1F5FD1] dark:text-[#8FB4FF]">
+                  Lisensi ODbL 1.0
+                </a>
+              </div>
             </div>
             <aside className="rounded-2xl border-2 border-[#1B2433] bg-[var(--mist)] p-6 shadow-[6px_7px_0_#1B2433] md:p-8" aria-labelledby="lapor">
               <Siren size={32} className="text-[#C8261E]" aria-hidden="true" />

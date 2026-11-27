@@ -30,6 +30,8 @@ lerna-debug.log*
 .env*
 env.*
 !.env.example
+!.env.test.example
+!/e2e/fixtures/env.ts
 
 # Vercel
 .vercel
@@ -84,9 +86,23 @@ skills-lock.json
 error-*.png
 nul
 
+# Overpass scraper raw cache and local GeoJSON backups
+/.cache/
+/data/geojson/backup/
+
 # Design references: layout acuan, tidak dipakai aplikasi
 /referensi/
 
 # Aset desain lama yang tidak dirujuk kode mana pun
 /public/illustrations/footer-sigap-wordmark.svg
 /public/logo/sigap-footer-mark.svg
+
+# Playwright E2E test outputs, reports, traces, videos, screenshots & auth storage state
+/playwright-report/
+/blob-report/
+/test-results/
+/playwright/.cache/
+/playwright/.auth/
+/tests/.auth/
+/e2e/.auth/
+/reports/

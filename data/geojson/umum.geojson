@@ -1,885 +1,4406 @@
 {
-    "type": "FeatureCollection",
-    "name": "taman_kota_bogor",
-    "crs": {
-        "type": "name",
-        "properties": {
-            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-        }
+  "type": "FeatureCollection",
+  "name": "taman_kota_bogor",
+  "metadata": {
+    "source": "OpenStreetMap via Overpass API",
+    "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "fetchedAt": "2026-11-26T19:06:40.367Z",
+    "osmBaseTimestamp": "2026-11-26T19:04:51Z",
+    "bbox": [
+      -6.788516,
+      106.40122,
+      -6.302249,
+      107.227782
+    ],
+    "license": "Open Data Commons Open Database License (ODbL) v1.0 - https://opendatacommons.org/licenses/odbl/",
+    "attribution": "© OpenStreetMap contributors - https://www.openstreetmap.org/copyright"
+  },
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Balai Kenari",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Taman Kenari Jagorawi",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1327457154
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.873213,
+          -6.478174
+        ]
+      }
     },
-    "features": [
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Kebun Raya Bogor",
-                "kategori": "Kebun Raya / Hutan Kota",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.797600,
-                    -6.597600
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Sempur",
-                "kategori": "Taman Kota / Olahraga",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.797200,
-                    -6.589100
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Kencana",
-                "kategori": "Taman Kota",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.801600,
-                    -6.588800
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Heulang",
-                "kategori": "Taman Kota",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.797800,
-                    -6.574600
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Ekspresi",
-                "kategori": "Taman Tematik",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.797200,
-                    -6.588500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Corat Coret",
-                "kategori": "Taman Tematik",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.809100,
-                    -6.576500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Peranginan",
-                "kategori": "Taman Kota",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.795100,
-                    -6.591200
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Malabar",
-                "kategori": "Taman Kota",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.804100,
-                    -6.593600
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Kaulinan",
-                "kategori": "Taman Tematik (Anak)",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.798100,
-                    -6.588000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Skateboard",
-                "kategori": "Taman Olahraga Ekstrem",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.798500,
-                    -6.589800
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Kupu-Kupu",
-                "kategori": "Taman Edukasi",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.793500,
-                    -6.581200
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_taman": "Taman Perumnas Bantarjati",
-                "kategori": "Taman Perumahan",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.808500,
-                    -6.570200
-                ]
-            }
-        },
-        {
-            "type": "FeatureCollection",
-            "name": "gor_badminton_bogor",
-            "crs": {
-                "type": "name",
-                "properties": {
-                    "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-                }
-            },
-            "features": [
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Pajajaran",
-                        "kategori": "Sports Center Utama",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.797200,
-                            -6.578600
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Laga Tangkas Pakansari",
-                        "kategori": "Sports Center Besar",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.840600,
-                            -6.493900
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Sahabat Cimanggu",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.784500,
-                            -6.569400
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Budi Agung",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.793200,
-                            -6.563000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR VIP (Villa Indah Pajajaran)",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.808000,
-                            -6.578000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Kayumanis",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.777300,
-                            -6.545200
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Inhutani",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.791500,
-                            -6.582100
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Tirtania",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.805500,
-                            -6.634100
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Badminton Ciomas",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.762000,
-                            -6.605000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Ksatria Arena",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.790500,
-                            -6.572100
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Puspa",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.751000,
-                            -6.551200
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_gor": "GOR Badminton Bukit Asri",
-                        "kategori": "GOR Bulutangkis",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.765100,
-                            -6.611000
-                        ]
-                    }
-                }
-            ]
-        },
-        {
-            "type": "FeatureCollection",
-            "name": "lapangan_basket_bogor",
-            "crs": {
-                "type": "name",
-                "properties": {
-                    "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-                }
-            },
-            "features": [
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "The Bucketlist Indonesia",
-                        "kategori": "Indoor Premium / Museum Basket",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.814500,
-                            -6.572800
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "FullBelly Sports (OCBD)",
-                        "kategori": "Indoor Premium",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.818200,
-                            -6.553400
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "GOR Pajajaran (Indoor & Outdoor)",
-                        "kategori": "Sports Center Utama",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.797200,
-                            -6.578600
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Basket Taman Sempur",
-                        "kategori": "Outdoor / Taman Kota",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.797500,
-                            -6.589200
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Basket Taman Heulang",
-                        "kategori": "Outdoor / Taman Kota",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.797900,
-                            -6.574800
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "GOR Laga Tangkas Pakansari",
-                        "kategori": "Indoor / Sports Center Besar",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.840600,
-                            -6.493900
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Basket Taman Corat Coret",
-                        "kategori": "Outdoor / Taman Tematik",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.809200,
-                            -6.576600
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Basket GOR Budi Agung",
-                        "kategori": "Semi-Indoor",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.793200,
-                            -6.563000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Basket Sektor Yasmin",
-                        "kategori": "Outdoor / Perumahan",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.772500,
-                            -6.561500
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Hoops Arena Bogor",
-                        "kategori": "Indoor Basket",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.832100,
-                            -6.635000
-                        ]
-                    }
-                }
-            ]
-        },
-        {
-            "type": "FeatureCollection",
-            "name": "lapangan_futsal_bogor",
-            "crs": {
-                "type": "name",
-                "properties": {
-                    "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-                }
-            },
-            "features": [
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Galaxy Futsal Tajur",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.823500,
-                            -6.634100
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "GOR Pajajaran (Futsal Area)",
-                        "kategori": "Sports Center Utama",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.797200,
-                            -6.578600
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Cimanggu Futsal Center",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.784500,
-                            -6.559000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Yasmin Futsal",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.772500,
-                            -6.561500
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Futsal BNR (Bogor Nirwana Residence)",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.794000,
-                            -6.627500
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Futsal 16 Cibinong",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.845000,
-                            -6.475000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lumbung Futsal Ciawi",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.835000,
-                            -6.645000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Bantarjati Futsal",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.809000,
-                            -6.571000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Puspa Futsal",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.751000,
-                            -6.551200
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Dramaga Futsal",
-                        "kategori": "Indoor Futsal",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.732000,
-                            -6.574200
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Laga Tangkas Pakansari",
-                        "kategori": "Indoor / Sports Center Besar",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.840600,
-                            -6.493900
-                        ]
-                    }
-                }
-            ]
-        },
-        {
-            "type": "FeatureCollection",
-            "name": "lapangan_sepakbola_bogor",
-            "crs": {
-                "type": "name",
-                "properties": {
-                    "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-                }
-            },
-            "features": [
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Stadion Pakansari",
-                        "kategori": "Stadion Internasional / Liga 1",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.832500,
-                            -6.475100
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Stadion Pajajaran",
-                        "kategori": "Stadion Utama Kota",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.797200,
-                            -6.578600
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Stadion Mini Cibinong",
-                        "kategori": "Stadion Madya",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.848500,
-                            -6.472000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Sempur",
-                        "kategori": "Lapangan Terbuka / Taman Kota",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.797200,
-                            -6.589100
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "ASIOP Training Ground (Sentul)",
-                        "kategori": "Pusat Latihan Sepak Bola",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.868100,
-                            -6.565200
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Kresna Bantarjati",
-                        "kategori": "Lapangan Terbuka / Warga",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.808200,
-                            -6.575300
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Stadion IPB Dramaga",
-                        "kategori": "Stadion Kampus",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.731500,
-                            -6.559000
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Sakura Ciomas",
-                        "kategori": "Lapangan Terbuka / SSB",
-                        "wilayah": "Kabupaten Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.762100,
-                            -6.603500
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Pusdikzi Lawanggintung",
-                        "kategori": "Lapangan Militer / Umum",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.805100,
-                            -6.618500
-                        ]
-                    }
-                },
-                {
-                    "type": "Feature",
-                    "properties": {
-                        "nama_lokasi": "Lapangan Heulang",
-                        "kategori": "Lapangan Terbuka / Taman",
-                        "wilayah": "Kota Bogor"
-                    },
-                    "geometry": {
-                        "type": "Point",
-                        "coordinates": [
-                            106.797800,
-                            -6.574600
-                        ]
-                    }
-                }
-            ]
-        }
-    ]
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "CR7 Sport Centre",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Permata, Rawakalong, Bogor, 16340",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 511973513
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.705925,
+          -6.372135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Famindo Sport Center",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Babakan Madang, Sumurbatu, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1361089330
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.876753,
+          -6.571549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Gedung Olahraga IPB",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Agatis, Leuwikopo, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 161793465
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.724588,
+          -6.556599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Gogo Sport Club",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan M.H. Thamrin, Citaringgul, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1361089486
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.857853,
+          -6.56993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR AULIA",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Dahlia Raya, Bojonggede, Bogor, 16922",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 311502731
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791769,
+          -6.484224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR Double Eight",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Manggis, Klapanunggal, Bogor, 16871",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14312120601
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.955803,
+          -6.454934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR ERFA Citayam Bogor",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Citayam-Parung, Citayam, Bogor, 16935",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13363410601
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.758726,
+          -6.446717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR Gunungsindur",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Gunung Sindur–Cibadung, Cibadung, Bogor, 16340",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1332137261
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.674889,
+          -6.386996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR Indocement",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Mushola Al-Amin, Puspanegara, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 538166907
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.881929,
+          -6.471935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR Lavani",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Royal Wood 7, Nagrak, Bogor, 16966",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1424487403
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.934997,
+          -6.388534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Gymnasium IPB",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Meranti, Babakan Tengah, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 161793447
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.732871,
+          -6.557199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Jakarta Japan Club",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan M.H. Thamrin, Citaringgul, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1361089493
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.859604,
+          -6.570036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Jakarta Perkumpulan Equestrian Centre",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan M.H. Thamrin, Babakan Madang, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1361089477
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.866568,
+          -6.57442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kolam Renang Cikondang",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Anyar, Hambalang, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14411254675
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.887823,
+          -6.543766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kota Wisata Sports Club",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pesona Amerika, Nagrak, Bogor, 16967",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 258873810
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.956442,
+          -6.380913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Metland Transyogi Sportclub",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan MT Haryono, Limusnunggal, Bogor, 16829",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 327366014
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.976286,
+          -6.396331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Moroccan Place Sport Club",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan KS Tubun I, Nagrak, Bogor, 16967",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1269080950
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.945594,
+          -6.400417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "PB BUNI",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Kelinci, Tengah, Bogor, 16914",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14312120503
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.825901,
+          -6.474053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Riverside Golf Club",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Bojong Nangka, Bogor, 16963",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 501566502
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.902057,
+          -6.421927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Riverside Golf Club",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Bojong Nangka, Bogor, 16963",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 501566508
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.901944,
+          -6.421697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Sirkuit Internasional Sentul",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Sentul Raya, Sentul, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 398244765
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.857402,
+          -6.533616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Futsal",
+        "kategori": "Indoor Futsal",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Beranda 2, Nagrog, Tegal, Bogor, 16310",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 193423705
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.703182,
+          -6.483092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Futsal",
+        "kategori": "Indoor Futsal",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Bojong Gede - Cilebut, Bojonggede, Bogor, 16922",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 311501561
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.796999,
+          -6.485351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR Futsal Harvest",
+        "kategori": "Indoor Futsal",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Harvest Boulevard, Cipenjo, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 4714910590
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.998868,
+          -6.393028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Arboretum lanskap park",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Ramin, Babakan Doneng, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 544487948
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72831,
+          -6.561493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Dungus Iwul Nature reserve",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Wirajaya, Bogor, 16673",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 630366377
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.418213,
+          -6.523175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Hutan Kota Metland Transyogi",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Cileungsi, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1488611240
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.975056,
+          -6.400093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kebun Raya Cibinong",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalur Trotoar dan Jalur Sepeda Kebun Raya Cibinong, Cibinong, Bogor, 16911",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1060376783
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.854743,
+          -6.490076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "KHDTK Yan Lapa",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Hajere, Tapos, Bogor, 16370",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "relation",
+        "osm_id": 18811855
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.497448,
+          -6.418283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Komplek Gua Gudawang",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Parung Panjang–Bunar, Darrunajah, Argapura, Bogor, 16660",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1293983874
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.511206,
+          -6.462184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Parkir Sepeda KOmplek Kebun Raya CIbinong",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Komplek LIPI Cibinong",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 8105701783
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.854742,
+          -6.488969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Futsal Permata Cibubur",
+        "kategori": "Stadion",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Perumahan Permata Cibubur, Cileungsi Kidul, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 332142489
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.965763,
+          -6.409876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Futsal Permata Cibubur",
+        "kategori": "Stadion",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Perumahan Permata Cibubur, Cileungsi Kidul, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 332142490
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.965502,
+          -6.409734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR PB Jaya Raya",
+        "kategori": "Stadion",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan MT Haryono, Limusnunggal, Bogor, 16829",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 501101690
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.97655,
+          -6.396256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Stadion Mini Tenjo",
+        "kategori": "Stadion",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jasinga–Tenjo, Tegalsari, Singabraja, Bogor, 16370",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286486056
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.441431,
+          -6.339956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Stadion Pakansari",
+        "kategori": "Stadion",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kolonel Edy Yoso Martadipura, Pakansari, Bogor, 16915",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 665458201
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.83341,
+          -6.494998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "stadium persikabo",
+        "kategori": "Stadion",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Nyaman Komplek Pemda Cibinong, Tengah, Bogor, 16914",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 222410966
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.825188,
+          -6.476554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Alun-Alun GOR Jasinga",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "11, Bedeng, Jasinga, Bogor, 16670",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1300148698
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.464643,
+          -6.481304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Alun-alun Jasinga",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Limes, Pamagersari, Bogor, 16670",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1300152486
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.470628,
+          -6.484107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Alun-Alun Jonggol",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jonggol, Bogor, 16830",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 856595010
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.065913,
+          -6.468325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Alun-Alun Kabupaten Bogor",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tegar Beriman, Tengah, Bogor, 16915",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 222860448
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.824736,
+          -6.480396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Bukit Air",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kereteg–Petir, Sukaharja, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 254613287
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.741925,
+          -6.610561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Bukit Dago Central Park",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Rawakalong, Bogor, 16340",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 402350592
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.704329,
+          -6.363381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Bundaran PWR",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Kedungwaringin, Bogor, 16923",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13921406197
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.789354,
+          -6.497643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Bundaran Villa Ciomas",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Garuda Raya, Ciomas Rahayu, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 254612235
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.766921,
+          -6.596867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Bunderan Pura Bojonggede",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Tajurhalang, Bogor, 16931",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 442734612
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.772294,
+          -6.487721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Canti Dharma Park",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Anyar, Sukahati, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 554136855
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.87645,
+          -6.523521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Central Park",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Citra Indah Utama, Sukamaju, Bogor, 16830",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1028931829
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.04239,
+          -6.452854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Citra Indah City Park",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Citra Indah Utama, Kabupaten Bogot, 16830",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1536482854
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.035764,
+          -6.483028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Curug Nangka",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Cibitung, Gunung Malang, Bogor, 16370",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 254615102
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.726656,
+          -6.670787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Enchanting Valley by Taman Safari",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cisarua, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12520239136
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.916354,
+          -6.656438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Flower Hills",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Vimala Hills Boulevard, Sukamahi, Bogor, 16770",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1361856665
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.861283,
+          -6.658149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Heliconia Garden",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Vimala Hills Boulevard, Sukamahi, Bogor, 16770",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1361883715
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.870494,
+          -6.666968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kebon Kepik",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gunungsindur, Bogor, 16340",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1386358413
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.668804,
+          -6.380171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Koin IPB",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Dramaga - Bubulak, Babakan Doneng, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 544488679
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.728533,
+          -6.560378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lapangan Bulu Tangkis",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Bojong, Bogor, 16310",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1533959434
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.759663,
+          -6.531795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lapangan CImandala",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pramuk, Cimandala, Bogor, 16710",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1418247593
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.824598,
+          -6.520974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lapangan PWR",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "PWR Blok G-H, Kedungwaringin, Bogor, 16923",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13921406199
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.789524,
+          -6.496719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lapangan RT01",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Cibanteng, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1491678700
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.721487,
+          -6.562387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Melrimba Garden",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Tugu Utara, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1469444556
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.994323,
+          -6.697909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Nat's safe house",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Parung No. 19, bogor, 16320",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "node",
+        "osm_id": 10961506709
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.748865,
+          -6.490888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Parachute Landing Area",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Tugu Utara, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 229268627
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.973236,
+          -6.697299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Peternakan Kambing Jujun",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Gang Wakaf, Citapen, Bogor",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12989333667
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.867728,
+          -6.695072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Petrified Wood Indonesia Mini Garden",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Petrified Wood Indonesia Street, Leuwilisung, Leuwisadeng, Bogor, 16640",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 923608332
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.611316,
+          -6.564921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Petrified Wood Indonesia Mini Park",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Petrified Wood Indonesia Street, Leuwilisung, Leuwisadeng, Bogor, 16640",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 923608321
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.612053,
+          -6.56455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Petrified Wood Indonesia Motorcycle Park",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Petrified Wood Indonesia Street, Leuwilisung, Leuwisadeng, Bogor, 16640",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 923608328
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.611341,
+          -6.564401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Playground Taman Buntu Tamarindus",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Mampir, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14351477177
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.007815,
+          -6.424111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "PT. Jatti Rayya Konsultindo",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Sukaraja, Bogor, 38877",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14206114660
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.836398,
+          -6.591688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "rumahh",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Komplek Rumdis TNI-AL Pasirangin No. Blok H8/No.7, Bogor, 16821",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 883058798
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.982898,
+          -6.380091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Sentul Eco-Edu Tourism Forest",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "pancar1, Babakanngantai, Karangtengah, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 466672614
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.913072,
+          -6.571207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Antapada",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Cimanggis, Bogor, 16924",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1068116167
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.776047,
+          -6.509845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Blok C",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Pasir Jambu, Bogor, 16710",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1120106328
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.813271,
+          -6.52961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Botanica",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Sukarasa, Cilaku, Bogor, 16370",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1453934643
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.472452,
+          -6.336144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Bukit Asri",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Pagelaran, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 551549170
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.761725,
+          -6.605036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Burung",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Bojong Kulur, Bogor, 16969",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 448288393
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.978283,
+          -6.31441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Cibinong Situ Plaza",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tegar Beriman, Tengah, Bogor, 16915",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1427440914
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.826255,
+          -6.48069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Colorado",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Parung Panjang–Ciheulang, Rabak, Parungpanjang, Bogor, 16360",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13974242901
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.578121,
+          -6.342954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman dan Lapangan SDKR",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Kabupaten Bogor, 16920",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 857416876
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.783814,
+          -6.503145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Fasum Dian Asri 2",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Pabuaran, Bogor, 16916",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9407026686
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.847584,
+          -6.461719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Fontana",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Sukasari Lebak, Parungpanjang, Bogor, 16361",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1104867548
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.577052,
+          -6.342377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Kemuning",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Kabupaten Bogor, 16920",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 857416871
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.784065,
+          -6.50264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Komplek BPN",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Tonjong, Bogor, 16932",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 900345813
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.765489,
+          -6.48856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Mahogani",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Bundaran Podomoro Tenjo, Leuweunggede Tegal, Tenjo, Bogor, 16370",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1388704587
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.454833,
+          -6.342605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "TAMAN MASJID JAMI ALHIKMAH",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Tlajung Udik, Bogor, 16962",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 802644775
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.910585,
+          -6.438234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Mesjid Baiturohim",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Tlajung Udik, Bogor, 16962",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 802630909
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.911413,
+          -6.442692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "taman mural nugraha",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Cileungsi-Jonggol, Cileungsi Kidul, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 568605667
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.963127,
+          -6.404907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Oval",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Nanggewer, Bogor, 16912",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 8110122062
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.834162,
+          -6.512711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Perubahan Bojonggede",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Bojong Gede - Cilebut, Bojongbaru, Bogor, 16922",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 1408382661
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.801656,
+          -6.480989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman PWR",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Tonjong, Kedungwaringin, Bogor, 16923",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13921406198
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.789082,
+          -6.498352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Rekreasi Air - Fun Park Grand Nusa Indah",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Mampir, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1132679092
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.010074,
+          -6.427681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman RT 09",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Lingkar Mahoni, Bojong Kulur, Bogor, 16969",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 370028046
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.963186,
+          -6.322864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Siliwangi",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Nyaman Komplek Pemda Cibinong, Tengah, Bogor, 16914",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 224193805
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82356,
+          -6.479465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Wisata Alam Sawah Agung",
+        "kategori": "Taman Kota",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Nagrak, Bogor, 16967",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1021040587
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.95033,
+          -6.381119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Alam Tenjolaya Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Cibitung, Pasir Gaok, Gunung Malang, Bogor, 16370",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 171471589
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.702801,
+          -6.670356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Bayfront Pool",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan TPA Pondok Rajeg, Pondok Rajeg, Bogor, 16914",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 4297686633
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.814922,
+          -6.455897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "BRIN Animalium",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Bogor",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14243160901
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.849924,
+          -6.496267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Cibalung Happy Land",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Simpang Susun Caringin, Cimande Hilir, Bogor, 16730",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 159070082
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808957,
+          -6.689377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Cimory Dairyland Farm Theme Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cipayung Girang, Bogor, 16770",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1565578352
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.902155,
+          -6.653331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Curug Ciherang",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Curug Ciherang, Wargajaya, Bogor, 16830",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6630673623
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.998811,
+          -6.637225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Curug Countri",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Transyogi, Tanjungrasa, Bogor, 16856",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 4730744637
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.120837,
+          -6.571813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "DTW Bukit Dago",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Rarawea MTB Trail, Dago Hilir, Cikuda, Bogor, 16360",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1275928363
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.583652,
+          -6.387187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Durian Warso Farms",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Warso Durian Service Tracks, Cipelang, Bogor, 16740",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 159017681
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.790326,
+          -6.691498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "EIGER Adventure Land",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Alternatif Cisarua-Cibulan, Cibeureum, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1486407980
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.924209,
+          -6.71299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "El Dorado Water Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan KS Tubun I, Nagrak, Bogor, 16967",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1269080951
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.945614,
+          -6.399589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Elephant Safari Trail",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Alternatif Gunung Mas, Cibeureum, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 448620928
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.949578,
+          -6.716511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Fishing Valley",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Bumi Pertiwi Raya, Cilebut Timur, Bogor, 16710",
+        "no_kontak": null,
+        "jam_operasional": "Mo-Fr 10:00-21:00",
+        "osm_type": "node",
+        "osm_id": 1711317388
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.805386,
+          -6.53468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Green Canyon",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kandang Sapi, Pabangbon, Bogor, 16640",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1298721913
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.56533,
+          -6.636624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Gunung Mas Tea Plantation Entry Point",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Perkebunan Teh Gunung Mas, Tugu Selatan, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2378909733
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.971559,
+          -6.702981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "HAPPY HOLY KIDS (HHK Land)",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jampang–Ciseeng–Prumpung, Binong, Jampang, Bogor, 16120",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1410555163
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.725162,
+          -6.472458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Haruma Bay Waterpark",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Bukit Dago, Boulevard, Kec. Gn. Sindur, Kabupaten Bogor, Jawa Barat 16340",
+        "no_kontak": null,
+        "jam_operasional": "Tu-Fr 08:30-17:00; Sa, Su 08:30-17:30",
+        "osm_type": "way",
+        "osm_id": 1570626042
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.705449,
+          -6.364648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Hidden Dragon",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "11, Cicopong Lebak, Cigudeg, Bogor, 16660",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12449756159
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.517039,
+          -6.519457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Huruf PUNCAK BOGOR",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Tugu Utara, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13476099757
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.989801,
+          -6.696278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Inagro",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Pahlawan 1 Dalam, Karihkil, Bogor, 16120",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1469802527
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.686956,
+          -6.500594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "jungle park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jungleland, Karangtengah, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 801964327
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.894796,
+          -6.573087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kampoeng Wisata Cinangneng",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Semplak–Bantarsari, Bantarjaya, Bogor, 16253",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1711550259
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.729344,
+          -6.528125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kampung Wisata",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Kota Wisata, Ciangsana, Bogor, 16968",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 754594653
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.958029,
+          -6.368471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kebun Wisata Pasir Mukti",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Tajur, Pasirmukti, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": "Mo-Su 08:00-18:00",
+        "osm_type": "way",
+        "osm_id": 159000647
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.905086,
+          -6.511663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kolam buaya",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Alternatif Gunung Mas, Cibeureum, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 448834043
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.950089,
+          -6.722209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lembah Cisadane",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Haji Miing, Bambukuning, Putat Nutug, Bogor, 16120",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1301557188
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.66482,
+          -6.468887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Leuwi Pangaduan",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalur Abah Donny, Bojong Koneng, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12399613236
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.906452,
+          -6.600808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lido Lakes",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "8, Watesjaya, Bogor, 16110",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1761598078
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808291,
+          -6.742216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Madagascar Water Theme Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gardenia 12, Sukamanah, Kabasiran, Bogor, 16360",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1389208687
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.572062,
+          -6.352287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Mekarsari Amazing Tourism Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Cileungsi-Jonggol, Mekarsari, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 321967639
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.987995,
+          -6.411604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Mekarsari Amazing Tourism Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Delima Raya, Dayeuh, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2461163280
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.983552,
+          -6.415837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Mesjid Rahmatan Lil Alamin",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tol Bogor–Ciawi–Sukabumi, Pasirjaya, Bogor, 16747",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6375603786
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.807853,
+          -6.732395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Minimania Puncak",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Megamendung, Bogor",
+        "no_kontak": null,
+        "jam_operasional": "Mo-Su 08:00-17:00; PH 08:00-17:00",
+        "osm_type": "way",
+        "osm_id": 1547593482
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.876233,
+          -6.654813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Panorama Pabangbon",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kandang Sapi, Pabangbon, Bogor, 16640",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1298686434
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.590632,
+          -6.616357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Pasir Mukti Kebun Wisata",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Tajur, Pasirmukti, Bogor, 16810",
+        "no_kontak": "+622187943865",
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1711099190
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.903284,
+          -6.51135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Rumpin Eco Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Leuwiliang–Kampung Sawah, Ciguha, Rabak, Bogor, 16350",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1311404767
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.646653,
+          -6.473289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Sereuh Hejo",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "11, Paku Tonggoh, Sadeng, Bogor, 16640",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11871923167
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.584587,
+          -6.543375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Splash Water Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Pine Forest 7, Cikeas Udik, Bogor, 16966",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 363843298
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.934917,
+          -6.396136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Buah Mekarsari",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Mampir Barat, Mampir, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": "Sa-Su,PH 09:00-16:00",
+        "osm_type": "way",
+        "osm_id": 437339684
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.986681,
+          -6.415149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Budaya",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Siliwangi No. 1, Sumurbatu, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 162651703
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.883596,
+          -6.584251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Budaya Sentul City",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Siliwangi No. 1, Bogor, 16810",
+        "no_kontak": "+62 21 87961579",
+        "jam_operasional": "Mo-Su 09:00-04:30",
+        "osm_type": "node",
+        "osm_id": 4330652390
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.882816,
+          -6.584206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Safari Indonesia",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Alternatif Gunung Mas, Tugu Selatan, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 158454846
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.95131,
+          -6.720811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Wisata Wana Griya",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Parung, Kab Bogor",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1466655009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.69103,
+          -6.421528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Terasering Cisalada",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Purwabakti, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11994775346
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.641177,
+          -6.707899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "The Nice Park Rumpin",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Leuwiliang–Kampung Sawah, Ciguha, Rabak, Bogor, 16350",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1303291452
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.644901,
+          -6.471528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Tirta Alam Gunung Leutik",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Kadaka Kampung Bolang, Argapura, Kab Bogor",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1466655469
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.510207,
+          -6.480946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Tirta Bhadrika Swimming Pool",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kemang–Bojong, Bojong, Bogor, 16310",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1408333439
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75336,
+          -6.520415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "villas",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tol Bogor–Ciawi–Sukabumi, Ciadeg, Bogor, 16110",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 160972404
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.815283,
+          -6.725226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Water Kingdom Mekarsari",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Cileungsi-Jonggol, Mekarsari, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": "Tu-Fr 09:00-17:00; Sa-Su,PH 08:00-17:00",
+        "osm_type": "way",
+        "osm_id": 1567112665
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.993707,
+          -6.410294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Waterland",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gandaria, Cipenjo, Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1488611258
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9778,
+          -6.397592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Wisata Gua Lalay Klapanunggal",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Klapanunggal, Bojong, Bogor, 16878",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14067876125
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.962725,
+          -6.469318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "تمان سفاري",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibeureum - Taman Safari, Cibeureum, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 5423161024
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.944778,
+          -6.697003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Calisthenics Park Sempur",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Sempur, Sempur, Bogor Tengah, Bogor, 16129",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6856617694
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.800187,
+          -6.59179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GEDUNG OLAHRAGA",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Atletik, Tanah Sareal, Bogor, 16161",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519881118
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7992,
+          -6.575143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GEDUNG OLAHRAGA",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan RM Tirto Adhi Soerjo, Tanah Sareal, Bogor, 16161",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519881120
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.799042,
+          -6.575403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GEDUNG OLAHRAGA",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan RM Tirto Adhi Soerjo, Tanah Sareal, Bogor, 16161",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 647618590
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.799251,
+          -6.575444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR ASG",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "JL. PORAS",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519877050
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.766676,
+          -6.585555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR Penggilingan",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Penggilingan RT 01 RW 06",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 494654244
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.783981,
+          -6.595759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Klub Bogor Raya",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Danau Bogor Raya, Katulampa, Bogor Timur, Bogor, 16144",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 161841514
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.829208,
+          -6.597395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "LAP. BOLA",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gang Limus, Tajur, Bogor Timur, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2312556394
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82799,
+          -6.634479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lapangan Sempur",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Sempur, Sempur, Bogor Tengah, Bogor, 16129",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1014201022
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.800775,
+          -6.591655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lorena Sports Hub",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Sukabumi No. 66, Bogor selatan, Kota Bogor, 16138",
+        "no_kontak": "+62 811-9004-2966",
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 1545129311
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.843328,
+          -6.657304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Silat Bogor",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Roda, Babakan Pasar, Bogor Tengah, Bogor, 16126",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2007444544
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.805198,
+          -6.609761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Sports Centre",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "N. Gangil, Bogor Selatan, Bogor, 16136",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2399024787
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.804614,
+          -6.639344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Sports Centre",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Blok R, Pamoyanan, Bogor Selatan, Bogor, 16136",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2399024788
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.804893,
+          -6.640937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Pajajaran Sports and Recreation Centre",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Perumahan Taman Pajajaran Tahap 3, Baranangsiang, Bogor Timur, Bogor, 16144",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1736977471
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.824184,
+          -6.618128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Sari Sports and Recreation Centre",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Soleh Iskandar, Cibadak, Tanah Sareal, Bogor, 16166",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 168945713
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.774017,
+          -6.544327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Villa Duta Clubhouse",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Renawijaya, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 157769928
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817281,
+          -6.609963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "VinciMiniSoccer",
+        "kategori": "GOR / Sarana Olahraga",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Batu Hulung, Marga Jaya, Bogor Barat, Bogor, 16116",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1275233397
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74709,
+          -6.566387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "KayP1 Badminton",
+        "kategori": "GOR Bulutangkis",
+        "wilayah": "Kota Bogor",
+        "alamat": "Situ Gede",
+        "no_kontak": null,
+        "jam_operasional": "08:00-22:00",
+        "osm_type": "way",
+        "osm_id": 1370504997
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.744282,
+          -6.554689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kebun Raya Bogor",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Astrid, Paledang, Bogor Tengah, Bogor, 16122",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142680266
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.799392,
+          -6.598035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kebun Raya Gift Shop",
+        "kategori": "Kebun Raya / Hutan Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Otto Iskandardinata, Paledang, Bogor Tengah, Bogor, 16122",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 161622023
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797987,
+          -6.602126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "GOR Pajajaran",
+        "kategori": "Stadion",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Kesehatan No.6, Bogor City, 16162",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 36966894
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797753,
+          -6.577164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Air Mancur",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Jenderal Ahmad Yani, Sempur, Bogor Tengah, Bogor, 16161",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 168094426
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.796872,
+          -6.58096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Alun-Alun Empang",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Alun-Alun Empang, Empang, Bogor Selatan, Bogor, 16132",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 157744373
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.794747,
+          -6.608001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Alun-alun Kota Bogor",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Dewi Sartika, Cibogor, Bogor Tengah, Bogor, 16121",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 254972454
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79145,
+          -6.594877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "AstanaGedeBantarjati",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13892863377
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.804237,
+          -6.580722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Balai Penelitian Tanaman Obat dan Aromatik",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pemutihan, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142919036
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.785988,
+          -6.57609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Bogor Sky Garden",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan R. Saleh S. Bustaman No. 68, Paledang, Bogor Tengah, Bogor, 16122",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14074331187
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.795799,
+          -6.604869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Foodcourt Alun Empang",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Masjid Alun Alun, Empang, Bogor Selatan, Bogor, 16132",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 975637989
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.794659,
+          -6.608257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Griya Anggrek",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Astrid, Paledang, Bogor Tengah, Bogor, 16122",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 157966004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.803282,
+          -6.595416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Inti Farm Bogor",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya KH Abdullah Bin Nuh",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 530197035
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.757495,
+          -6.571098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Kebun Percobaan Cimanggu",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Ciwaringin, Bogor Tengah, Bogor, 16124",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142903702
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.789067,
+          -6.581289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "KP. Lebak LPTI Ciparigi",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gang Masjid RT.002 RW.008, Ciparigi, Bogor Utara, Bogor, 16157",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12156968473
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817928,
+          -6.549802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lapangan Kresna",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Joging Track, Bantarjati, Bogor Utara, Bogor, 16151",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 158816688
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.811159,
+          -6.574273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lapangan Seroja",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan U11, Cibadak, Tanah Sareal, Bogor, 16166",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1292382099
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.777072,
+          -6.538002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Lapangan Tegal Lonceng",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Ciherang, Marga Jaya, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 187061670
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.742047,
+          -6.575041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Marcopolo",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Bukit Cimanggu City Raya, Bogor, 16168",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 169266362
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.783115,
+          -6.547338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "RT 4 Park",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gunung Batu, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 551545848
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.777302,
+          -6.591974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "RUANG TERBUKA HIJAU",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "JL. PERUMDA II",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 158416392
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.812804,
+          -6.630588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Stasiun Cuaca Pendidikan",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Botani Square, Tegallega, Bogor Tengah, Bogor, 16127",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 546653519
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.805407,
+          -6.600452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Bungur Raya",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Bungur Raya No. 20, Cilendek Timur, Bogor Barat, Bogor, 16112",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11542621596
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.781174,
+          -6.57207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Bungur V",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Bungur V, Kedung Waringin, Tanah Sareal, Bogor, 16163",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11542621597
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.781816,
+          -6.572608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman GreenHill",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Greenhill No. 302, bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 762142757
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.771147,
+          -6.601368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman harmoni",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Mekar Wangi, Tanah Sareal, Bogor, 16168",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1038223947
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778738,
+          -6.531917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Heulang",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Bincarung, Tanah Sareal, Bogor, 16161",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142570015
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.802064,
+          -6.569385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "taman kota",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Cibuluh, Bogor Utara, Bogor, 16151",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "relation",
+        "osm_id": 12736904
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.820927,
+          -6.553587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Lodaya",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pangrango, Babakan, Bogor Tengah, Bogor, 16128",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1537727396
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80436,
+          -6.592363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Pemuda Tanpa Narkoba",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Sholeh Iskandar, Cibuluh, Bogor Utara, Bogor, 16151",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 973233249
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.810591,
+          -6.563601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Peranginan",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Jenderal Sudirman, Pabaton, Bogor Tengah, Bogor, 16121",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1737995173
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797145,
+          -6.587176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Pinggir Jalan Gunung Batu",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Mayjen Ishak Djuarsa, Gunung Batu, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 551547490
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775,
+          -6.591139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Sains dan Teknologi Pertanian",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Tentara Pelajar, Ciwaringin, Bogor Tengah, Bogor, 16124",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142903708
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78606,
+          -6.58041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Tengah Jalan",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Pasir Mulya, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 551549169
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775708,
+          -6.600746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "TK YWKA",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Mayor Oking Jayaatmaja, Cibogor, Bogor Tengah, Bogor, 16124",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519537109
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.790265,
+          -6.592849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "woodland",
+        "kategori": "Taman Kota",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Palem Putri II, Curug Mekar, Bogor Barat, Bogor, 16113",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 495517568
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.768401,
+          -6.560124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Air Ball Water Battle",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kelapa, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1743939045
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.821145,
+          -6.622618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Devoyage Bogor",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pabuaran, Mulya Harja, Bogor Selatan, Bogor, 16135",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 986764046
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.795079,
+          -6.638277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Dunebuggy Racetrack",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Parung Banteng, Katulampa, Bogor Timur, Bogor, 16144",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1743939046
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.822127,
+          -6.622878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Eka Lokasari",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Elokasari Plaza, Sukasari, Bogor Timur, Bogor, 16142",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 854210409
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81747,
+          -6.621889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Gazebo Taman Kota Bogor",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Astrid, Paledang, Bogor Tengah, Bogor, 16122",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13727277729
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.800574,
+          -6.597258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Gong Factory Bogor",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Aria Suriawinata, Bogor Barat, Bogor, 16119",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 5862586685
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791858,
+          -6.605668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Istana Batutulis",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Batu Tulis, Batu Tulis, Bogor Selatan, Bogor, 16131",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 158943389
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80778,
+          -6.623251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Istana Batutulis",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gang Mekar Jaya II, Batu Tulis, Bogor Selatan, Bogor, 16131",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 159043674
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808086,
+          -6.62355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Marcopolo Water Adventure",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Bukit Cimanggu City Raya, Bogor, 16168",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1738849051
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.782604,
+          -6.547829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Pasar Anyar",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Dewi Sartika",
+        "no_kontak": null,
+        "jam_operasional": "Mo-Su 21:00-08:00",
+        "osm_type": "way",
+        "osm_id": 120050412
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79214,
+          -6.59163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Psec",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan K.S. Tubun, Cibuluh, Bogor Utara, Bogor, 16151",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7749874885
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.810066,
+          -6.565488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Rivera Outbound & Edutainment",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Bogor Nirwana Residence, Bogor, 16136",
+        "no_kontak": null,
+        "jam_operasional": "Mo-Su 09:00-17:00",
+        "osm_type": "node",
+        "osm_id": 11234824240
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.796497,
+          -6.625053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "SKI",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kelapa, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1827281501
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.819717,
+          -6.621924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Stasiun Tas",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Jambu, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1699822522
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.821353,
+          -6.618648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Taman Air SKI",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Parung Banteng, Katulampa, Bogor Timur, Bogor, 16144",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 161736852
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.822288,
+          -6.62272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "The Jungle Adventure Water Park",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kp Warung Limus, Mulya Harja, Bogor Selatan, Bogor, 16135",
+        "no_kontak": "(0251) 8212 666",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 157739552
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.795457,
+          -6.634584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "The Jungle Fest",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Bogor Nirwana Residence, Jalan Pahlawan, Bogor Selatan, Mulyaharja, Bogor Sel., Kota Bogor, Jawa Barat 16135",
+        "no_kontak": null,
+        "jam_operasional": "closed",
+        "osm_type": "way",
+        "osm_id": 519833347
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.785588,
+          -6.641978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Warung Jambu",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Akses Plaza Jambu Dua, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 71075909
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.807138,
+          -6.570613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Waterslide",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kp Warung Limus, Mulya Harja, Bogor Selatan, Bogor, 16135",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 159085110
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.795554,
+          -6.634103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_taman": "Zipline",
+        "kategori": "Tempat / Wahana Liburan",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Parung Banteng, Katulampa, Bogor Timur, Bogor, 16144",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1743939048
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.821938,
+          -6.622754
+        ]
+      }
+    }
+  ]
 }

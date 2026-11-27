@@ -35,6 +35,16 @@ export default function KatalogData() {
           <p className="mt-1 text-sm text-[var(--abu)]">
             {total} fasilitas terdaftar, dalam format GeoJSON dengan {KOLOM.length} kolom kategori.
           </p>
+          <p className="mt-1 text-xs text-[var(--abu)]">
+            Data geospasial bersumber dari ©{" "}
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-2">
+              OpenStreetMap contributors
+            </a>{" "}
+            di bawah lisensi{" "}
+            <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-2">
+              ODbL
+            </a>.
+          </p>
         </div>
         <a
           href="/api/katalog"

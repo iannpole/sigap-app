@@ -1,552 +1,6946 @@
 {
-    "type": "FeatureCollection",
-    "name": "rs_bogor_lengkap",
-    "crs": {
-        "type": "name",
-        "properties": {
-            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-        }
+  "type": "FeatureCollection",
+  "name": "rs_bogor_lengkap",
+  "metadata": {
+    "source": "OpenStreetMap via Overpass API",
+    "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "fetchedAt": "2026-11-26T19:05:57.764Z",
+    "osmBaseTimestamp": "2026-11-26T19:03:48Z",
+    "bbox": [
+      -6.788516,
+      106.40122,
+      -6.302249,
+      107.227782
+    ],
+    "license": "Open Data Commons Open Database License (ODbL) v1.0 - https://opendatacommons.org/licenses/odbl/",
+    "attribution": "© OpenStreetMap contributors - https://www.openstreetmap.org/copyright"
+  },
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Afiat",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pagelaran Ciomas, Sindang Barang, Padasuka, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11936100908
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.759276,
+          -6.590143
+        ]
+      }
     },
-    "features": [
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS PMI Bogor",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -6.598717
-                      , 106.801366
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSUD Kota Bogor",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.772579,
-                    -6.576922
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "Siloam Hospitals Bogor",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.809315,
-                    -6.591605
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS EMC Sentul",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.866500,
-                    -6.568300
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Hermina Bogor",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.775800,
-                    -6.564500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Azra Bogor",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.806600,
-                    -6.579400
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Karya Bhakti Pratiwi",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.741000,
-                    -6.562000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Medika Dramaga",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.738500,
-                    -6.565800
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Melania",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.805500,
-                    -6.611100
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Vania",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.805000,
-                    -6.608000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Salak",
-                "kategori": "Rumah Sakit Militer",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.794600,
-                    -6.587800
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSUD Cibinong",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.837500,
-                    -6.481200
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Sentra Medika Cibinong",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.848000,
-                    -6.471500
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS FMC (Family Medical Center)",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.814300,
-                    -6.536700
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Mulia Pajajaran",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.807800,
-                    -6.584100
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "Bogor Medical Center (BMC)",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.810500,
-                    -6.605300
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Marzoeki Mahdi",
-                "kategori": "Rumah Sakit Jiwa/Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.779500,
-                    -6.582200
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Islam Bogor",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.797200,
-                    -6.568100
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSPG Cisarua",
-                "kategori": "Rumah Sakit Paru",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.940000,
-                    -6.674000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSUD Ciawi",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.845000,
-                    -6.653000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSUD Leuwiliang",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.626000,
-                    -6.577000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSUD Cileungsi",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.975000,
-                    -6.402000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Hermina Mekarsari",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.970000,
-                    -6.398000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Mary Cileungsi",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.965000,
-                    -6.391000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS MH Thamrin Cileungsi",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.980000,
-                    -6.410000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Permata Jonggol",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    107.030000,
-                    -6.460000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Annisa Citeureup",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.875000,
-                    -6.505000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Bina Husada Cibinong",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.865000,
-                    -6.485000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Trimitra Cibinong",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.845000,
-                    -6.495000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Citama Bojong Gede",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.790000,
-                    -6.490000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Harapan Sehati",
-                "kategori": "Rumah Sakit Umum",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.800000,
-                    -6.500000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSIA Nuraida",
-                "kategori": "Rumah Sakit Ibu dan Anak",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.815000,
-                    -6.580000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSIA Bunda Suryatni",
-                "kategori": "Rumah Sakit Ibu dan Anak",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.795000,
-                    -6.555000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RSIA Sawojajar",
-                "kategori": "Rumah Sakit Ibu dan Anak",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.790000,
-                    -6.575000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS dr. Hasan Toto (Lanud Atang Sendjaja)",
-                "kategori": "Rumah Sakit Militer",
-                "wilayah": "Kabupaten Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.755000,
-                    -6.535000
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "nama_faskes": "RS Bhayangkara Polresta Bogor",
-                "kategori": "Rumah Sakit Polri",
-                "wilayah": "Kota Bogor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    106.795000,
-                    -6.595000
-                ]
-            }
-        }
-    ]
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Barka",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cisarua, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11977422983
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.939497,
+          -6.687169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Bunda 3 Laladon",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Dramaga, Marga Jaya, Ciherang, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11932996000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.750796,
+          -6.573319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Ceria",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Bendera 2, Cilebut Barat, Bogor, 16710",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14127601330
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79846,
+          -6.530783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Cinta Sehat",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Cibanteng, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11939889574
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.722233,
+          -6.562876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Cipayung",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cipayung Girang, Bogor, 16770",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11968123601
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.902984,
+          -6.650022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Cipayung Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan KSR Dadi Kusmayadi No. 28, Cibinong, Jawa Barat",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7428863208
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.830177,
+          -6.473611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Delta",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Labuan-Cianjur, Marga Jaya, Dramaga, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11934084395
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.737968,
+          -6.568068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Dramaga",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Dramaga/Batas Kota Bogor–Ciherang, Ciherang, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11932003500
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.746122,
+          -6.579635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Eksa Sehat Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Atang Senjaya, Pasirgaok, Bogor, 16253",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287230882
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.718422,
+          -6.54165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Elgama",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Ciomas, Padasuka, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286969792
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.759852,
+          -6.600987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Gama",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Bojong Gede - Cilebut, Kedungwaringin, Bogor, 16923",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13227442784
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.794869,
+          -6.49714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Gama",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Bendera 2, Cilebut Barat, Bogor, 16710",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13806172568
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797333,
+          -6.53063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Hankam Raya",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Kopo, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11976794424
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.926611,
+          -6.670804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Jembatan Cinangneng",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Kampungeurih, Bojongjengkol, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11939343416
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.704205,
+          -6.556418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek K24",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tegar Beriman, Bojongbaru, Bogor, 16926",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7138972947
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.811244,
+          -6.481613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Kasih",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak No. 38, Ciawi, Bogor",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 794210585
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.852361,
+          -6.661095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Lubna Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Pabuaran Kaum, Cibanteng, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11939360983
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.711991,
+          -6.558832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek PNC",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Leuwliang-Bogor, Bojongrangkas, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11939105117
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.697524,
+          -6.554767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Qairen Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pagelaran Ciomas, Sindang Barang, Laladon, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11936113675
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.758113,
+          -6.582847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Sehat Farma 2",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Cibanteng Atas, Cihideunghilir, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11939866223
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.718249,
+          -6.563101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Sehat Raga Dua",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak No. 360, Ciawi, Bogor",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7428157377
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.852462,
+          -6.661151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Sinarsari",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pasar Dramaga–Petir, Sinarsari, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11934096259
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.732113,
+          -6.577679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Subur Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Letnan Sukarna, Ciampea, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287234502
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.693317,
+          -6.544907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Sukma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Leuwliang-Bogor, Bojongrangkas, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287312073
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.698688,
+          -6.554924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Tugu Utara",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Tugu Utara, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11978292586
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.955894,
+          -6.685723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Utama",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Ciomas, Ciomas Rahayu, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13733742767
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.767683,
+          -6.602511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Bendungan Mubarak",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Gadog, Bogor, 16720",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11949639149
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.861841,
+          -6.654898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Cibadak",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Labuan-Cianjur, Cibadak, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11982052346
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.688741,
+          -6.559398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Cicadas",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Mercedez Benz, Cicadas, Bogor, 16964",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7428267911
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.928312,
+          -6.431628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Dunia Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cibeureum, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11977322695
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.94044,
+          -6.687486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Elgama 2",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Labuan-Cianjur, Bojongrangkas, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1292266142
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.693489,
+          -6.556899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Harrison",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Ruko Commercial Park No. F No. 8, Kabupaten Bogor, 16820",
+        "no_kontak": null,
+        "jam_operasional": "Mo-Su 09:00-22:00",
+        "osm_type": "node",
+        "osm_id": 9147171811
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.96843,
+          -6.367004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Guardian",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Somerset 1, Ciangsana, Bogor, 16968",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 14246115696
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.959021,
+          -6.364345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Dramaga - Bubulak, Babakan Raya, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286451849
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.736133,
+          -6.566704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Dramaga, Marga Jaya, Bogor Barat, Bogor, 16116",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286502262
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.747809,
+          -6.572715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Bojong Gede - Cilebut, Bojonggede, Bogor, 16923",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1441595885
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.795721,
+          -6.48701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Ciomas, Pagelaran, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286967631
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.760988,
+          -6.601774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Pabuaran Kaum, Cibanteng, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287344618
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.713047,
+          -6.559474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11951805895
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.899427,
+          -6.649629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "My Apotik",
+        "kategori": "Apotek",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Haji Syape'i, Bojongbaru, Bogor, 16926",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7138972960
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808757,
+          -6.481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Bidan Dede Qoriah",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Lingkar Puspanegara, Puspanegara, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 538194433
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.882306,
+          -6.479929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Bidan Lilis Suryati S.st",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cijulang Rt 04 Rw 05 Desa Kopo Kecamatan Cisarua",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1047002252
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.895338,
+          -6.658634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Dian Wahyu Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Babakan Madang, Citaringgul, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 651887482
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.852093,
+          -6.559366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik 212 Dokter 24 Jam",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pagelaran Ciomas, Sindang Barang, Laladon, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11936177976
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.758777,
+          -6.586329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Amanah 24 Jam",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Pabuaran Kaum, Cibanteng, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286501954
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.713475,
+          -6.560149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Ananta Dokter 24 Jam",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Kampungeurih, Bojongjengkol, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287341998
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.703685,
+          -6.556301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Asri Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Ciomas, Padasuka, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286967509
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.761699,
+          -6.601689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Azalia",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Bumi Mutiara, Kabupaten Bogor",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1498735022
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.976675,
+          -6.326726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Bendungan 24 Jam",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Gadog, Bogor, 16720",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11949638648
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.86188,
+          -6.65489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Cibulan",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cisarua, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1291972041
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.934978,
+          -6.682883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Dr Katili",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Dramaga, Marga Jaya, Bogor Barat, Bogor, 16116",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 481755407
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.747857,
+          -6.572812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Farfa",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Dramaga - Bubulak, Babakan Doneng, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11949327572
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.732359,
+          -6.562628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Gadog Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Gadog, Bogor, 16770",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11949656164
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.862546,
+          -6.654734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Giga Anugerah Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Cibanteng, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1536103696
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71638,
+          -6.562106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Hanna Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cilember, Bogor, 16770",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9339458405
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.909813,
+          -6.652438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "klinik l'syifa",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Mayor Oking, Karang Asem Barat, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 489540986
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.880659,
+          -6.488172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Medika Asri",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Gadog, Bogor, 16770",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1288630705
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.867057,
+          -6.65346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Medika Dramaga",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Masjid, Babakan Doneng, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286501195
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.729237,
+          -6.562276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Medika Siaga",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Kopo, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1291941610
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.920579,
+          -6.66416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Medika Utama",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Garuda, Padasuka, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 646919321
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.759052,
+          -6.589559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Bima",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cibeureum, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1291974734
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.937782,
+          -6.687102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama dan Apotek Bela Negara",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Anyar, Sukahati, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1463685785
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.878947,
+          -6.525623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Dr. Abdul Radjak",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Abdul Radjah Cipayung",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1046808949
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.891584,
+          -6.650634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama IPB Dramaga",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tanjung, Babakan Tengah, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 187020950
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.726865,
+          -6.556402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Rawat Jalan Agung Setio Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tol Bogor–Ciawi–Sukabumi, Cisalada, Bogor, 16110",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 1109909971
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.803008,
+          -6.7391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Rawat Jalan Zam Zam Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kampung Leuwikopo, Leuwikopo, Babakan, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287417682
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.724381,
+          -6.563363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama SPN Polda Metro Jaya",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Ciawai-Benda, Srogol, Bogor, 16110",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1282229424
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.820005,
+          -6.739773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Waga Sehat Sentosa",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tegal Waru, Tegalwaru, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287543239
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.700629,
+          -6.568312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Safari Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Batulayang, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11978028705
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.94413,
+          -6.686504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Salsabilla",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Cikaret No. 70, 16916",
+        "no_kontak": "+62 21 87905768",
+        "jam_operasional": "24 Jam",
+        "osm_type": "node",
+        "osm_id": 12913002302
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.844518,
+          -6.476533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Sarua Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Kopo, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11976773326
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.92614,
+          -6.669645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Seulanga",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan HR Lukman No. No.34B, Cibinong, Kabupaten Bogor, 16917",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11932895659
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.852009,
+          -6.47018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Tugu",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Tugu Utara, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1292092347
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9559,
+          -6.685695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Mutiara Nadhifa",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Tanjakan Bojong, Bumi Mutiara, Bojong Kulur, Bogor, 16969",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1044668609
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.970889,
+          -6.331138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Pelita Medical Center",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Leuwliang-Bogor, Bojongrangkas, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287310761
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.697575,
+          -6.554843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu Anggrek IV Desa Pasirlaja",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pasar Ciluar, Pasirlaja, Bogor, 16710",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 10000807406
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.833526,
+          -6.546135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu Flamboyan",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Garuda No. Rt 03/07 Btn Puskopad, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11413147524
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.698604,
+          -6.541188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu Mawar 2",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gang Pemuda Rt 01/ Rw 04 Desa Cipayung Kecamatan Megamendung",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 826053280
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.887724,
+          -6.65115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu Melati",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Kp. Benteng, Ciampea, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11521318177
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.69811,
+          -6.545096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesman Citeureup",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Lingkar Puspanegara, Puspanegara, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 538194436
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.882555,
+          -6.481135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sunat",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pasar Dramaga/Batas Kota Bogor–Petir, Ciherang, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 495324595
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.740692,
+          -6.57439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sunat Asy Syifa",
+        "kategori": "Klinik",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cibadak-Ciampea, Tanjakancinangneng, Cibanteng, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287342775
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.706663,
+          -6.557403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Bantarjaya",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Atang Senjaya, Bantarjaya, Bogor, 16253",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287083617
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.737743,
+          -6.539035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Cangkurawok",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cangkurawok, Situ Gede, Cikarawang, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286262555
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.736976,
+          -6.551806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Ciangsana",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Ciangsana, Ciangsana, Bogor, 16968",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 363865324
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.951851,
+          -6.367943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Ciapus",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Ciomas Hill Subsidi, Sukamakmur, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287029949
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75118,
+          -6.612859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Cibulang",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak, Cisarua, Bogor, 16750",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1291971859
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.934342,
+          -6.68216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Cimanggis",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Tonjong, Cimanggis, Bogor, 16924",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12943265012
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775434,
+          -6.505439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Ciomas",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kereteg–Petir, Pagelaran, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287032252
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.759443,
+          -6.601798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Desa Cipayung Girang",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak Cipayung No.22 Desa Cipayung Girang",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1047063807
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.907077,
+          -6.649776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Dramaga",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Dramaga/Batas Kota Bogor–Ciherang, Ciherang, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286455288
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.746532,
+          -6.581402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Kampung Manggis",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kampung Manggis–Sirnasari, Cereme, Dramaga, Bogor, 16682",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286452881
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.737667,
+          -6.57768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Laladon",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Mawar, Laladon, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 480592542
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.758177,
+          -6.581358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Leuwinutug",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kp Jolok Setu, Leuwinutug, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 587612016
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.859153,
+          -6.511761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "PUSKESMAS PEMBANTU",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tegal Mandiri, Kamung Coblang Desa Sukakarya",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1046717191
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.896978,
+          -6.67398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Tajurhalang",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Cendrawasih, Tajurhalang, Bogor, 16931",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12943265011
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.758262,
+          -6.480419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Tenjo",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tenjo–Singabangsa/Batas Kabupaten Tangerang, Leuweunggedemesjid, Tenjo, Bogor, 16370",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 478755238
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.459945,
+          -6.328581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "UPT Puskesmas Ciampea",
+        "kategori": "Puskesmas",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Letnan Sukarna No. No. 32, Ciampea, Bogor, 16620",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287235255
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.692262,
+          -6.54569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSIA Assalam",
+        "kategori": "Rumah Sakit Ibu dan Anak",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Bogor KM 46,7",
+        "no_kontak": "(021)8753724",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1097716380
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.843359,
+          -6.500185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSIA Permata Pertiwi Citeureup",
+        "kategori": "Rumah Sakit Ibu dan Anak",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Mayor Oking, Karang Asem Barat, Bogor, 16810",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9733862828
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.877769,
+          -6.487095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSAU Dr. M. Hassan Toto",
+        "kategori": "Rumah Sakit Militer",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Sardjio Nomor 1",
+        "no_kontak": "08111137006",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1097711751
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.762392,
+          -6.544182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Paru Dr. M. Goenawan Partowidigdo",
+        "kategori": "Rumah Sakit Paru",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Puncak Raya Km. 83",
+        "no_kontak": "+62 251 8253630",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 277762806
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.939516,
+          -6.688174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Aude Dental",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan duta mekar asri blok r4",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12690997568
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.976326,
+          -6.409042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Balai Besar Rehabilitasi BNN",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Ciawai-Benda, Watesjaya, Bogor, 16110",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 166431632
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.813706,
+          -6.745532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Eka Hospital Cibubur",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Kota Wisata Kav. V2, Nagrak, Kecamatan Gunung Putri, Kabupaten Bogor, Provinsi Jawa Barat 16967",
+        "no_kontak": "02150855555",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 782870839
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.954419,
+          -6.385019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Citra Medika",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Citra Indah Utama, Kabupaten Bogor, 16830",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 502103660
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.043227,
+          -6.445767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Nayaka Husada (BPJS Kesehatan Faskes 1)",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Bukit Menteng, Kabupaten Bogor, 16830",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 8353736790
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.041614,
+          -6.443947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik pijat tunanetra budaya sehat",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Andalas No. blok o5 no 40.",
+        "no_kontak": "+62 81287703255",
+        "jam_operasional": "Mo-Su 10:00-22:00",
+        "osm_type": "node",
+        "osm_id": 4449576290
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.973231,
+          -6.413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Medika",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Griya Kenari Mas Blok B2 Cileungsi Bogor",
+        "no_kontak": "021-8230426",
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1752506570
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.637131,
+          -6.576231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu Chedi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Chedi, Pondok Rajeg, Bogor, 16914",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 8897577981
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.816414,
+          -6.460519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Praktek dokter umum pagi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "bogor, 16167",
+        "no_kontak": "+62 8815849882",
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2641842068
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.798727,
+          -6.550112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Ciawi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jenderal Hoegeng Iman Santoso, Bendungan, Bogor, 16720",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 164452490
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.855722,
+          -6.663429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Cijeruk",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "RE. Sumantadirja No. 10, 4, Cijeruk, Bogor, 16740",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 13859326699
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.796372,
+          -6.673853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Parung",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Parung, Parung, Bogor, 16330",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2052421657
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.732912,
+          -6.420264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu Sukawangi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Sukawangi, Sukamakmur, Bogor, 16830",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 707149071
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.051227,
+          -6.649627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas PONED Ciawi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Jenderal Hoegeng Iman Santoso, Bendungan, Bogor, 16720",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 10711818769
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.855329,
+          -6.663065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Annisa",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Karanggan No.2",
+        "no_kontak": "021-8756780",
+        "jam_operasional": "24 Jam",
+        "osm_type": "node",
+        "osm_id": 4345315789
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.870342,
+          -6.482857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Citama",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Pabuaran No.52, Pabuaran, Kec. Bojong Gede, Bogor, Jawa Barat 16320",
+        "no_kontak": "081189999046",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 785009246
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.796811,
+          -6.461157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS EMC Sentul",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan MH Thamrin Kavling 57, Sentul City, Bogor, Jawa Barat",
+        "no_kontak": "021-29672977",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1361089504
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.853785,
+          -6.566881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS FMC",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Jakarta-Bogor KM. 51",
+        "no_kontak": "02518662391",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 783795079
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82745,
+          -6.534036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Harapan Sehati",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Tegar Beriman No. 9F, Bojong Gede, Bogor, 16920",
+        "no_kontak": "+62 21 8797 2380",
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 783905514
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.805263,
+          -6.481135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Karya Bhakti Pratiwi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Dramaga Km. 7, Kabupaten Bogor, Jawa Barat",
+        "no_kontak": "0251-8626868",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 784165543
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73832,
+          -6.569574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Pena 98",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Pemuda No. 36",
+        "no_kontak": "021-75685446",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1295348293
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.688607,
+          -6.379791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Permata Jonggol",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl.Raya Jonggol No. 1A",
+        "no_kontak": "021-89931222",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 503262103
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.053557,
+          -6.438386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Rumah Sehat Terpadu",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Parung KM 42 Bogor",
+        "no_kontak": "0251 861 8651",
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9677845026
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.728574,
+          -6.472592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Sentosa Bogor",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Kemang No. 18",
+        "no_kontak": "0811-1910-188",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1049824170
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.751148,
+          -6.495223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Sentra Medika Cibinong",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Mayor Oking Jaya Atmaja No. 9, Cibinong - Bogor",
+        "no_kontak": "021-87909999",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519292932
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.864987,
+          -6.480701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Trimitra",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Bogor KM 43, Cibinong",
+        "no_kontak": "8763055",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 782991397
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.847276,
+          -6.47453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSUD Bakti Pajajaran",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan KSR. Dadi Kusmayadi No.27 Cibinong – Bogor",
+        "no_kontak": "021-8753487",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 783792309
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.831647,
+          -6.473714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSUD DR. K.H. Idham Chalid",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Puncak Nomor 479, Ciawi, Bogor, Jawa Barat",
+        "no_kontak": "0251-8240797",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 783006136
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.853032,
+          -6.660216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSUD R. Moh. Noh Nur",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Leuwiliang, Kabupaten Bogor",
+        "no_kontak": "(0251)8643290",
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 1752239081
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.627491,
+          -6.574794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSUD RH. Satibi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jl. Raya Cileungsi - Jonggol No.KM. 10, Cipeucang, Kec. Cileungsi, Kabupaten Bogor, Jawa Barat 16820, Cileungsi, Kabupaten Bogor",
+        "no_kontak": "+62 21 89934667",
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12662436214
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.048592,
+          -6.432908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Bina Husada",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Jakarta-Bogor No.101, Ciriung, Cibinong, Bogor, Jawa Barat 16917",
+        "no_kontak": "021-87911000",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 782917284
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.863685,
+          -6.473061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Hermina Ciawi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Gadog",
+        "no_kontak": "02518407575",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1288619574
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.864833,
+          -6.652971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Hermina Mekarsari",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Cileungsi -Jonggol No.KM 1, RT.4/RW.4, Cileungsi Kidul, Bogor, Jawa Barat 16820",
+        "no_kontak": "021-29232525",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 892608432
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.976726,
+          -6.405734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Mary Cileungsi Hijau",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Narogong, Cileungsi, Bogor Regency, 16820",
+        "no_kontak": "021 - 8249 2222",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 934143061
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.969382,
+          -6.400062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit MH Thamrin Cileungsu",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Raya Narogong No.KM, RW.5, Limus Nunggal, Kecamatan Cileungsi, Kabupaten Bogor, Provinsi Jawa Barat 16770",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 782883695
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.970419,
+          -6.375299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Toko Obat Hudaybi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Susukan, Pabuaran, Bogor, 16921",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 10738279254
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.798375,
+          -6.467433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "UPT Puskesmas Rumpin",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kabupaten Bogor",
+        "alamat": "Jalan Kampung Sawah–Janala, Panoongan, Rumpin, Bogor, 16350",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1296218251
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.639082,
+          -6.444507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek 99",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan, Empang, Bogor Selatan, Bogor, 16131",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984917199
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.804791,
+          -6.616903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Afiat Binarum",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kebon Pedes, Kebon Pedes, Tanah Sareal, Bogor, 16162",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12569832663
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.801046,
+          -6.56671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Al-Fath 21",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. KH. R. Abdullah Bin Nuh No.99, RT.05/RW.04, Cibadak, Kec. Tanah Sereal, Kota Bogor, Jawa Barat 16164",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7428163848
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.776919,
+          -6.556856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek As Syifa",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Letjen Ibrahim Adjie, Sindang Barang, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11934915393
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.763603,
+          -6.580649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Askia",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan R.E. Abdullah No. 2",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1422646439
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.779719,
+          -6.600719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Askia",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Brigjen Saptaji Hadi Prawira, Cilendek Barat, Bogor Barat, Bogor, 16112",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11936009804
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.766766,
+          -6.569462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Askia",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Taman Cimanggu, Kedung Waringin, Tanah Sareal, Bogor, 16163",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11944407071
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.782758,
+          -6.564468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek BTU",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Letjen Ibrahim Adjie, Loji, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11939741830
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.771042,
+          -6.584666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Budi",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Veteran, Pasir Jaya, Bogor Barat, Bogor, 16119",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11946173399
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.779873,
+          -6.596361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Bunda Pancasan",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raden Arya Surialaga, Pasir Kuda, Bogor Barat, Bogor, 16119",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984926377
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.788947,
+          -6.60715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Century",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Elokasari Plaza, Sukasari, Bogor Timur, Bogor, 16142",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11986491982
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817355,
+          -6.621802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Cordelia",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Mayjen Ishak Djuarsa, Gunung Batu, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11945108478
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775544,
+          -6.591496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Delfi",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Letjen Ibrahim Adjie, Sindang Barang, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11934888886
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.762713,
+          -6.579918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Deli",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Pakuan, Bogor Selatan, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 2329700579
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.822421,
+          -6.627218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Deli",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Aria Surialaga, Pasir Kuda, Bogor Barat, Bogor, 16119",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984837832
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.779867,
+          -6.601394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Deli Tajur",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Tajur, Bogor Timur, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11986507606
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.822655,
+          -6.627073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Delta",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gang Sukajadi, Bondongan, Bogor Selatan, Bogor, 16131",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9028461893
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797555,
+          -6.608835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Desma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Aria Suriawinata, Bogor Barat, Bogor, 16119",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984917311
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791978,
+          -6.604995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek DNA Favorit",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Pakuan, Bogor Selatan, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11987092716
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.828682,
+          -6.636331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Gunung Batu",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Mayjen Ishak Djuarsa, Gunung Batu, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11945102139
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.776789,
+          -6.592856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek JagJag Waringkas",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan R.E. Abdullah, Pasir Jaya, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984828285
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.779263,
+          -6.598261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Jaya Medika",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Taman Cimanggu, Kedung Waringin, Tanah Sareal, Bogor, 16163",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11943548620
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778756,
+          -6.559118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek K-24",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Ciomas, Pasir Mulya, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 1394456725
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.774004,
+          -6.601665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek K24",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Jenderal Sudirman, Sempur, Bogor Tengah, Bogor, 16121",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11955328499
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797143,
+          -6.587405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Kencana",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Siliwangi, Gudang, Bogor Tengah, Bogor, 16142",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11985092607
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.804555,
+          -6.610239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Khanza Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Taman Cimanggu, Cibadak, Tanah Sareal, Bogor, 16163",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11944111096
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778021,
+          -6.557586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Mika",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Adnawijaya, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11992850885
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81133,
+          -6.569418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Mulia",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Tumenggung Wiradiredja, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1293926437
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817048,
+          -6.590572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Pakuan Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Adnawijaya, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11992873199
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.813221,
+          -6.569816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Paledang Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Tanjakan Pala, Paledang, Bogor Tengah, Bogor, 16122",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11965897339
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.792971,
+          -6.601375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Pancasan",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raden Arya Surialaga, Pasir Jaya, Bogor Barat, Bogor, 16119",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984926673
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78879,
+          -6.606829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Pangestu",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Siliwangi, Sukasari, Bogor Timur, Bogor, 16142",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984996725
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.812428,
+          -6.618605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek SBS Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Ahmad Adnawijaya, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11994325261
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.816631,
+          -6.588216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Sehat",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Mayjen Ishak Djuarsa, Gunung Batu, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142490009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778488,
+          -6.594629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Sehat Kota Bogor",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan, Empang, Bogor Selatan, Bogor, 16132",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11966332062
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.798345,
+          -6.610037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Sentral",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Palayu Raya, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11997885052
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.812986,
+          -6.581572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Shafana",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Labuan-Cianjur, Marga Jaya, Bogor Barat, Bogor, 16116",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11934078811
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.740476,
+          -6.572233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Sindang Barang",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Letjen Ibrahim Adjie, Loji, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11936152875
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.769079,
+          -6.582445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Syafaa Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Cifor, Bubulak, Bogor Barat, Bogor, 16115",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11934832249
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.755589,
+          -6.570055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Syakila Farma 3",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Letjen Ibrahim Adjie, Sindang Barang, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286804655
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76117,
+          -6.579183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Ummi",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Masjid Alun Alun, Empang, Bogor Selatan, Bogor, 16132",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11966308205
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79501,
+          -6.608504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Villa Duta",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pajajaran Indah, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11985432228
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.814202,
+          -6.612054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Yapni",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Tajur, Bogor Timur, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11986508829
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.821621,
+          -6.625875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Yumna Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Dramaga, Marga Jaya, Bogor Barat, Bogor, 16116",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11933939112
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.744181,
+          -6.572848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Zam Zam Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Labuan-Cianjur, Marga Jaya, Dramaga, Bogor, 16680",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11934094632
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73981,
+          -6.57109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Zam Zam Farma 2",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kyai Haji Raden Abdullah Bin Nuh, Cilendek Barat, Bogor Barat, Bogor, 16112",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11964293287
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.761897,
+          -6.565383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Zam Zam Farma 3",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan, Empang, Bogor Selatan, Bogor, 16132",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11966325721
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.796016,
+          -6.607841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotek Zentrum 3",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Semplak, Semplak, Bogor Barat, Bogor, 16114",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11937188236
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.761459,
+          -6.555247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Balekambang",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Batu Tulis, 16133",
+        "no_kontak": null,
+        "jam_operasional": "Mo-Sa 08:30-20:00",
+        "osm_type": "way",
+        "osm_id": 173870769
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808539,
+          -6.622168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Deli",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "jl. malabar",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 163110514
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.806181,
+          -6.595704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Empang",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan, Bondongan, Bogor Selatan, Bogor, 16131",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984937853
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.803266,
+          -6.613546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Kita Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Dr. Sumeru, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11947632184
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.779658,
+          -6.583538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Mandapa",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11986174135
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.810174,
+          -6.609038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Medika",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Surya Kencana, Babakan Pasar, Bogor Tengah, Bogor, 16126",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11985290004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.800575,
+          -6.605677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Nala",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Medika IA, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286953798
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.776217,
+          -6.57983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik prima",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "jl. Padjajaran",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 158372309
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80518,
+          -6.593011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Rosalina",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Surya Kencana, Gudang, Bogor Tengah, Bogor, 16126",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11985202830
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.802042,
+          -6.607777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Satria",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gang Karet, Tanah Sareal, Bogor, 16161",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11959202495
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.799686,
+          -6.57723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Sehat",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan K.S. Tubun, Cibuluh, Bogor Utara, Bogor, 16151",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11965750937
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.810001,
+          -6.565418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Taman Sari",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Dr. Sumeru, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11947625790
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778192,
+          -6.582094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Apotik Yasa",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan DR. Sumeru, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11947101708
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.783715,
+          -6.586801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Century",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Akses Plaza Jambu Dua, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6227362804
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808481,
+          -6.569705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Century",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Tol Lingkar Luar Bogor, Kedung Badak, Tanah Sareal, Bogor, 16164",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11964292911
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.790775,
+          -6.561225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Dan Dan",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Adnawijaya, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11992865715
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.812795,
+          -6.569756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Dan Dan",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Palayu Raya, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11997904260
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.813194,
+          -6.581649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Deka Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Pakuan, Bogor Selatan, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11987135105
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.829149,
+          -6.636636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Guardian",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Sukajaya 3, Tajur, Bogor Timur, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11987056233
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.826777,
+          -6.633493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Insinyur Haji Djuanda, Paledang, Bogor Tengah, Bogor, 16122",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142570120
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.794399,
+          -6.600048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Brigjen Saptaji Hadi Prawira, Cilendek Barat, Bogor Barat, Bogor, 16112",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 494662916
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77057,
+          -6.574132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "kimia farma Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pacilong, Kebon Pedes, Tanah Sareal, Bogor, 16162",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 12569832395
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.800929,
+          -6.566296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Merdeka",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 158840499
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.788519,
+          -6.594551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Semplak, Semplak, Bogor Barat, Bogor, 16114",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11937124020
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.762681,
+          -6.559561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Kimia Farma Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan R.E. Abdullah, Pasir Mulya, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984564694
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.779318,
+          -6.60067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Medika",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan, Bondongan, Bogor Selatan, Bogor, 16132",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1394077542
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.798703,
+          -6.609925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Naga Farma",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Veteran, Kebon Kalapa, Bogor Tengah, Bogor, 16125",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11946379449
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.785009,
+          -6.595169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Oke Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Muara Sari, Bogor Selatan, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11987161922
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.834737,
+          -6.639916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Sawojajar",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Sawo Jajar, Pabaton, Bogor Tengah, Bogor, 16121",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6227113888
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.794189,
+          -6.588357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Watsons Apotek",
+        "kategori": "Apotek",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pajajaran, Babakan, Bogor Tengah, Bogor, 16128",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11960702007
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.804971,
+          -6.59044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "7 Glow Clinic",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Sobana, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11997978070
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.812385,
+          -6.581011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "B Klinik Pratama Clinic",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Tol Lingkar Luar Bogor, Kedung Jaya, Tanah Sareal, Bogor, 16164",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11941850120
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.788353,
+          -6.560591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "bidan mutia",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "jl. malabar No. 23",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 503086411
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.807707,
+          -6.592793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "DNA Favorit",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Pakuan, Bogor Selatan, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11987064036
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.828728,
+          -6.636364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Estrella Clinic",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Sobana, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11997892534
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.815681,
+          -6.581891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "FDC Dental Clinic",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11959377413
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80899,
+          -6.570652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "FDC Dental Clinic",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Adnawijaya, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11993053577
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817914,
+          -6.580888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Hanifa Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Sindangbarang Jero, Sindang Barang, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11962760087
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.760627,
+          -6.573943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Jusmine Beauty Clinic",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Brigjen Saptaji Hadi Prawira, Cilendek Barat, Bogor Barat, Bogor, 16112",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11936068129
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.769658,
+          -6.573831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik 24 Jam Citra",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Brigjen Saptadi RW 9",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 495515168
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.765499,
+          -6.568381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik 24 Jam Dr. Sunardi",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Aria Suriawinata, Bogor Barat, Bogor, 16119",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9800551955
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.792187,
+          -6.60676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik 24 Jam Prima",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan RT 03/18",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519201230
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.801744,
+          -6.612312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Afiah",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan M.A. Salmun",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 588844428
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.789395,
+          -6.587613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Arkatama",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Destarata 2, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11993653627
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817929,
+          -6.582607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Assyifa",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kali Murni, Kencana, Tanah Sareal, Bogor, 16167",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519815753
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.792753,
+          -6.533475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Dr Sunardi",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Veteran, Kebon Kalapa, Bogor Tengah, Bogor, 16125",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 1288199480
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.785262,
+          -6.595177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Dr. Budi Suherman",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gang Langgar, Kencana, Tanah Sareal, Bogor, 16167",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519815754
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.787216,
+          -6.534235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Dyanza",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Mayjen Ishak Djuarsa, Gunung Batu, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 201328512
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.776501,
+          -6.593111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Galaxy Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Tajur, Bogor Timur, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11986521269
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.821854,
+          -6.626029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Ibnu Sina",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Nyi Raja Permas, Cibogor, Bogor Tengah, Bogor, 16124",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 5065786797
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791605,
+          -6.593118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Korpri",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Raya Pajajaran",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 515440534
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.809867,
+          -6.608741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Mata dr. Hasri Ainun Habibie",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Medika 1C, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142616973
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778989,
+          -6.580502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik MBR",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Parung Banteng, Katulampa, Bogor Timur, Bogor, 16144",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519239136
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.832086,
+          -6.620796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Medista",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Ceremai, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 161204035
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808423,
+          -6.569912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Mekarwangi",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Suburna, Mekar Wangi, Tanah Sareal, Bogor, 16168",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1038602814
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.781725,
+          -6.534579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Mitra",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Semplak, Semplak, Bogor Barat, Bogor, 16114",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 495522153
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.763237,
+          -6.562386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Mutiara Indah Lestari",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Aria Surialaga, Pasir Jaya, Bogor Barat, Bogor, 16119",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984838739
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.783079,
+          -6.600882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Mutiara Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Gardu Raya, Bubulak, Bogor Barat, Bogor, 16115",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 191350995
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.752473,
+          -6.570852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Mutiara Sehat",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Mutiara, Mekar Wangi, Tanah Sareal, Bogor, 16168",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 507492581
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775554,
+          -6.519368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pajajaran",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl Pajajaran No. 41",
+        "no_kontak": "+62251362359",
+        "jam_operasional": "24 Jam",
+        "osm_type": "node",
+        "osm_id": 6227662686
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.805375,
+          -6.585611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pelangi Kasih",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Siliwangi, Bondongan, Bogor Selatan, Bogor, 16142",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11984978794
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.809327,
+          -6.615694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pertamina IHC Bogor",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Adnawijaya, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11992881383
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.813187,
+          -6.569804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik PKU Muhammadiyah Kota Bogor",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Gardu Raya, Bubulak, Bogor Barat, Bogor, 16115",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 191351054
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.752028,
+          -6.571657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pramata Duta Medikatama Madani",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Mayjen Ishak Djuarsa, Gunung Batu, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1288053362
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.776264,
+          -6.592353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kyai Haji Raden Abdullah Bin Nuh, Sindang Barang, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1286794982
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.755105,
+          -6.571619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Bening's Glow Clinic",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Baranangsiang, Bogor Timur, Bogor, 16143",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1292846416
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.813682,
+          -6.614792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Circum",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Adnawijaya, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11993010601
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817832,
+          -6.575795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Melania Bruderan",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kapten Muslihat",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 161281545
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791868,
+          -6.59671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama MS Glow",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Sobana, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11997884699
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.816164,
+          -6.581774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Pelita Sehat",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Sobana, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11997907901
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.815564,
+          -6.581878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Pratama Siloam Klinik",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan, Empang, Bogor Selatan, Bogor, 16132",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11966334772
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.798503,
+          -6.610224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Rosalina",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Surya Kencana, Gudang, Bogor Tengah, Bogor, 16126",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11985228466
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.802041,
+          -6.607795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "KLINIK SIBA",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Letjen Ibrahim Adjie, Loji, Bogor Barat, Bogor, 16117",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519877045
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.768481,
+          -6.582279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Sudirman",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Jenderal Sudirman, Sempur, Bogor Tengah, Bogor, 16121",
+        "no_kontak": null,
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 158958009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797109,
+          -6.584055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Sunat Ar Rasyid",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan R. Saleh S. Bustaman, Gudang, Bogor Tengah, Bogor, 16122",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11966298986
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.795535,
+          -6.606106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Tera Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Perintis Kemerdekaan, Kebon Kalapa, Bogor Tengah, Bogor, 16125",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11946857192
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.787115,
+          -6.594058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Utama Geriatri Wijaya Kusuma",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan DR. Sumeru, Kebon Kalapa, Bogor Tengah, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1288249682
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.784287,
+          -6.58788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klinik Zamzam",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Mayjen Ishak Djuarsa RT 01 RW 12",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 201306271
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778024,
+          -6.594682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Klink Pratama Polresta Bogor Kota",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Brigadir Jenderal Saptaji Hadiprawira, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11936032613
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775629,
+          -6.580053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Laboratorium Klinik Cito",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl Pajajaran No. 145-146",
+        "no_kontak": "+622518352633",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1289801663
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80827,
+          -6.571397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Laboratorium Klinik Medisina",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Abesin Gang Mualim Bogor, Pabaton, Bogor Tengah, Bogor, 16121",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6227094100
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79419,
+          -6.588233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Laboratorium Klinik Prodia",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Jenderal Sudirman, Sempur, Bogor Tengah, Bogor, 16121",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6227142387
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797158,
+          -6.584325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Latika Beauty Care",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Taman Cimanggu, Cibadak, Tanah Sareal, Bogor, 16163",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1287933881
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.777854,
+          -6.557313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Medikids",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Bukit Cimanggu City Raya, Cibadak, Tanah Sareal, Bogor, 16166",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11941650686
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.782374,
+          -6.556635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "N-Vy Clinic & Beauty Bar",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Tol Lingkar Luar Bogor, Kedung Badak, Tanah Sareal, Bogor, 16164",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11964358796
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.792821,
+          -6.561974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "P3K",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kp Warung Limus, Mulya Harja, Bogor Selatan, Bogor, 16135",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1411865774
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.795344,
+          -6.633863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Pet ID Clinic",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Semplak, Semplak, Bogor Barat, Bogor, 16114",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11937145740
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.762074,
+          -6.556742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Pets Clinic by Kamo Group",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Taman Cimanggu, Kedung Waringin, Tanah Sareal, Bogor, 16163",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11944544244
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.784105,
+          -6.566777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Penggilingan RT 01 RW 06",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519525410
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.784227,
+          -6.595547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Malabar, Tegallega, Bogor Tengah, Bogor, 16127",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 587810255
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.807188,
+          -6.595822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "POSYANDU",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "JL MUARA LEBAK",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 164426201
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.784943,
+          -6.601847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu As-Sika",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Ledeng RT 04 RW 04",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 178087229
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7779,
+          -6.592871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu Mekar",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Mekarsari RT 04 RW 11",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 491101097
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.779656,
+          -6.592063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu Mekar",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Kp.Baru RT 03 RW 13",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519830068
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775996,
+          -6.587381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Posyandu Melati",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Kp.Baru RT 03 RW 14",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519830062
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.776462,
+          -6.588323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskemas Pembantu Harjasari",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Tugu",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 485083386
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.843213,
+          -6.65975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Skin Clinic Erha",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran, Bantarjati, Bogor Utara, Bogor, 16153",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1289801664
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808243,
+          -6.571312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "The Clinic Beautylosophy",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Ahmad Adnawijaya, Tegal Gundil, Bogor Utara, Bogor, 16152",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11993710228
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817197,
+          -6.58392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Yapni Medika",
+        "kategori": "Klinik",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Bogor - Sukabumi, Tajur, Bogor Timur, Bogor, 16141",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 11986503702
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.821589,
+          -6.625886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Bogor Timur",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Pakuan No. 6 Rt 001/011",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519246930
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.811161,
+          -6.606947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Bondongan",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan RT 03/18 No.106/68A",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519201179
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.801334,
+          -6.612091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "PUSKESMAS CIPAKU",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "JL. RAYA CIPAKU RT 02 RW 10",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519192088
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.810852,
+          -6.630412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Gang Kelor",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gang Kelor, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 160281952
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.772533,
+          -6.57892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Kayumanis",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pool Binamarga",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 5068059906
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.768437,
+          -6.529727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Kedung Badak",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Cimanggu Permai II, Kedung Badak, Tanah Sareal, Bogor, 16162",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 187088156
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791777,
+          -6.562612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Lawang Gintung",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Lawang Gintung, Lawanggintung, Bogor Selatan, Bogor, 16131",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1292789649
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.811464,
+          -6.623744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "PUSKESMAS LAWANGGINTUNG",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "JL SKIP RT1 RW1",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 187874101
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.812999,
+          -6.625548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Mekarwangi / Public Medical Center",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Pabuaran Cimanggis, RT.01/RW.01, Mekarwangi, Kec. Tanah Sereal, Kota Bogor, Jawa Barat, Cibadak, 16168",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7531578585
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.783837,
+          -6.542151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Mulyaharja",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Cibeureum, Mulya Harja, Sukamantri, Bogor, 16610",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 277288167
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.780733,
+          -6.646656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pancasan",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raden Arya Surialaga",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 188035323
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78996,
+          -6.606556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pasir Mulya",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pasir Mulya 4, Pasir Mulya, Bogor Barat, Bogor, 16118",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 201309668
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778043,
+          -6.597348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Purbasari RT 05 RW 03",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 201316664
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778462,
+          -6.594379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Panaragan Aspol RW 04",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 201335638
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.786023,
+          -6.596894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Bojong Pesantren",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519244987
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.837492,
+          -6.665912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Kyai Muhidin Rt 004/09",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519815756
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78673,
+          -6.532938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Mandala 2 RT 05/02",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 5065392755
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.821958,
+          -6.548094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "PUSKESMAS PEMBANTU",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "JL PONDOK RUMPUT RT2 RW11",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519805230
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.793994,
+          -6.570916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "PUSKESMAS PEMBANTU (PUSTU)",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "JL. BRATASENA 2",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519481207
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817246,
+          -6.582992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "PUSKESMAS PEMBANTU BOGOR TENGAH",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gg AUT RT1 RW5",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519521121
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.803588,
+          -6.61071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu CIbadak",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Taman Sari Persada RT 01/15",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519819158
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.774716,
+          -6.544633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu Sindang Sari",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Semboja, Kebon Kalapa, Bogor Tengah, Bogor, 16125",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 495497715
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.783019,
+          -6.589135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Tanah Sareal",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan RM Tirto Adhi Soerjo, Tanah Sareal, Bogor, 16161",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6227142397
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.798974,
+          -6.575624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "PUSKESMAS TEGAL GUNDIL",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "JL. PAMIKUL RAYA",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 311074313
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.813229,
+          -6.580728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Pustu Genteng",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Sumanah, Genteng, Bogor Selatan, Bogor, 16137",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519208680
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81594,
+          -6.639025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Pustu Katulampa",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Kp.Parung Banteng RT 04 RW 01",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519239140
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.827621,
+          -6.620657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "PUSTU KEL. SUKARESMI",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "KEDUNG HALANG SENTRAL RT.01 RW.04",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519781544
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.798913,
+          -6.553123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "UPTD Puskesmas Semplak",
+        "kategori": "Puskesmas",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Kyai Haji Raden Abdullah Bin Nuh, Curug Mekar, Bogor Barat, Bogor, 16113",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 191353035
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.765361,
+          -6.561498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Bunda Suryatni Rumah Sakit Ibu & Anak",
+        "kategori": "Rumah Sakit Ibu dan Anak",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Sholeh Iskandar RT 04/05",
+        "no_kontak": "0251-7543892",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519819145
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.775156,
+          -6.552543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSIA Nuraida Bogor",
+        "kategori": "Rumah Sakit Ibu dan Anak",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Achmad Sobana Nomor 105",
+        "no_kontak": "02518368866",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 1039223114
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.814816,
+          -6.581135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSIA Pasutri Bogor",
+        "kategori": "Rumah Sakit Ibu dan Anak",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Merak No. 3",
+        "no_kontak": "0251-8349707",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 161271753
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.799046,
+          -6.570595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Marzoeki Mahdi",
+        "kategori": "Rumah Sakit Jiwa/Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. dr. Sumeru No.114 Kota Bogor",
+        "no_kontak": "02518324024",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 784678277
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.781147,
+          -6.582088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSU DR. H. Marzoeki Mahdi - Pintu Pejalan Kaki",
+        "kategori": "Rumah Sakit Jiwa/Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Dr. Sumeru, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 7887115085
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7796,
+          -6.582876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Salak",
+        "kategori": "Rumah Sakit Militer",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Jend Sudirman No. 8",
+        "no_kontak": "0251-8345222",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 783849590
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.797523,
+          -6.591465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Bhayangkara",
+        "kategori": "Rumah Sakit Polri",
+        "wilayah": "Kota Bogor",
+        "alamat": "Kapten Muslihat No. 18",
+        "no_kontak": "0251-8203405",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 141357115
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791209,
+          -6.596599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Bhayangkara",
+        "kategori": "Rumah Sakit Polri",
+        "wilayah": "Kota Bogor",
+        "alamat": "Kapten Muslihat No. 18",
+        "no_kontak": "0251-8203405",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 584908567
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.791214,
+          -6.596344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "BMC Mayapada Hospital Bogor",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pajajaran Indah V Nomor 97",
+        "no_kontak": "150770",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 303710213
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.811034,
+          -6.607997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Bogor Senior Hospital",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Tajur No 168",
+        "no_kontak": "0251-7556777",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 164437127
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.83312,
+          -6.64043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "IGD RS PMI Bogor",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Taman Malabar No. 80, Babakan, Bogor Tengah, Bogor, 16127",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 9673637917
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.806269,
+          -6.598087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Bantu Warung Jambu unit Ciluar",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Halmahera, Ciluar, Bogor Utara, Bogor, 16156",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 454108946
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.828072,
+          -6.554934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Batu Tulis",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Batutulis Balekambang RW 08",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 173861611
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.808314,
+          -6.621828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Taman Cimanggu, Kedung Waringin, Tanah Sareal, Bogor, 16163",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 363870574
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.780599,
+          -6.561848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Puskesmas Pembantu Kedunghalang",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Gang Turunan, Kedung Halang, Bogor Utara, Bogor, 16158",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 217836830
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.803712,
+          -6.547804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Azra",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran No.219, RT.02/RW.11 Kota Bogor",
+        "no_kontak": "+622518318456",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 782864372
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.807812,
+          -6.579257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Hermina Bogor",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Ring Road I Kav. 23, 25, 27 Perumahan Taman Yasmin, Bogor",
+        "no_kontak": "0251-8382525",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 176279014
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7739,
+          -6.557552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Juliana",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Raya Tajur No. 75",
+        "no_kontak": "0251-8339593",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 168234696
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.823637,
+          -6.628232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Marzuki Mahdi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Dr. Sumeru, Menteng, Bogor Barat, Bogor, 16111",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 142508383
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.780145,
+          -6.582502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Medika Dramaga",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Dramaga KM. 7,3, RT.01/RW.06",
+        "no_kontak": "0251-8308900",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 784385975
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.739423,
+          -6.571908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Melania",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Pahlawan no.91, Bondongan",
+        "no_kontak": "0251-8321196",
+        "jam_operasional": null,
+        "osm_type": "relation",
+        "osm_id": 19236165
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.800722,
+          -6.611267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Mulia",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Raya Pajajaran Nomor 98",
+        "no_kontak": "0251 - 837 9898",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 782917119
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.807326,
+          -6.575561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS PMI Bogor",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Raya Pajajaran No. 80",
+        "no_kontak": "0251-8324080",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 782982224
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.806059,
+          -6.598455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Ummi",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Empang No. 2, Bogor Selatan, Kota Bogor, 16132",
+        "no_kontak": "0251-8341600",
+        "jam_operasional": null,
+        "osm_type": "relation",
+        "osm_id": 19236225
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.794582,
+          -6.608868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RS Vania",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Siliwangi No.11",
+        "no_kontak": "082133557390",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 190131314
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.807961,
+          -6.612854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSKIA Sawojajar",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Sawo Jajar, Pabaton, Bogor Tengah, Bogor, 16121",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 6227099787
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.793621,
+          -6.58831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "RSUD Kota Bogor",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Dr. Sumeru 120 Bogor, Kota Bogor",
+        "no_kontak": "+62 251 8312292",
+        "jam_operasional": "24 Jam",
+        "osm_type": "way",
+        "osm_id": 142616948
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778295,
+          -6.580457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Graha Medika",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. KH Abdullah Bin Nuh No. 2",
+        "no_kontak": "0251 8368804",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 490985587
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.761704,
+          -6.564749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Rumah Sakit Islam Bogor",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Perdana Raya No.15, Kedungbadak, Kec. Tanah Sereal, Kota Bogor, Jawa Barat 16164",
+        "no_kontak": "+62 251 7558 159",
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 519822952
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.792089,
+          -6.559025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "Siloam Hospitals Bogor",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jl. Pajajaran No. 27",
+        "no_kontak": "0251-8303900",
+        "jam_operasional": null,
+        "osm_type": "node",
+        "osm_id": 4994301869
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.804934,
+          -6.595589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_faskes": "UPTD Puskesmas Merdeka",
+        "kategori": "Rumah Sakit Umum",
+        "wilayah": "Kota Bogor",
+        "alamat": "Jalan Merdeka",
+        "no_kontak": null,
+        "jam_operasional": null,
+        "osm_type": "way",
+        "osm_id": 201099312
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.788022,
+          -6.588275
+        ]
+      }
+    }
+  ]
 }

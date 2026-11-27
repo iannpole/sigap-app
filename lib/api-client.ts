@@ -95,7 +95,7 @@ export async function fetchLokasi(
   signal?: AbortSignal,
   origin?: { lat: number; lng: number }
 ): Promise<Lokasi[]> {
-  const params = new URLSearchParams({ limit: "100" });
+  const params = new URLSearchParams({ limit: "2000" });
   if (origin) {
     params.set("lat", String(origin.lat));
     params.set("lng", String(origin.lng));

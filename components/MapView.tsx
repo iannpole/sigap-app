@@ -3,17 +3,28 @@
 import "leaflet/dist/leaflet.css";
 import L from "leaflet";
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
-import { Circle, MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Circle, MapContainer, Marker, Popup, TileLayer, useMap, useMapEvents } from "react-leaflet";
 import { Check, Layers, LocateFixed, Maximize2, Minus, Plus } from "lucide-react";
 import FacilityVisual from "@/components/FacilityVisual";
 import TombolRute from "@/components/TombolRute";
 import { teksDiAtasKategori } from "@/lib/category-color";
 import type { LokasiView } from "@/lib/types";
 
+const OSM_ODBL_ATTR =
+  '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors (<a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer">ODbL</a>)';
+
 const BASES = {
-  standar: { name: "OpenStreetMap", url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", attr: "&copy; OpenStreetMap contributors" },
-  terang: { name: "Peta Terang", url: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", attr: "&copy; OpenStreetMap contributors &copy; CARTO" },
+  standar: {
+    name: "OpenStreetMap",
+    url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    attr: OSM_ODBL_ATTR,
+  },
+  terang: {
+    name: "Peta Terang",
+    url: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+    attr: `${OSM_ODBL_ATTR} &copy; CARTO`,
+  },
 } as const;
 const TEMA_GELAP = BASES.standar;
 type BaseKey = keyof typeof BASES;
@@ -33,23 +44,37 @@ function makePin(color: string, selected: boolean) {
   const html = `<div class="pin${selected ? " sel" : ""}" style="--c:${color}"><span aria-hidden="true"></span></div>`;
   return L.divIcon({ html, className: "", iconSize: [34, 38], iconAnchor: [17, 38], popupAnchor: [0, -38] });
 }
+
+function makeClusterIcon(count: number, color: string, textColor: string) {
+  const tier = count >= 50 ? "lg" : count >= 10 ? "md" : "sm";
+  const size = tier === "lg" ? 48 : tier === "md" ? 42 : 36;
+  const html = `<div class="cluster-pin cluster-pin-${tier}" style="--c:${color};--tc:${textColor}"><span>${count}</span></div>`;
+  return L.divIcon({ html, className: "", iconSize: [size, size], iconAnchor: [size / 2, size / 2] });
+}
+
 const userIcon = L.divIcon({ html: '<div class="user-dot"></div>', className: "", iconSize: [18, 18], iconAnchor: [9, 9] });
 
 function Fit({ facilities }: { facilities: LokasiView[] }) {
   const map = useMap();
-  const key = facilities.map((f) => f.id).join("|");
+  const key = useMemo(
+    () => facilities.map((f) => f.id).sort((a, b) => a - b).join("|"),
+    [facilities]
+  );
   useEffect(() => {
     if (!facilities.length) return;
     map.fitBounds(L.latLngBounds(facilities.map((f) => [f.lat, f.lng] as [number, number])), {
       paddingTopLeft: [60, 60], paddingBottomRight: [60, 60], maxZoom: 15,
     });
-  }, [facilities, key, map]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key, map]);
   return null;
 }
 
 function Focus({ focus }: { focus: Props["focus"] }) {
   const map = useMap();
-  useEffect(() => { if (focus) map.flyTo([focus.lat, focus.lng], Math.max(map.getZoom(), 15), { duration: 0.8 }); }, [focus, map]);
+  useEffect(() => {
+    if (focus) map.flyTo([focus.lat, focus.lng], Math.max(map.getZoom(), 16), { duration: 0.8 });
+  }, [focus, map]);
   return null;
 }
 
@@ -80,6 +105,7 @@ function FacilityMarker({ f, selected, onSelect, color, user }: { f: LokasiView;
       ref={ref}
       position={[f.lat, f.lng]}
       icon={icon}
+      zIndexOffset={selected ? 1000 : 0}
       eventHandlers={{
         click: () => {
           onSelect(f.id);
@@ -182,6 +208,214 @@ function FacilityMarker({ f, selected, onSelect, color, user }: { f: LokasiView;
   );
 }
 
+interface ClusterBucket {
+  key: string;
+  lat: number;
+  lng: number;
+  px: number;
+  py: number;
+  items: LokasiView[];
+}
+
+function ClusterMarker({
+  cluster,
+  colors,
+}: {
+  cluster: ClusterBucket;
+  colors: Record<number, string>;
+}) {
+  const map = useMap();
+  const ref = useRef<L.Marker>(null);
+
+  const { domKatId, domKatNama } = useMemo(() => {
+    const counts = new Map<number, { n: number; nama: string }>();
+    for (const item of cluster.items) {
+      const cur = counts.get(item.kategoriId) ?? { n: 0, nama: item.kategori };
+      cur.n += 1;
+      counts.set(item.kategoriId, cur);
+    }
+    let bestId = cluster.items[0].kategoriId;
+    let bestNama = cluster.items[0].kategori;
+    let max = -1;
+    for (const [id, info] of counts.entries()) {
+      if (info.n > max) {
+        max = info.n;
+        bestId = id;
+        bestNama = info.nama;
+      }
+    }
+    return { domKatId: bestId, domKatNama: bestNama };
+  }, [cluster.items]);
+
+  const color = colors[domKatId] ?? "#005144";
+  const textColor = teksDiAtasKategori(domKatNama);
+  const icon = useMemo(
+    () => makeClusterIcon(cluster.items.length, color, textColor),
+    [cluster.items.length, color, textColor]
+  );
+
+  const expand = useCallback(() => {
+    const bounds = L.latLngBounds(cluster.items.map((i) => [i.lat, i.lng] as [number, number]));
+    const span =
+      Math.abs(bounds.getNorth() - bounds.getSouth()) +
+      Math.abs(bounds.getEast() - bounds.getWest());
+    if (span < 0.0004) {
+      map.flyTo([cluster.lat, cluster.lng], Math.min(18, map.getZoom() + 3), { duration: 0.5 });
+    } else {
+      map.flyToBounds(bounds, { padding: [56, 56], maxZoom: 17, duration: 0.55 });
+    }
+  }, [cluster, map]);
+
+  useEffect(() => {
+    const el = ref.current?.getElement();
+    if (!el) return;
+    const label = `Klaster ${cluster.items.length} fasilitas layanan, klik untuk memperbesar`;
+    el.setAttribute("aria-label", label);
+    el.setAttribute("title", label);
+  }, [cluster.items.length, icon]);
+
+  return (
+    <Marker
+      ref={ref}
+      position={[cluster.lat, cluster.lng]}
+      icon={icon}
+      eventHandlers={{
+        click: expand,
+        keydown: (e) => {
+          if (e.originalEvent.key === "Enter" || e.originalEvent.key === " ") {
+            e.originalEvent.preventDefault();
+            expand();
+          }
+        },
+      }}
+    />
+  );
+}
+
+function ClusteredMarkers({
+  facilities,
+  selectedId,
+  onSelect,
+  colors,
+  user,
+}: {
+  facilities: LokasiView[];
+  selectedId: number | null;
+  onSelect: (id: number) => void;
+  colors: Record<number, string>;
+  user: Props["user"];
+}) {
+  const map = useMap();
+  const [view, setView] = useState(() => ({
+    zoom: Math.round(map.getZoom()),
+    bounds: map.getBounds().pad(0.35),
+  }));
+
+  const refreshView = useCallback(() => {
+    setView({
+      zoom: Math.round(map.getZoom()),
+      bounds: map.getBounds().pad(0.35),
+    });
+  }, [map]);
+
+  useMapEvents({
+    zoomend: refreshView,
+    moveend: refreshView,
+    resize: refreshView,
+  });
+
+  const { singles, clusters } = useMemo(() => {
+    const z = view.zoom;
+    const b = view.bounds;
+    const selectedItem = selectedId !== null ? facilities.find((f) => f.id === selectedId) ?? null : null;
+    const inViewport = facilities.filter((f) => f.id !== selectedId && b.contains([f.lat, f.lng]));
+
+    // Di level jalan (zoom >= 16), tampilkan semua pin individu di viewport tanpa klaster
+    if (z >= 16 || inViewport.length <= 20) {
+      return {
+        singles: selectedItem ? [selectedItem, ...inViewport] : inViewport,
+        clusters: [] as ClusterBucket[],
+      };
+    }
+
+    const cellSize = z <= 11 ? 68 : z <= 13 ? 56 : 46;
+    const grid = new Map<string, ClusterBucket>();
+
+    for (const f of inViewport) {
+      const pt = L.CRS.EPSG3857.latLngToPoint(L.latLng(f.lat, f.lng), z);
+      const gx = Math.floor(pt.x / cellSize);
+      const gy = Math.floor(pt.y / cellSize);
+      const gk = `${gx}:${gy}`;
+      const cur = grid.get(gk);
+      if (!cur) {
+        grid.set(gk, { key: gk, lat: f.lat, lng: f.lng, px: pt.x, py: pt.y, items: [f] });
+      } else {
+        const n = cur.items.length;
+        cur.lat = (cur.lat * n + f.lat) / (n + 1);
+        cur.lng = (cur.lng * n + f.lng) / (n + 1);
+        cur.px = (cur.px * n + pt.x) / (n + 1);
+        cur.py = (cur.py * n + pt.y) / (n + 1);
+        cur.items.push(f);
+      }
+    }
+
+    // Gabungkan sel bertetangga yang pusat pikselnya terlalu berdekatan di batas grid
+    const rawBuckets = [...grid.values()];
+    const merged: ClusterBucket[] = [];
+    const minDist = cellSize * 0.72;
+
+    for (const bkt of rawBuckets) {
+      const target = merged.find((m) => Math.hypot(m.px - bkt.px, m.py - bkt.py) < minDist);
+      if (target) {
+        const n1 = target.items.length;
+        const n2 = bkt.items.length;
+        const tot = n1 + n2;
+        target.lat = (target.lat * n1 + bkt.lat * n2) / tot;
+        target.lng = (target.lng * n1 + bkt.lng * n2) / tot;
+        target.px = (target.px * n1 + bkt.px * n2) / tot;
+        target.py = (target.py * n1 + bkt.py * n2) / tot;
+        target.items.push(...bkt.items);
+      } else {
+        merged.push(bkt);
+      }
+    }
+
+    const outSingles: LokasiView[] = selectedItem ? [selectedItem] : [];
+    const outClusters: ClusterBucket[] = [];
+
+    for (const m of merged) {
+      if (m.items.length === 1) {
+        outSingles.push(m.items[0]);
+      } else {
+        outClusters.push({
+          ...m,
+          key: `cl-${z}-${m.items[0].id}-${m.items.length}`,
+        });
+      }
+    }
+
+    return { singles: outSingles, clusters: outClusters };
+  }, [facilities, selectedId, view]);
+
+  return (
+    <>
+      {clusters.map((cl) => (
+        <ClusterMarker key={cl.key} cluster={cl} colors={colors} />
+      ))}
+      {singles.map((f) => (
+        <FacilityMarker
+          key={f.id}
+          f={f}
+          selected={selectedId === f.id}
+          onSelect={onSelect}
+          color={colors[f.kategoriId] ?? "#005144"}
+          user={user}
+        />
+      ))}
+    </>
+  );
+}
+
 function UserMarker({ user }: { user: Props["user"] }) {
   const ref = useRef<L.Marker>(null);
   useEffect(() => {
@@ -218,7 +452,13 @@ export default function MapView({ facilities, selectedId, onSelect, user, radius
         <TileLayer key={`${base}-${gelap}`} url={peta.url} attribution={peta.attr} />
         {showRadius && <Circle center={[user.lat, user.lng]} radius={radiusKm * 1000} pathOptions={{ color: "#005144", weight: 1.5, fillColor: "#005144", fillOpacity: 0.07 }} />}
         <UserMarker user={user} />
-        {facilities.map((f) => <FacilityMarker key={f.id} f={f} selected={selectedId === f.id} onSelect={onSelect} color={colors[f.kategoriId] ?? "#005144"} user={user} />)}
+        <ClusteredMarkers
+          facilities={facilities}
+          selectedId={selectedId}
+          onSelect={onSelect}
+          colors={colors}
+          user={user}
+        />
         <Fit facilities={facilities} /><Focus focus={focus} />
       </MapContainer>
       {map && <div className="absolute bottom-4 right-4 z-[1000] flex flex-col items-end gap-2">

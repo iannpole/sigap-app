@@ -25,7 +25,8 @@ export function isPgUnique(err: unknown): boolean {
 
 export function isPgFk(err: unknown): boolean {
   const e = err as { code?: string; driverError?: { code?: string } };
-  return e?.code === "23503" || e?.driverError?.code === "23503";
+  const code = e?.code ?? e?.driverError?.code;
+  return code === "23503" || code === "23001";
 }
 
 export function intId(v: unknown): number | null {

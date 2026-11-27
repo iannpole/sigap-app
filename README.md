@@ -1,6 +1,6 @@
 # sigap-app
 
-WebGIS untuk menemukan fasilitas kesehatan dan tempat refresh di Tangerang Selatan.
+WebGIS **SIGAP Bogor** untuk menemukan lokasi layanan publik (Kesehatan, Keamanan, Keselamatan, dan Hiburan/Olahraga) di wilayah Kota Bogor dan Kabupaten Bogor.
 
 ## Fitur
 
@@ -222,6 +222,26 @@ Pastikan `lucide-react` ter-install:
 ```bash
 npm install lucide-react
 ```
+
+## Sinkronisasi Data OpenStreetMap & Seeding Database
+
+Data geospasial fasilitas di `data/geojson/` diekstrak dari OpenStreetMap menggunakan **Overpass API** dengan validasi poligon batas administratif resmi Kota Bogor (`relation/14745927`) dan Kabupaten Bogor (`relation/14762112`):
+
+```bash
+# 1. Backup isi tabel lokasi_layanans saat ini ke data/geojson/backup/
+npm run backup:lokasi
+
+# 2. Tarik dan normalisasi data fasilitas dari Overpass API (cache di .cache/overpass/)
+npm run scrape:osm
+
+# 3. Jalankan seeding idempotent ke PostgreSQL + PostGIS
+npm run seed:data
+```
+
+## Sumber Data & Lisensi (OpenStreetMap / ODbL)
+
+- Peta dasar dan data titik fasilitas layanan publik pada `data/geojson/*.geojson` bersumber dari kontributor **[OpenStreetMap](https://www.openstreetmap.org/copyright)** melalui Overpass API.
+- Data geospasial turunan OpenStreetMap didistribusikan di bawah lisensi **[Open Data Commons Open Database License (ODbL) v1.0](https://opendatacommons.org/licenses/odbl/)**. Setiap penggunaan ulang atau pendistribusian katalog GeoJSON wajib menyertakan atribusi `© OpenStreetMap contributors` di bawah lisensi ODbL.
 
 ## API Endpoints (BACKEND)
 
