@@ -14,8 +14,10 @@ interface Props {
 }
 
 const chip = (on: boolean) =>
-  `flex min-h-11 shrink-0 items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${
-    on ? "bg-brand text-white" : "bg-[var(--panel)] text-[var(--tinta)] hover:bg-[var(--mist)]"
+  `flex min-h-11 shrink-0 items-center gap-2 rounded-xl border px-5 py-2.5 text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${
+    on
+      ? "border-transparent bg-brand text-white"
+      : "border-black/10 bg-[var(--panel)] text-[var(--tinta)] hover:bg-[var(--mist)] dark:border-white/10"
   }`;
 
 const ikonKategori = (nama: string) => {
@@ -70,22 +72,35 @@ export default function CategoryTabs({ kategori, colors, filter, counts, onKateg
             type="button"
             aria-pressed={filter.subKategoriId === null}
             onClick={() => onSub(null)}
-            className={`min-h-11 shrink-0 rounded-lg px-4 py-2 text-xs font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${filter.subKategoriId === null ? "bg-mint text-ink" : "bg-[var(--panel)] text-[var(--tinta)]"}`}
+            className={`min-h-11 shrink-0 rounded-lg border px-4 py-2 text-xs font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${
+              filter.subKategoriId === null
+                ? "border-transparent bg-mint text-ink"
+                : "border-black/10 bg-[var(--panel)] text-[var(--tinta)] hover:bg-[var(--mist)] dark:border-white/10"
+            }`}
           >
             Semua
           </button>
-          {subs.map((s) => (
-            <button
-              key={s.id}
-              type="button"
-              aria-pressed={filter.subKategoriId === s.id}
-              onClick={() => onSub(s.id)}
-              className={`flex min-h-11 shrink-0 items-center gap-2 rounded-lg px-4 py-2 text-xs font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${filter.subKategoriId === s.id ? "bg-mint text-ink" : "bg-[var(--panel)] text-[var(--tinta)]"}`}
-            >
-              {s.namaSubKategori}
-              <span className="text-[11px] font-semibold text-[var(--abu)]">{counts.sub[s.id] ?? 0}</span>
-            </button>
-          ))}
+          {subs.map((s) => {
+            const aktifSub = filter.subKategoriId === s.id;
+            return (
+              <button
+                key={s.id}
+                type="button"
+                aria-pressed={aktifSub}
+                onClick={() => onSub(s.id)}
+                className={`flex min-h-11 shrink-0 items-center gap-2 rounded-lg border px-4 py-2 text-xs font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${
+                  aktifSub
+                    ? "border-transparent bg-mint text-ink"
+                    : "border-black/10 bg-[var(--panel)] text-[var(--tinta)] hover:bg-[var(--mist)] dark:border-white/10"
+                }`}
+              >
+                {s.namaSubKategori}
+                <span className={`text-[11px] font-semibold ${aktifSub ? "text-ink/75" : "text-[var(--abu)]"}`}>
+                  {counts.sub[s.id] ?? 0}
+                </span>
+              </button>
+            );
+          })}
         </div>
       )}
     </section>

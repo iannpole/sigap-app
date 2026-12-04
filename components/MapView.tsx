@@ -34,6 +34,7 @@ interface Props {
   selectedId: number | null;
   onSelect: (id: number) => void;
   user: { lat: number; lng: number; label: string };
+  locationActive?: boolean;
   radiusKm: number | null;
   showUserIndicator?: boolean;
   focus: { lat: number; lng: number; n: number } | null;
@@ -79,7 +80,7 @@ function Focus({ focus }: { focus: Props["focus"] }) {
   return null;
 }
 
-function FacilityMarker({ f, selected, onSelect, color, user }: { f: LokasiView; selected: boolean; onSelect: (id: number) => void; color: string; user: Props["user"] }) {
+function FacilityMarker({ f, selected, onSelect, color, user }: { f: LokasiView; selected: boolean; onSelect: (id: number) => void; color: string; user: Props["user"] | null }) {
   const ref = useRef<L.Marker>(null);
   const icon = useMemo(() => makePin(color, selected), [color, selected]);
   const detail = f.detailFasilitas;
@@ -304,7 +305,7 @@ function ClusteredMarkers({
   selectedId: number | null;
   onSelect: (id: number) => void;
   colors: Record<number, string>;
-  user: Props["user"];
+  user: Props["user"] | null;
 }) {
   const map = useMap();
   const [view, setView] = useState(() => ({
@@ -431,7 +432,7 @@ function UserMarker({ user }: { user: Props["user"] }) {
   return <Marker ref={ref} position={[user.lat, user.lng]} icon={userIcon} interactive={false} />;
 }
 
-export default function MapView({ facilities, selectedId, onSelect, user, radiusKm, showUserIndicator = false, focus, onFullscreen, colors }: Props) {
+export default function MapView({ facilities, selectedId, onSelect, user, locationActive = false, radiusKm, showUserIndicator = false, focus, onFullscreen, colors }: Props) {
   const [map, setMap] = useState<L.Map | null>(null);
   const [base, setBase] = useState<BaseKey>("standar");
   const [showRadius, setShowRadius] = useState(true);
@@ -461,7 +462,7 @@ export default function MapView({ facilities, selectedId, onSelect, user, radius
           selectedId={selectedId}
           onSelect={onSelect}
           colors={colors}
-          user={user}
+          user={locationActive ? user : null}
         />
         <Fit facilities={facilities} /><Focus focus={focus} />
       </MapContainer>

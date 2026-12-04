@@ -84,7 +84,7 @@ export default function Footer() {
               onClick={() => {
                 if (adminBrickRef.current === idx) router.push("/admin");
               }}
-              className="grid h-8 w-7 cursor-default place-items-center bg-transparent p-0 focus:outline-none"
+              className="grid h-8 w-7 cursor-default! select-none place-items-center bg-transparent p-0 focus:outline-none"
             >
               <span className={`h-5 w-5 rounded-sm border-2 border-[#070A18] shadow-[2px_2px_0_#070A18] ${kelas}`} />
             </button>

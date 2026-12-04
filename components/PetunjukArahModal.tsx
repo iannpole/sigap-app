@@ -1,17 +1,21 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Bike, Bus, Car, ExternalLink, Footprints, MapPin, Navigation, X } from "lucide-react";
+import { Bike, Bus, Car, ExternalLink, Footprints, LocateFixed, MapPin, Navigation, X } from "lucide-react";
 import { ruteGoogle, ruteOsm, type Moda } from "@/lib/rute";
 import { distanceKm, formatKm } from "@/lib/geo";
+
+type Asal = { lat: number; lng: number; label?: string };
 
 interface Props {
   buka: boolean;
   onTutup: () => void;
   tujuan: { lat: number; lng: number; alamat?: string | null };
-  asal?: { lat: number; lng: number; label?: string } | null;
+  asal?: Asal | null;
   nama: string;
 }
+
+const STORAGE_KEY = "sigap-user-origin";
 
 const MODA_LIST: { id: Moda; label: string; icon: typeof Car; desc: string }[] = [
   { id: "driving", label: "Berkendara", icon: Car, desc: "Mobil / Taksi" },
@@ -22,6 +26,19 @@ const MODA_LIST: { id: Moda; label: string; icon: typeof Car; desc: string }[] =
 
 export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }: Props) {
   const [moda, setModa] = useState<Moda>("driving");
+  const [detectedAsal, setDetectedAsal] = useState<Asal | null>(() => {
+    if (asal !== undefined || typeof window === "undefined") return null;
+    try {
+      const raw = sessionStorage.getItem(STORAGE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw) as Partial<Asal>;
+      if (typeof parsed.lat === "number" && typeof parsed.lng === "number") {
+        return { lat: parsed.lat, lng: parsed.lng, label: parsed.label ?? "Lokasi Anda" };
+      }
+    } catch {}
+    return null;
+  });
+  const [detectStatus, setDetectStatus] = useState<"idle" | "loading" | "error">("idle");
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -39,9 +56,34 @@ export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }:
 
   if (!buka) return null;
 
-  const urlGoogle = ruteGoogle(tujuan, asal, moda);
-  const urlOsm = ruteOsm(tujuan, asal);
-  const jarak = asal ? distanceKm(asal.lat, asal.lng, tujuan.lat, tujuan.lng) : null;
+  const effectiveAsal = asal ?? detectedAsal;
+  const urlGoogle = ruteGoogle(tujuan, effectiveAsal, moda);
+  const urlOsm = ruteOsm(tujuan, effectiveAsal);
+  const jarak = effectiveAsal ? distanceKm(effectiveAsal.lat, effectiveAsal.lng, tujuan.lat, tujuan.lng) : null;
+
+  const detectLocation = () => {
+    if (!navigator.geolocation) {
+      setDetectStatus("error");
+      return;
+    }
+    setDetectStatus("loading");
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        const next: Asal = {
+          lat: position.coords.latitude,
+          lng: position.coords.longitude,
+          label: "Lokasi Anda",
+        };
+        setDetectedAsal(next);
+        setDetectStatus("idle");
+        try {
+          sessionStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+        } catch {}
+      },
+      () => setDetectStatus("error"),
+      { enableHighAccuracy: true, timeout: 10_000, maximumAge: 30_000 }
+    );
+  };
 
   return (
     <div
@@ -83,9 +125,30 @@ export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }:
             <div className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#1F5FD1] text-white">
               <span className="text-[10px] font-bold">A</span>
             </div>
-            <div className="min-w-0">
+            <div className="min-w-0 flex-1">
               <p className="font-bold text-[var(--tinta)]">Titik Keberangkatan</p>
-              <p className="truncate text-[var(--abu)]">{asal?.label ?? "Lokasi Anda saat ini (Pusat Kota Bogor)"}</p>
+              {effectiveAsal ? (
+                <p className="truncate text-[var(--abu)]">
+                  {effectiveAsal.label ?? "Lokasi Anda"} ({effectiveAsal.lat.toFixed(5)}, {effectiveAsal.lng.toFixed(5)})
+                </p>
+              ) : (
+                <div className="mt-0.5 flex flex-wrap items-center gap-2">
+                  <p className="text-[var(--abu)]">
+                    {detectStatus === "error"
+                      ? "Gagal membaca lokasi browser. Google Maps akan memakai deteksi otomatis."
+                      : "Lokasi belum dikunci — pakai lokasi akurat atau deteksi otomatis Google Maps."}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={detectLocation}
+                    disabled={detectStatus === "loading"}
+                    className="inline-flex items-center gap-1 rounded-lg bg-[#1F5FD1] px-2.5 py-1 text-[11px] font-bold text-white hover:bg-[#1A50B4] disabled:opacity-60"
+                  >
+                    <LocateFixed size={12} aria-hidden="true" />
+                    {detectStatus === "loading" ? "Mencari..." : "Gunakan lokasi saya"}
+                  </button>
+                </div>
+              )}
             </div>
           </div>
           <div className="ml-3 h-4 border-l-2 border-dashed border-[#C3CADA] dark:border-white/20" />

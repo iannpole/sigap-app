@@ -7,6 +7,7 @@ import FacilityVisual from "@/components/FacilityVisual";
 import TombolRute from "@/components/TombolRute";
 import { warnaKategori, warnaKategoriGelap } from "@/lib/category-color";
 import { formatKm } from "@/lib/geo";
+import { ruteGoogle } from "@/lib/rute";
 import type { LokasiView } from "@/lib/types";
 
 interface Props {
@@ -15,12 +16,12 @@ interface Props {
   onPick: (id: number) => void;
   radiusKm: number | null;
   active?: boolean;
-  origin: string;
+  origin: { lat: number; lng: number; label: string };
   colors: Record<number, string>;
 }
 
-const routeUrl = (item: LokasiView) =>
-  `https://www.google.com/maps/dir/?api=1&destination=${item.lat},${item.lng}`;
+const routeUrl = (item: LokasiView, asal?: { lat: number; lng: number } | null) =>
+  ruteGoogle({ lat: item.lat, lng: item.lng }, asal, "driving");
 
 const phoneUrl = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 
@@ -41,7 +42,7 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
       </div>
       <p className="mt-1 text-xs text-[var(--abu)]">
         {isActive ? (
-          <>Dari <span className="font-semibold text-[var(--tinta)]">{origin}</span></>
+          <>Dari <span className="font-semibold text-[var(--tinta)]">{origin.label}</span></>
         ) : (
           "Pilih radius dan aktifkan lokasi Anda"
         )}
@@ -106,7 +107,7 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
                 <MapPinned size={15} aria-hidden="true" />
                 Lihat di peta
               </button>
-              <TombolRute tujuan={{ lat: f.lat, lng: f.lng, alamat: f.alamat }} nama={f.nama} telepon={f.noKontak} ringkas />
+              <TombolRute tujuan={{ lat: f.lat, lng: f.lng, alamat: f.alamat }} asal={isActive ? origin : null} nama={f.nama} telepon={f.noKontak} ringkas />
               <Link href={`/layanan/${f.id}`} className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-black/10 px-3 py-2 text-xs font-bold text-[var(--tinta)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15">
                 Detail lengkap
               </Link>
@@ -136,7 +137,7 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
         {mobileDetail.alamat && <p className="text-sm leading-relaxed text-[var(--abu)]">{mobileDetail.alamat}</p>}
         {mobileDetail.jamOperasional && <p className="text-sm font-semibold text-[var(--tinta)]">{mobileDetail.jamOperasional}</p>}
         <div className="flex flex-wrap gap-2 pt-2">
-          <a href={routeUrl(mobileDetail)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#1F5FD1] px-4 py-2 text-sm font-bold text-white">
+          <a href={routeUrl(mobileDetail, isActive ? origin : null)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#1F5FD1] px-4 py-2 text-sm font-bold text-white">
             <Navigation size={16} aria-hidden="true" />
             Buka rute
           </a>

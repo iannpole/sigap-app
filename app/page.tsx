@@ -146,13 +146,16 @@ export default function Page() {
           label: "Lokasi Anda",
         };
         setOrigin(next);
+        try {
+          sessionStorage.setItem("sigap-user-origin", JSON.stringify(next));
+        } catch {}
         if (radiusKm !== null) {
           setFocus({ lat: next.lat, lng: next.lng, n: Date.now() });
         }
         setLocationStatus("active");
       },
       (error) => setLocationStatus(error.code === error.PERMISSION_DENIED ? "denied" : "error"),
-      { enableHighAccuracy: false, timeout: 8_000, maximumAge: 60_000 }
+      { enableHighAccuracy: true, timeout: 10_000, maximumAge: 30_000 }
     );
   };
 
@@ -337,6 +340,7 @@ export default function Page() {
                   selectedId={selectedId}
                   onSelect={setSelectedId}
                   user={origin}
+                  locationActive={locationStatus === "active"}
                   radiusKm={radiusKm}
                   showUserIndicator={showUserAndRadius}
                   focus={focus}
@@ -350,7 +354,7 @@ export default function Page() {
                 onPick={pick}
                 radiusKm={radiusKm}
                 active={showUserAndRadius}
-                origin={origin.label}
+                origin={origin}
                 colors={colors}
               />
             </div>

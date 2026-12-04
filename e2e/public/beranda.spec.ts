@@ -139,7 +139,7 @@ test.describe('Public Beranda (/) — Peta, Filter, Pencarian, Tema & Responsivi
     waitAppReady,
   }) => {
     await context.grantPermissions(['geolocation']);
-    await context.setGeolocation({ latitude: -6.5971, longitude: 106.806 });
+    await context.setGeolocation({ latitude: -6.5885, longitude: 106.8125 });
 
     await page.goto('/');
     await waitAppReady(page);
@@ -155,6 +155,18 @@ test.describe('Public Beranda (/) — Peta, Filter, Pencarian, Tema & Responsivi
     await page.getByLabel('Radius').selectOption('10');
     await expect(page.locator('.user-dot')).toHaveCount(1);
     await expect(page.locator('.leaflet-overlay-pane path')).toHaveCount(1);
+
+    const nearbyRouteBtn = page.locator('aside').getByRole('button', { name: /Petunjuk arah/i }).first();
+    if (await nearbyRouteBtn.isVisible()) {
+      await nearbyRouteBtn.click();
+      const dialog = page.getByRole('dialog', { name: 'Petunjuk Arah' });
+      await expect(dialog).toBeVisible();
+      await expect(dialog.getByRole('link', { name: /Buka di Google Maps/i })).toHaveAttribute(
+        'href',
+        /origin=-6\.5885%2C106\.8125/
+      );
+      await page.keyboard.press('Escape');
+    }
   });
 
   test('toggles dark mode and persists theme preference in localStorage across reloads', async ({
