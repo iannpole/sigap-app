@@ -52,9 +52,9 @@ export default function DaruratPage() {
         <ul className="grid gap-4 md:grid-cols-3">
           {LAYANAN.map((l) => (
             <li key={l.nomor} className="flex flex-col rounded-2xl bg-[var(--panel)] p-6 shadow-card">
-              <l.ikon size={28} className="text-[#C8261E]" aria-hidden="true" />
+              <l.ikon size={28} className="text-[#C8261E] dark:text-[#FF7A73]" aria-hidden="true" />
               <h2 className="mt-4 text-lg font-extrabold text-[var(--tinta)]">{l.nama}</h2>
-              <p className="mt-1 text-4xl font-extrabold text-[#C8261E]">{l.nomor}</p>
+              <p className="mt-1 text-4xl font-extrabold text-[#C8261E] dark:text-[#FF7A73]">{l.nomor}</p>
               <p className="mt-3 text-sm leading-relaxed text-[var(--abu)]">{l.keterangan}</p>
               <p className="mb-6 mt-3 text-xs text-[var(--abu)]">
                 Kantor: <a href={`tel:${l.kantor.replace(/[^\d+]/g, "")}`} className="font-bold text-[var(--tinta)] underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-[#1F5FD1]">{l.kantor}</a>
@@ -83,7 +83,7 @@ export default function DaruratPage() {
         </div>
 
         <p className="text-center">
-          <Link href="/" className="inline-flex min-h-11 items-center text-sm font-bold text-[#1F5FD1] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1]">
+          <Link href="/" className="inline-flex min-h-11 items-center text-sm font-bold text-[#1F5FD1] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:text-[#8FB4FF]">
             Tutup dan kembali ke peta
           </Link>
         </p>

@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @config "../tailwind.config.ts";
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
   --latar: #ffffff;
@@ -10,6 +11,7 @@
 }
 
 .dark {
+  color-scheme: dark;
   --latar: #141b26;
   --tinta: #f1efe6;
   --panel: #1d2636;

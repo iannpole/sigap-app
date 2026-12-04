@@ -89,7 +89,7 @@ export default async function DetailLayananPage({ params }: Params) {
             <header>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="kategori-label rounded-lg bg-[var(--panel)] px-3 py-2 text-xs font-extrabold shadow-soft" style={{ "--kategori": warna, "--kategori-gelap": warnaGelap } as React.CSSProperties}>{kategori}</span>
-                <span className="rounded-lg bg-[#DCE8FF] px-3 py-2 text-xs font-bold text-[#1B2433]">{lokasi.subKategori.namaSubKategori}</span>
+                <span className="rounded-lg bg-[#DCE8FF] px-3 py-2 text-xs font-bold text-[#1B2433] dark:bg-[#223659] dark:text-[#E5EEFF]">{lokasi.subKategori.namaSubKategori}</span>
                 <span className="rounded-lg bg-[var(--panel)] px-3 py-2 font-mono text-xs text-[var(--abu)]">ID: {lokasi.id}</span>
               </div>
               <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-[var(--tinta)] md:text-5xl">{lokasi.nama}</h1>
@@ -98,7 +98,7 @@ export default async function DetailLayananPage({ params }: Params) {
 
             {(detail.statusOperasional || detail.terverifikasi || detail.catatanStatus) && <section className="rounded-2xl border border-[#D7E1F5] bg-[#EEF3FF] p-5 text-[#1B2433] dark:border-[#344766] dark:bg-[#202D44] dark:text-[#F1EFE6]">
               <div className="flex flex-wrap items-center justify-between gap-3">
-                {detail.statusOperasional && <p className="rounded-full bg-white px-4 py-2 text-sm font-extrabold text-[#005144]">● {detail.statusOperasional}</p>}
+                {detail.statusOperasional && <p className="rounded-full bg-white px-4 py-2 text-sm font-extrabold text-[#005144] dark:bg-[#163A32] dark:text-[#7CE8C4]">● {detail.statusOperasional}</p>}
                 {detail.terverifikasi && <p className="flex items-center gap-2 text-xs font-bold"><ShieldCheck size={16} aria-hidden="true" /> Terverifikasi{detail.namaVerifikator ? ` ${detail.namaVerifikator}` : ""}</p>}
               </div>
               {detail.catatanStatus && <p className="mt-4 text-sm leading-6">{detail.catatanStatus}</p>}
@@ -119,7 +119,7 @@ export default async function DetailLayananPage({ params }: Params) {
               </dl>
             </section>
 
-            {detail.layananUtama && detail.layananUtama.length > 0 && <section className="rounded-2xl bg-[var(--panel)] p-6 shadow-card"><h2 className="text-xl font-extrabold text-[var(--tinta)]">Fasilitas layanan utama</h2><ul className="mt-5 flex flex-wrap gap-3">{detail.layananUtama.map((item) => <li key={item} className="rounded-lg bg-[#E7EEFF] px-3 py-2 text-sm font-bold text-[#1B2433]">{item}</li>)}</ul></section>}
+            {detail.layananUtama && detail.layananUtama.length > 0 && <section className="rounded-2xl bg-[var(--panel)] p-6 shadow-card"><h2 className="text-xl font-extrabold text-[var(--tinta)]">Fasilitas layanan utama</h2><ul className="mt-5 flex flex-wrap gap-3">{detail.layananUtama.map((item) => <li key={item} className="rounded-lg bg-[#E7EEFF] px-3 py-2 text-sm font-bold text-[#1B2433] dark:bg-[#223659] dark:text-[#E5EEFF]">{item}</li>)}</ul></section>}
 
             {angka && <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {detail.kapasitasTempatTidur != null && <div className="rounded-xl bg-[var(--panel)] p-5 shadow-card"><Bed aria-hidden="true" /><p className="mt-3 text-3xl font-extrabold">{detail.kapasitasTempatTidur}</p><p className="text-xs text-[var(--abu)]">Kapasitas tempat tidur</p></div>}
@@ -134,16 +134,16 @@ export default async function DetailLayananPage({ params }: Params) {
           <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
             <section className="overflow-hidden rounded-2xl bg-[var(--panel)] shadow-card">
               <FacilityVisual nama={lokasi.nama} kategori={kategori} fotoUrl={lokasi.fotoUrl} className="h-64 w-full" />
-              <div className="p-5"><h2 className="text-lg font-extrabold">Lokasi fasilitas</h2><p className="mt-3 font-mono text-xs text-[var(--abu)]">{lat.toFixed(6)}, {lng.toFixed(6)}</p><a href={peta} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-[#DCE8FF] px-4 py-3 text-sm font-bold text-[#005144]"><ExternalLink size={17} aria-hidden="true" /> Buka di peta</a></div>
+              <div className="p-5"><h2 className="text-lg font-extrabold">Lokasi fasilitas</h2><p className="mt-3 font-mono text-xs text-[var(--abu)]">{lat.toFixed(6)}, {lng.toFixed(6)}</p><a href={peta} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-[#DCE8FF] px-4 py-3 text-sm font-bold text-[#005144] dark:bg-[#223659] dark:text-[#93B8FF]"><ExternalLink size={17} aria-hidden="true" /> Buka di peta</a></div>
             </section>
 
             {panduan && <section className="rounded-2xl bg-[var(--panel)] p-6 shadow-card"><h2 className="text-lg font-extrabold text-[var(--tinta)]">Panduan akses cepat & darurat</h2><div className="mt-5 space-y-4">
-              {detail.aksesAmbulans && <div className="flex gap-3 rounded-xl bg-[var(--mist)] p-4"><Ambulance className="shrink-0 text-[#005144]" size={20} aria-hidden="true" /><div><h3 className="text-sm font-bold">Akses ambulans</h3><p className="mt-1 text-sm leading-6 text-[var(--abu)]">{detail.aksesAmbulans}</p></div></div>}
-              {detail.dokumenKedatangan && <div className="flex gap-3 rounded-xl bg-[var(--mist)] p-4"><FileCheck2 className="shrink-0 text-[#005144]" size={20} aria-hidden="true" /><div><h3 className="text-sm font-bold">Dokumen kedatangan</h3><p className="mt-1 text-sm leading-6 text-[var(--abu)]">{detail.dokumenKedatangan}</p></div></div>}
-              <div className="grid gap-3 sm:grid-cols-2">{detail.hotlineDarurat && <a href={`tel:${detail.hotlineDarurat.replace(/[^\d+]/g, "")}`} className="rounded-lg bg-[#FBE9E8] p-3 text-sm font-bold text-[#A91F19]">Darurat {detail.hotlineDarurat}</a>}{detail.hotlineMedis && <a href={`tel:${detail.hotlineMedis.replace(/[^\d+]/g, "")}`} className="rounded-lg bg-[#DDF5EA] p-3 text-sm font-bold text-[#005144]">Medis {detail.hotlineMedis}</a>}</div>
+              {detail.aksesAmbulans && <div className="flex gap-3 rounded-xl bg-[var(--mist)] p-4"><Ambulance className="shrink-0 text-[#005144] dark:text-[#5EEAD4]" size={20} aria-hidden="true" /><div><h3 className="text-sm font-bold">Akses ambulans</h3><p className="mt-1 text-sm leading-6 text-[var(--abu)]">{detail.aksesAmbulans}</p></div></div>}
+              {detail.dokumenKedatangan && <div className="flex gap-3 rounded-xl bg-[var(--mist)] p-4"><FileCheck2 className="shrink-0 text-[#005144] dark:text-[#5EEAD4]" size={20} aria-hidden="true" /><div><h3 className="text-sm font-bold">Dokumen kedatangan</h3><p className="mt-1 text-sm leading-6 text-[var(--abu)]">{detail.dokumenKedatangan}</p></div></div>}
+              <div className="grid gap-3 sm:grid-cols-2">{detail.hotlineDarurat && <a href={`tel:${detail.hotlineDarurat.replace(/[^\d+]/g, "")}`} className="rounded-lg bg-[#FBE9E8] p-3 text-sm font-bold text-[#A91F19] dark:bg-[#421C1F] dark:text-[#FF9E99]">Darurat {detail.hotlineDarurat}</a>}{detail.hotlineMedis && <a href={`tel:${detail.hotlineMedis.replace(/[^\d+]/g, "")}`} className="rounded-lg bg-[#DDF5EA] p-3 text-sm font-bold text-[#005144] dark:bg-[#163A32] dark:text-[#7CE8C4]">Medis {detail.hotlineMedis}</a>}</div>
             </div></section>}
 
-            {sekitar.length > 0 && <section className="rounded-2xl bg-[var(--panel)] p-6 shadow-card"><h2 className="text-lg font-extrabold text-[var(--tinta)]">Fasilitas sekitar (radius 1 km)</h2><ul className="mt-4 divide-y divide-black/10">{sekitar.map(({ item, jarak }) => <li key={item.id}><Link href={`/layanan/${item.id}`} className="flex min-h-12 items-center justify-between gap-4 py-3 text-sm hover:text-[#1F5FD1]"><span><span className="font-bold">{item.nama}</span><span className="block text-xs text-[var(--abu)]">{item.subKategori.kategori.namaKategori}</span></span><span className="shrink-0 font-mono text-xs">{jarak < 1000 ? `${Math.round(jarak)} m` : `${(jarak / 1000).toFixed(1)} km`}</span></Link></li>)}</ul></section>}
+            {sekitar.length > 0 && <section className="rounded-2xl bg-[var(--panel)] p-6 shadow-card"><h2 className="text-lg font-extrabold text-[var(--tinta)]">Fasilitas sekitar (radius 1 km)</h2><ul className="mt-4 divide-y divide-black/10 dark:divide-white/10">{sekitar.map(({ item, jarak }) => <li key={item.id}><Link href={`/layanan/${item.id}`} className="flex min-h-12 items-center justify-between gap-4 py-3 text-sm hover:text-[#1F5FD1] dark:hover:text-[#8FB4FF]"><span><span className="font-bold">{item.nama}</span><span className="block text-xs text-[var(--abu)]">{item.subKategori.kategori.namaKategori}</span></span><span className="shrink-0 font-mono text-xs">{jarak < 1000 ? `${Math.round(jarak)} m` : `${(jarak / 1000).toFixed(1)} km`}</span></Link></li>)}</ul></section>}
           </aside>
         </section>
       </div>

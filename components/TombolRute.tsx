@@ -35,7 +35,7 @@ export default function TombolRute({ tujuan, asal, nama, telepon, ringkas = fals
         {tel && (
           <a
             href={`tel:${tel}`}
-            className={`inline-flex items-center justify-center gap-2 rounded-xl border border-black/10 bg-white font-bold text-[#1B2433] hover:bg-[#F8FAFC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${
+            className={`inline-flex items-center justify-center gap-2 rounded-xl border border-black/10 bg-[var(--panel)] font-bold text-[var(--tinta)]! hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15 ${
               ringkas ? "min-h-11 w-full px-3 py-2 text-xs" : "min-h-12 px-5 py-3 text-sm"
             }`}
           >

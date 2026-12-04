@@ -1,6 +1,7 @@
 "use client";
 
 import IkonBrick from "@/components/beranda/IkonBrick";
+import { teksDiAtasKategori, warnaKategori, warnaKategoriGelap } from "@/lib/category-color";
 import type { Counts, Filter, Kategori } from "@/lib/types";
 
 interface Props {
@@ -33,22 +34,33 @@ export default function CategoryTabs({ kategori, colors, filter, counts, onKateg
           Semua
           <span className="text-xs opacity-80">{counts.all}</span>
         </button>
-        {kategori.map((k) => (
-          <button
-            key={k.id}
-            type="button"
-            aria-pressed={filter.kategoriId === k.id}
-            onClick={() => onKategori(k.id)}
-            className={chip(filter.kategoriId === k.id)}
-            style={filter.kategoriId === k.id ? { backgroundColor: colors[k.id] } : undefined}
-          >
-            <span className="grid h-6 w-6 place-items-center rounded border border-current" style={{ color: filter.kategoriId === k.id ? "currentColor" : colors[k.id] }} aria-hidden="true">
-              <IkonBrick ikon={ikonKategori(k.namaKategori)} size={15} />
-            </span>
-            {k.namaKategori}
-            <span className="text-xs opacity-80">{counts.kategori[k.id] ?? 0}</span>
-          </button>
-        ))}
+        {kategori.map((k) => {
+          const aktif = filter.kategoriId === k.id;
+          return (
+            <button
+              key={k.id}
+              type="button"
+              aria-pressed={aktif}
+              onClick={() => onKategori(k.id)}
+              className={chip(aktif)}
+              style={aktif ? { backgroundColor: colors[k.id], color: teksDiAtasKategori(k.namaKategori) } : undefined}
+            >
+              <span
+                className={`grid h-6 w-6 place-items-center rounded border border-current ${aktif ? "" : "kategori-label"}`}
+                style={
+                  aktif
+                    ? { color: "currentColor" }
+                    : ({ "--kategori": warnaKategori(k.namaKategori), "--kategori-gelap": warnaKategoriGelap(k.namaKategori) } as React.CSSProperties)
+                }
+                aria-hidden="true"
+              >
+                <IkonBrick ikon={ikonKategori(k.namaKategori)} size={15} />
+              </span>
+              {k.namaKategori}
+              <span className="text-xs opacity-80">{counts.kategori[k.id] ?? 0}</span>
+            </button>
+          );
+        })}
       </div>
 
       {subs.length > 0 && (

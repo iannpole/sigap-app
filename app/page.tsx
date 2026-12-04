@@ -12,7 +12,7 @@ import FiturBeranda from "@/components/beranda/FiturBeranda";
 import SectionGambar from "@/components/beranda/SectionGambar";
 import { fetchKategori, fetchLokasi } from "@/lib/api-client";
 import { colorById } from "@/lib/category-color";
-import { ORIGIN, RADIUS_KM } from "@/lib/config";
+import { ORIGIN } from "@/lib/config";
 import { withDistance } from "@/lib/geo";
 import type { Counts, Filter, Kategori, Lokasi } from "@/lib/types";
 
@@ -40,7 +40,7 @@ export default function Page() {
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const [focus, setFocus] = useState<{ lat: number; lng: number; n: number } | null>(null);
   const [origin, setOrigin] = useState(ORIGIN);
-  const [radiusKm, setRadiusKm] = useState(RADIUS_KM);
+  const [radiusKm, setRadiusKm] = useState<number | null>(null);
   const [locationStatus, setLocationStatus] = useState<LocationStatus>("idle");
   const [urlSiap, setUrlSiap] = useState(false);
 
@@ -64,7 +64,7 @@ export default function Page() {
     if (query.trim()) sp.set("q", query.trim());
     if (filter.kategoriId !== null) sp.set("kategori", String(filter.kategoriId));
     if (filter.subKategoriId !== null) sp.set("subkategori", String(filter.subKategoriId));
-    if (radiusKm !== RADIUS_KM) sp.set("radius", String(radiusKm));
+    if (radiusKm !== null) sp.set("radius", String(radiusKm));
     const search = sp.toString();
     window.history.replaceState(null, "", `${window.location.pathname}${search ? `?${search}` : ""}${window.location.hash}`);
   }, [urlSiap, query, filter, radiusKm]);
@@ -126,7 +126,11 @@ export default function Page() {
     );
   }, [all, filter, query]);
 
-  const nearby = useMemo(() => filtered.filter((f) => f.distance <= radiusKm), [filtered, radiusKm]);
+  const showUserAndRadius = locationStatus === "active" && radiusKm !== null;
+  const nearby = useMemo(
+    () => (showUserAndRadius ? filtered.filter((f) => f.distance <= radiusKm) : []),
+    [showUserAndRadius, filtered, radiusKm]
+  );
 
   const useMyLocation = () => {
     if (!navigator.geolocation) {
@@ -142,7 +146,9 @@ export default function Page() {
           label: "Lokasi Anda",
         };
         setOrigin(next);
-        setFocus({ lat: next.lat, lng: next.lng, n: Date.now() });
+        if (radiusKm !== null) {
+          setFocus({ lat: next.lat, lng: next.lng, n: Date.now() });
+        }
         setLocationStatus("active");
       },
       (error) => setLocationStatus(error.code === error.PERMISSION_DENIED ? "denied" : "error"),
@@ -214,7 +220,7 @@ export default function Page() {
         </section>
 
         <label className="flex min-h-14 items-center gap-3 rounded-2xl bg-[var(--panel)] px-5 shadow-soft focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#1F5FD1]">
-          <Search size={20} className="shrink-0 text-brand" aria-hidden="true" />
+          <Search size={20} className="shrink-0 text-brand dark:text-[#5EEAD4]" aria-hidden="true" />
           <span className="sr-only">Cari nama atau alamat lokasi</span>
           <input
             value={query}
@@ -224,18 +230,33 @@ export default function Page() {
           />
         </label>
 
-        <section aria-label="Pengaturan lokasi terdekat" className="flex flex-col gap-3 border border-black/10 bg-[var(--panel)] p-4 sm:flex-row sm:items-center sm:justify-between">
+        <section aria-label="Pengaturan lokasi terdekat" className="flex flex-col gap-3 border border-black/10 bg-[var(--panel)] p-4 dark:border-white/10 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-sm font-bold text-[var(--tinta)]">Titik acuan: {origin.label}</p>
             <p className="mt-1 text-xs text-[var(--abu)]">
-              {locationStatus === "denied" && "Izin lokasi ditolak. Pencarian tetap memakai pusat Kota Bogor."}
+              {locationStatus === "denied" && "Izin lokasi ditolak. Aktifkan izin lokasi browser untuk menampilkan titik lokasi dan radius Anda."}
               {locationStatus === "error" && "Lokasi tidak dapat dibaca. Pencarian tetap dapat digunakan."}
-              {locationStatus !== "denied" && locationStatus !== "error" && "Lokasi hanya diminta setelah Anda menekan tombol."}
+              {locationStatus === "active" && radiusKm === null && "Lokasi Anda aktif. Pilih radius untuk menampilkan titik lokasi dan jangkauan pada peta."}
+              {locationStatus !== "denied" && locationStatus !== "error" && locationStatus !== "active" && radiusKm !== null && `Radius ${radiusKm} km dipilih. Tekan "Gunakan lokasi saya" untuk menampilkan lokasi dan radius.`}
+              {locationStatus !== "denied" && locationStatus !== "error" && locationStatus !== "active" && radiusKm === null && "Pilih radius dan tekan \"Gunakan lokasi saya\" untuk menampilkan titik lokasi dan jangkauan terdekat."}
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <label htmlFor="radius" className="text-xs font-bold text-[var(--tinta)]">Radius</label>
-            <select id="radius" value={radiusKm} onChange={(event) => setRadiusKm(Number(event.target.value))} className="min-h-11 rounded-lg border border-black/10 bg-[var(--panel)] px-3 text-sm font-bold text-[var(--tinta)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1]">
+            <select
+              id="radius"
+              value={radiusKm ?? ""}
+              onChange={(event) => {
+                const value = event.target.value;
+                const nextRadius = value ? Number(value) : null;
+                setRadiusKm(nextRadius);
+                if (nextRadius !== null && locationStatus === "active") {
+                  setFocus({ lat: origin.lat, lng: origin.lng, n: Date.now() });
+                }
+              }}
+              className="min-h-11 rounded-lg border border-black/10 bg-[var(--panel)] px-3 text-sm font-bold text-[var(--tinta)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15"
+            >
+              <option value="">Pilih radius</option>
               {RADIUS_OPTIONS.map((radius) => <option key={radius} value={radius}>{radius} km</option>)}
             </select>
             <button type="button" onClick={useMyLocation} disabled={locationStatus === "loading"} className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#1F5FD1] px-4 py-2 text-sm font-bold text-white disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1B2433]">
@@ -289,7 +310,7 @@ export default function Page() {
             />
 
             {filtered.length === 0 && (
-              <div role="status" className="flex flex-col items-start gap-3 border border-black/10 bg-[var(--panel)] p-5 shadow-card sm:flex-row sm:items-center sm:justify-between">
+              <div role="status" className="flex flex-col items-start gap-3 border border-black/10 bg-[var(--panel)] p-5 shadow-card dark:border-white/10 sm:flex-row sm:items-center sm:justify-between">
                 <div>
                   <h3 className="font-bold text-[var(--tinta)]">Lokasi tidak ditemukan</h3>
                   <p className="mt-1 text-sm text-[var(--abu)]">
@@ -304,7 +325,8 @@ export default function Page() {
 
             {filtered.length > 0 && (
               <p className="text-sm text-[var(--abu)]" aria-live="polite">
-                <span className="font-bold text-[var(--tinta)]">{filtered.length}</span> lokasi ditemukan, {nearby.length} dalam radius {radiusKm} km.
+                <span className="font-bold text-[var(--tinta)]">{filtered.length}</span> lokasi ditemukan
+                {showUserAndRadius ? `, ${nearby.length} dalam radius ${radiusKm} km.` : "."}
               </p>
             )}
 
@@ -316,6 +338,7 @@ export default function Page() {
                   onSelect={setSelectedId}
                   user={origin}
                   radiusKm={radiusKm}
+                  showUserIndicator={showUserAndRadius}
                   focus={focus}
                   onFullscreen={toggleFullscreen}
                   colors={colors}
@@ -326,6 +349,7 @@ export default function Page() {
                 selectedId={selectedId}
                 onPick={pick}
                 radiusKm={radiusKm}
+                active={showUserAndRadius}
                 origin={origin.label}
                 colors={colors}
               />
