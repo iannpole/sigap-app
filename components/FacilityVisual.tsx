@@ -33,11 +33,6 @@ export default function FacilityVisual({ nama, kategori, fotoUrl, className = ""
         className={`absolute inset-0 h-full w-full object-cover ${nyata ? "" : "facility-brick-visual"}`}
         onError={() => setGagalUrl(src)}
       />
-      {!nyata && (
-        <span className="absolute bottom-2 left-2 bg-[var(--panel)]/90 px-2 py-1 text-[10px] font-bold text-[var(--tinta)]">
-          Ilustrasi kategori
-        </span>
-      )}
     </div>
   );
 }

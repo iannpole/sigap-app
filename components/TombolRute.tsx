@@ -20,12 +20,12 @@ export default function TombolRute({ tujuan, asal, nama, telepon, ringkas = fals
 
   return (
     <>
-      <div className={ringkas ? "flex w-full flex-col gap-2" : "flex flex-wrap items-center gap-2"}>
+      <div className={ringkas ? "flex w-full flex-col gap-1.5" : "flex flex-wrap items-center gap-2"}>
         <button
           type="button"
           onClick={() => setBukaModal(true)}
-          className={`inline-flex items-center justify-center gap-2 rounded-xl bg-[#005F50] font-bold text-white shadow-sm transition hover:bg-[#004A3E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${
-            ringkas ? "min-h-11 w-full px-3 py-2 text-xs" : "min-h-12 flex-1 px-5 py-3 text-sm"
+          className={`inline-flex items-center justify-center gap-2 bg-[#005F50] font-bold text-white shadow-sm transition hover:bg-[#004A3E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${
+            ringkas ? "min-h-9 w-full rounded-lg px-3 py-1.5 text-xs" : "min-h-12 flex-1 rounded-xl px-5 py-3 text-sm"
           }`}
         >
           <Navigation size={ringkas ? 14 : 17} aria-hidden="true" />
@@ -35,8 +35,8 @@ export default function TombolRute({ tujuan, asal, nama, telepon, ringkas = fals
         {tel && (
           <a
             href={`tel:${tel}`}
-            className={`inline-flex items-center justify-center gap-2 rounded-xl border border-black/10 bg-white font-bold text-[#1B2433] hover:bg-[#F8FAFC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] ${
-              ringkas ? "min-h-11 w-full px-3 py-2 text-xs" : "min-h-12 px-5 py-3 text-sm"
+            className={`inline-flex items-center justify-center gap-2 border border-black/10 bg-[var(--panel)] font-bold text-[var(--tinta)]! hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15 ${
+              ringkas ? "min-h-9 w-full rounded-lg px-3 py-1.5 text-xs" : "min-h-12 rounded-xl px-5 py-3 text-sm"
             }`}
           >
             <Phone size={ringkas ? 14 : 17} aria-hidden="true" /> Hubungi

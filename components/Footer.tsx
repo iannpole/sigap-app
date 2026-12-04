@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Camera, ExternalLink, Globe2, Mail, MapPin, Music2, Video } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import FooterJalur from "@/components/FooterJalur";
 
 type Tautan = { label: string; url: string; urutan: number };
@@ -41,8 +42,21 @@ const kategori = [
   { label: "Hiburan", warna: "#F5C400" },
 ];
 
+const BRICK_DEKORASI = [
+  "rotate-[-8deg] bg-[#C8261E]",
+  "rotate-[6deg] bg-[#1F5FD1]",
+  "rotate-[-4deg] bg-[#F5C400]",
+  "rotate-[3deg] bg-[#1B7F37]",
+] as const;
+
 export default function Footer() {
+  const router = useRouter();
   const [data, setData] = useState<FooterData | null>(null);
+  const adminBrickRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    adminBrickRef.current = Math.floor(Math.random() * BRICK_DEKORASI.length);
+  }, []);
 
   useEffect(() => {
     const ac = new AbortController();
@@ -61,11 +75,20 @@ export default function Footer() {
   return (
     <footer className="mt-10 bg-[#11152E] text-[#F7F5ED]">
       <div className="relative mx-auto max-w-[1400px] px-4 pb-8 pt-12 md:px-8 md:pt-16">
-        <div className="pointer-events-none absolute right-4 top-4 hidden gap-2 md:flex md:right-8" aria-hidden="true">
-          <span className="h-5 w-5 rotate-[-8deg] rounded-sm border-2 border-[#070A18] bg-[#C8261E] shadow-[2px_2px_0_#070A18]" />
-          <span className="h-5 w-5 rotate-[6deg] rounded-sm border-2 border-[#070A18] bg-[#1F5FD1] shadow-[2px_2px_0_#070A18]" />
-          <span className="h-5 w-5 rotate-[-4deg] rounded-sm border-2 border-[#070A18] bg-[#F5C400] shadow-[2px_2px_0_#070A18]" />
-          <span className="h-5 w-5 rotate-[3deg] rounded-sm border-2 border-[#070A18] bg-[#1B7F37] shadow-[2px_2px_0_#070A18]" />
+        <div className="absolute right-3 top-3 z-10 flex items-center md:right-7" aria-hidden="true">
+          {BRICK_DEKORASI.map((kelas, idx) => (
+            <button
+              key={kelas}
+              type="button"
+              tabIndex={-1}
+              onClick={() => {
+                if (adminBrickRef.current === idx) router.push("/admin");
+              }}
+              className="grid h-8 w-7 cursor-default! select-none place-items-center bg-transparent p-0 focus:outline-none"
+            >
+              <span className={`h-5 w-5 rounded-sm border-2 border-[#070A18] shadow-[2px_2px_0_#070A18] ${kelas}`} />
+            </button>
+          ))}
         </div>
         <div className="isolate relative grid gap-10 border-b border-white/15 pb-12 sm:grid-cols-2 lg:grid-cols-[1.25fr_0.8fr_0.8fr_1fr] lg:gap-14">
           <Image
@@ -132,7 +155,6 @@ export default function Footer() {
             <ul className="mt-6 space-y-1 text-sm font-semibold text-[#BEC6DF]">
               {data?.email && <li><a href={`mailto:${data.email}`} className="inline-flex min-h-11 items-center gap-2 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F5C400]"><Mail size={16} aria-hidden="true" /> Hubungi kami</a></li>}
               {tautan.map((item) => <li key={`${item.urutan}-${item.url}`}><a href={item.url} rel="noopener noreferrer" className="inline-flex min-h-11 items-center hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F5C400]">{item.label}&nbsp; →</a></li>)}
-              <li><Link href="/admin" className="inline-flex min-h-11 items-center hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F5C400]">Portal admin&nbsp; →</Link></li>
               <li><a href="/darurat" className="mt-2 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#C8261E] px-4 py-2 font-bold text-white hover:bg-[#A91F19] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F5C400]"><MapPin size={16} aria-hidden="true" /> Darurat 112</a></li>
             </ul>
           </div>

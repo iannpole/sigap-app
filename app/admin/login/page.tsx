@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useState, type FormEvent } from 'react';
 
@@ -38,8 +39,17 @@ export default function AdminLoginPage() {
   }
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#F4F6FB] px-4 py-10 text-[#1B2433]">
-      <div className="w-full max-w-md rounded-2xl border border-[#DFE5F1] bg-white p-7 shadow-[0_18px_40px_-24px_rgba(27,36,51,.45)] sm:p-9">
+    <div className="relative isolate flex min-h-screen items-center justify-center overflow-hidden bg-[#F4F6FB] px-4 py-10 text-[#1B2433]">
+      <Image
+        src="/logo/sigap-logo-trim.png"
+        alt=""
+        aria-hidden="true"
+        width={1229}
+        height={305}
+        loading="eager"
+        className="pointer-events-none select-none absolute left-1/2 top-12 -z-10 h-auto w-[min(88vw,1160px)] -translate-x-1/2 opacity-[0.14] md:top-1/2 md:-translate-y-1/2"
+      />
+      <div className="relative z-10 w-full max-w-md rounded-2xl border border-[#DFE5F1] bg-white/95 p-7 shadow-[0_18px_40px_-24px_rgba(27,36,51,.45)] backdrop-blur-[2px] sm:p-9">
         <span className="inline-flex items-center gap-2 rounded-lg bg-[#F5C400] px-2.5 py-1 text-[11px] font-extrabold">SIGAP ADMIN</span>
         <h1 className="mt-5 text-2xl font-extrabold">Masuk panel admin</h1>
         <p className="mt-1 text-sm text-[#5A6478]">Kelola fasilitas, beranda, dan footer SIGAP Bogor.</p>

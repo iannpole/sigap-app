@@ -1,17 +1,21 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Bike, Bus, Car, ExternalLink, Footprints, MapPin, Navigation, X } from "lucide-react";
+import { Bike, Bus, Car, ExternalLink, Footprints, LocateFixed, MapPin, Navigation, X } from "lucide-react";
 import { ruteGoogle, ruteOsm, type Moda } from "@/lib/rute";
 import { distanceKm, formatKm } from "@/lib/geo";
+
+type Asal = { lat: number; lng: number; label?: string };
 
 interface Props {
   buka: boolean;
   onTutup: () => void;
   tujuan: { lat: number; lng: number; alamat?: string | null };
-  asal?: { lat: number; lng: number; label?: string } | null;
+  asal?: Asal | null;
   nama: string;
 }
+
+const STORAGE_KEY = "sigap-user-origin";
 
 const MODA_LIST: { id: Moda; label: string; icon: typeof Car; desc: string }[] = [
   { id: "driving", label: "Berkendara", icon: Car, desc: "Mobil / Taksi" },
@@ -22,6 +26,19 @@ const MODA_LIST: { id: Moda; label: string; icon: typeof Car; desc: string }[] =
 
 export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }: Props) {
   const [moda, setModa] = useState<Moda>("driving");
+  const [detectedAsal, setDetectedAsal] = useState<Asal | null>(() => {
+    if (asal !== undefined || typeof window === "undefined") return null;
+    try {
+      const raw = sessionStorage.getItem(STORAGE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw) as Partial<Asal>;
+      if (typeof parsed.lat === "number" && typeof parsed.lng === "number") {
+        return { lat: parsed.lat, lng: parsed.lng, label: parsed.label ?? "Lokasi Anda" };
+      }
+    } catch {}
+    return null;
+  });
+  const [detectStatus, setDetectStatus] = useState<"idle" | "loading" | "error">("idle");
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -39,9 +56,34 @@ export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }:
 
   if (!buka) return null;
 
-  const urlGoogle = ruteGoogle(tujuan, asal, moda);
-  const urlOsm = ruteOsm(tujuan, asal);
-  const jarak = asal ? distanceKm(asal.lat, asal.lng, tujuan.lat, tujuan.lng) : null;
+  const effectiveAsal = asal ?? detectedAsal;
+  const urlGoogle = ruteGoogle(tujuan, effectiveAsal, moda);
+  const urlOsm = ruteOsm(tujuan, effectiveAsal);
+  const jarak = effectiveAsal ? distanceKm(effectiveAsal.lat, effectiveAsal.lng, tujuan.lat, tujuan.lng) : null;
+
+  const detectLocation = () => {
+    if (!navigator.geolocation) {
+      setDetectStatus("error");
+      return;
+    }
+    setDetectStatus("loading");
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        const next: Asal = {
+          lat: position.coords.latitude,
+          lng: position.coords.longitude,
+          label: "Lokasi Anda",
+        };
+        setDetectedAsal(next);
+        setDetectStatus("idle");
+        try {
+          sessionStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+        } catch {}
+      },
+      () => setDetectStatus("error"),
+      { enableHighAccuracy: true, timeout: 10_000, maximumAge: 30_000 }
+    );
+  };
 
   return (
     <div
@@ -52,54 +94,75 @@ export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }:
       onClick={onTutup}
     >
       <div
-        className="relative w-full max-w-lg rounded-3xl border border-[#DFE5F1] bg-white p-6 shadow-2xl sm:p-7"
+        className="relative w-full max-w-lg rounded-3xl border border-[#DFE5F1] bg-[var(--panel)] p-6 text-[var(--tinta)] shadow-2xl dark:border-white/15 sm:p-7"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-start justify-between gap-4 border-b border-[#EFEEE6] pb-4">
+        <div className="flex items-start justify-between gap-4 border-b border-[#EFEEE6] pb-4 dark:border-white/10">
           <div className="flex items-center gap-2.5">
             <div className="grid h-10 w-10 place-items-center rounded-xl bg-[#005F50] text-white">
               <Navigation size={20} aria-hidden="true" />
             </div>
             <div>
-              <h2 id="judul-petunjuk-arah" className="text-lg font-extrabold text-[#1B2433]">
+              <h2 id="judul-petunjuk-arah" className="text-lg font-extrabold text-[var(--tinta)]">
                 Petunjuk Arah
               </h2>
-              <p className="text-xs text-[#5A6478]">Navigasi ke fasilitas layanan publik Bogor</p>
+              <p className="text-xs text-[var(--abu)]">Navigasi ke fasilitas layanan publik Bogor</p>
             </div>
           </div>
           <button
             type="button"
             onClick={onTutup}
             aria-label="Tutup petunjuk arah"
-            className="grid h-9 w-9 place-items-center rounded-full text-[#5A6478] hover:bg-[#F4F6FB] focus-visible:outline-2 focus-visible:outline-[#1F5FD1]"
+            className="grid h-9 w-9 place-items-center rounded-full text-[var(--abu)] hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-[#1F5FD1]"
           >
             <X size={18} aria-hidden="true" />
           </button>
         </div>
 
         {/* Titik rute */}
-        <div className="mt-4 space-y-3 rounded-2xl bg-[#F8FAFC] p-4 text-xs">
+        <div className="mt-4 space-y-3 rounded-2xl bg-[var(--mist)] p-4 text-xs">
           <div className="flex items-start gap-3">
             <div className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#1F5FD1] text-white">
               <span className="text-[10px] font-bold">A</span>
             </div>
-            <div className="min-w-0">
-              <p className="font-bold text-[#1B2433]">Titik Keberangkatan</p>
-              <p className="truncate text-[#5A6478]">{asal?.label ?? "Lokasi Anda saat ini (Pusat Kota Bogor)"}</p>
+            <div className="min-w-0 flex-1">
+              <p className="font-bold text-[var(--tinta)]">Titik Keberangkatan</p>
+              {effectiveAsal ? (
+                <p className="truncate text-[var(--abu)]">
+                  {effectiveAsal.label ?? "Lokasi Anda"} ({effectiveAsal.lat.toFixed(5)}, {effectiveAsal.lng.toFixed(5)})
+                </p>
+              ) : (
+                <div className="mt-0.5 flex flex-wrap items-center gap-2">
+                  <p className="text-[var(--abu)]">
+                    {detectStatus === "error"
+                      ? "Gagal membaca lokasi browser. Google Maps akan memakai deteksi otomatis."
+                      : "Lokasi belum dikunci — pakai lokasi akurat atau deteksi otomatis Google Maps."}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={detectLocation}
+                    disabled={detectStatus === "loading"}
+                    className="inline-flex items-center gap-1 rounded-lg bg-[#1F5FD1] px-2.5 py-1 text-[11px] font-bold text-white hover:bg-[#1A50B4] disabled:opacity-60"
+                  >
+                    <LocateFixed size={12} aria-hidden="true" />
+                    {detectStatus === "loading" ? "Mencari..." : "Gunakan lokasi saya"}
+                  </button>
+                </div>
+              )}
             </div>
           </div>
-          <div className="ml-3 h-4 border-l-2 border-dashed border-[#C3CADA]" />
+          <div className="ml-3 h-4 border-l-2 border-dashed border-[#C3CADA] dark:border-white/20" />
           <div className="flex items-start gap-3">
             <div className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#C8261E] text-white">
               <MapPin size={13} aria-hidden="true" />
             </div>
             <div className="min-w-0">
-              <p className="font-bold text-[#1B2433]">{nama}</p>
-              <p className="text-[#5A6478]">{tujuan.alamat ?? `${tujuan.lat.toFixed(4)}, ${tujuan.lng.toFixed(4)}`}</p>
+              <p className="font-bold text-[var(--tinta)]">{nama}</p>
+              <p className="text-[var(--abu)]">{tujuan.alamat ?? `${tujuan.lat.toFixed(4)}, ${tujuan.lng.toFixed(4)}`}</p>
             </div>
           </div>
           {jarak != null && (
-            <p className="border-t border-[#DFE5F1] pt-2 text-[11px] font-bold text-[#005F50]">
+            <p className="border-t border-[#DFE5F1] pt-2 text-[11px] font-bold text-[#005F50] dark:border-white/10 dark:text-[#6EE7B7]">
               Perkiraan jarak garis lurus: {formatKm(jarak)}
             </p>
           )}
@@ -107,7 +170,7 @@ export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }:
 
         {/* Pemilihan moda */}
         <div className="mt-5">
-          <p className="text-xs font-extrabold uppercase tracking-wider text-[#5A6478]">Pilih Moda Transportasi</p>
+          <p className="text-xs font-extrabold uppercase tracking-wider text-[var(--abu)]">Pilih Moda Transportasi</p>
           <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4" role="radiogroup" aria-label="Moda transportasi">
             {MODA_LIST.map(({ id, label, icon: Icon, desc }) => {
               const aktif = moda === id;
@@ -120,13 +183,13 @@ export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }:
                   onClick={() => setModa(id)}
                   className={`flex flex-col items-center gap-1.5 rounded-2xl border p-3 text-center transition ${
                     aktif
-                      ? "border-[#1F5FD1] bg-[#EFF4FF] text-[#1F5FD1] shadow-sm"
-                      : "border-[#DFE5F1] bg-white text-[#5A6478] hover:border-[#C3CADA] hover:bg-[#F8FAFC]"
+                      ? "border-[#1F5FD1] bg-[#EFF4FF] text-[#1F5FD1] shadow-sm dark:border-[#6E9BFF] dark:bg-[#223659] dark:text-[#93B8FF]"
+                      : "border-[#DFE5F1] bg-[var(--panel)] text-[var(--abu)] hover:border-[#C3CADA] hover:bg-[var(--mist)] dark:border-white/15"
                   }`}
                 >
                   <Icon size={22} aria-hidden="true" />
-                  <span className="text-xs font-bold text-[#1B2433]">{label}</span>
-                  <span className="text-[10px] text-[#5A6478]">{desc}</span>
+                  <span className="text-xs font-bold text-[var(--tinta)]">{label}</span>
+                  <span className="text-[10px] text-[var(--abu)]">{desc}</span>
                 </button>
               );
             })}
@@ -148,7 +211,7 @@ export default function PetunjukArahModal({ buka, onTutup, tujuan, asal, nama }:
             href={urlOsm}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#DFE5F1] bg-white px-4 py-3 text-xs font-bold text-[#1B2433] hover:bg-[#F8FAFC]"
+            className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#DFE5F1] bg-[var(--panel)] px-4 py-3 text-xs font-bold text-[var(--tinta)] hover:bg-[var(--mist)] dark:border-white/15"
           >
             <ExternalLink size={14} aria-hidden="true" />
             OpenStreetMap

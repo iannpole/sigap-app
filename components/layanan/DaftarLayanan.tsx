@@ -118,7 +118,7 @@ export default function DaftarLayanan() {
     <div ref={atasRef} style={{ scrollMarginTop: 88 }} className="space-y-6">
       <div className="flex flex-col gap-3 sm:flex-row">
         <label className="flex min-h-14 flex-1 items-center gap-3 rounded-2xl bg-[var(--panel)] px-5 shadow-soft focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#1F5FD1]">
-          <Search size={20} className="shrink-0 text-brand" aria-hidden="true" />
+          <Search size={20} className="shrink-0 text-brand dark:text-[#5EEAD4]" aria-hidden="true" />
           <span className="sr-only">Cari nama atau alamat layanan</span>
           <input
             value={query}
@@ -191,7 +191,7 @@ export default function DaftarLayanan() {
                     <TombolRute tujuan={{ lat: item.lat, lng: item.lng, alamat: item.alamat }} nama={item.nama} telepon={item.noKontak} />
                     <Link
                       href={`/layanan/${item.id}`}
-                      className="inline-flex min-h-11 items-center justify-center rounded-xl border border-black/10 px-4 py-2.5 text-sm font-bold text-[var(--tinta)] hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1]"
+                      className="inline-flex min-h-11 items-center justify-center rounded-xl border border-black/10 px-4 py-2.5 text-sm font-bold text-[var(--tinta)] hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15"
                     >
                       Detail lengkap
                     </Link>
@@ -245,7 +245,7 @@ export default function DaftarLayanan() {
         </>
       )}
 
-      {errorMsg && status === "ready" && <p role="alert" className="text-sm text-[#C8261E]">{errorMsg}</p>}
+      {errorMsg && status === "ready" && <p role="alert" className="text-sm text-[#C8261E] dark:text-[#FF8A82]">{errorMsg}</p>}
     </div>
   );
 }

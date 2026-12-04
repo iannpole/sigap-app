@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @config "../tailwind.config.ts";
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
   --latar: #ffffff;
@@ -10,6 +11,7 @@
 }
 
 .dark {
+  color-scheme: dark;
   --latar: #141b26;
   --tinta: #f1efe6;
   --panel: #1d2636;
@@ -59,35 +61,35 @@ label:has(> input[type="radio"]),
 }
 
 .sehat-popup .leaflet-popup-content-wrapper {
-  border-radius: 20px;
+  border-radius: 12px;
   padding: 0;
   box-shadow: 0 18px 40px -14px rgba(15, 31, 38, 0.35);
 }
 
 .sehat-popup .leaflet-popup-content {
   margin: 0;
-  width: 300px !important;
-  max-height: 440px;
+  width: 272px !important;
+  max-height: min(460px, 75dvh);
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
 }
 
 .sehat-popup .leaflet-popup-content > div {
-  padding: 14px 16px 16px;
+  padding: 10px 12px 12px;
 }
 
 .sehat-popup .leaflet-popup-close-button {
-  top: 10px !important;
-  right: 10px !important;
-  width: 28px !important;
-  height: 28px !important;
+  top: 8px !important;
+  right: 8px !important;
+  width: 26px !important;
+  height: 26px !important;
   border-radius: 9999px !important;
   background: rgba(255, 255, 255, 0.95) !important;
   color: #1B2433 !important;
   display: grid !important;
   place-items: center !important;
-  font-size: 16px !important;
+  font-size: 15px !important;
   font-weight: bold !important;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18) !important;
   z-index: 30 !important;

@@ -75,7 +75,7 @@ export default function TentangPage() {
           <div className="mx-auto max-w-[1400px]">
             <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
               <div>
-                <p className="text-sm font-extrabold text-[#C8261E]">Mengapa SIGAP dibuat</p>
+                <p className="text-sm font-extrabold text-[#C8261E] dark:text-[#FF8A82]">Mengapa SIGAP dibuat</p>
                 <h2 id="tujuan" className="mt-3 text-3xl font-extrabold tracking-tight text-[var(--tinta)] md:text-4xl">Satu titik awal untuk mencari layanan.</h2>
               </div>
               <div className="space-y-5 text-base leading-8 text-[var(--abu)]">
@@ -124,7 +124,7 @@ export default function TentangPage() {
         <section className="px-4 py-16 md:px-8 md:py-24" aria-labelledby="data">
           <div className="mx-auto grid max-w-[1400px] gap-12 lg:grid-cols-[1fr_0.9fr] lg:gap-20">
             <div>
-              <p className="text-sm font-extrabold text-[#1B7F37]">Data dan ketepatan informasi</p>
+              <p className="text-sm font-extrabold text-[#1B7F37] dark:text-[#7BD69B]">Data dan ketepatan informasi</p>
               <h2 id="data" className="mt-3 text-3xl font-extrabold tracking-tight text-[var(--tinta)] md:text-4xl">Peta terbuka, data yang terus dirawat.</h2>
               <p className="mt-5 max-w-2xl leading-8 text-[var(--abu)]">Peta dasar dan data geospasial lokasi fasilitas bersumber dari kontributor OpenStreetMap (diekstrak melalui Overpass API) serta dikelola di basis data SIGAP Bogor. Seluruh data turunan OpenStreetMap tersedia di bawah lisensi terbuka Open Data Commons Open Database License (ODbL).</p>
               <div className="mt-6 flex flex-wrap gap-5">
@@ -137,7 +137,7 @@ export default function TentangPage() {
               </div>
             </div>
             <aside className="rounded-2xl border-2 border-[#1B2433] bg-[var(--mist)] p-6 shadow-[6px_7px_0_#1B2433] md:p-8" aria-labelledby="lapor">
-              <Siren size={32} className="text-[#C8261E]" aria-hidden="true" />
+              <Siren size={32} className="text-[#C8261E] dark:text-[#FF8A82]" aria-hidden="true" />
               <h2 id="lapor" className="mt-5 text-2xl font-extrabold text-[var(--tinta)]">Menemukan data yang keliru?</h2>
               <p className="mt-3 leading-7 text-[var(--abu)]">Kirim nama fasilitas, informasi yang perlu diperbaiki, dan sumber koreksinya melalui alamat kontak di footer. Tim pengelola akan meninjaunya sebelum memperbarui data.</p>
               <p className="mt-5 border-l-4 border-[#F5C400] pl-4 text-sm font-bold leading-6 text-[var(--tinta)]">Jangan mengirim data pribadi, kata sandi, atau informasi medis melalui laporan.</p>

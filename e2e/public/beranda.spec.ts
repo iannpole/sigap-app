@@ -17,9 +17,11 @@ test.describe('Public Beranda (/) — Peta, Filter, Pencarian, Tema & Responsivi
     await expect(page.getByText(/\d+\s+lokasi\s+·\s+4\s+kategori/)).toBeVisible({ timeout: 20_000 });
     await expect(page.getByRole('heading', { name: 'Temukan layanan publik' })).toBeVisible();
 
-    // Leaflet map ter-render
+    // Leaflet map ter-render tanpa titik lokasi user & lingkaran radius secara default
     await expect(page.locator('.leaflet-container')).toBeVisible({ timeout: 20_000 });
-    await expect(page.getByText(/\d+ lokasi ditemukan, \d+ dalam radius 10 km\./)).toBeVisible();
+    await expect(page.getByText(/\d+ lokasi ditemukan\./)).toBeVisible();
+    await expect(page.locator('.user-dot')).toHaveCount(0);
+    await expect(page.locator('.leaflet-overlay-pane path')).toHaveCount(0);
 
     // Fitur beranda (4 fitur aktif default dari migrasi)
     const fiturSection = page.locator('section[aria-label="Fitur utama"]');
@@ -91,9 +93,13 @@ test.describe('Public Beranda (/) — Peta, Filter, Pencarian, Tema & Responsivi
   });
 
   test('changes radius filter and interacts with Leaflet map controls (layers, zoom, recenter)', async ({
+    context,
     page,
     waitAppReady,
   }) => {
+    await context.grantPermissions(['geolocation']);
+    await context.setGeolocation({ latitude: -6.5971, longitude: 106.806 });
+
     await page.goto('/');
     await waitAppReady(page);
     await expect(page.locator('.leaflet-container')).toBeVisible({ timeout: 20_000 });
@@ -101,7 +107,13 @@ test.describe('Public Beranda (/) — Peta, Filter, Pencarian, Tema & Responsivi
     const radiusSelect = page.getByLabel('Radius');
     await radiusSelect.selectOption('20');
     await expect(page).toHaveURL(/[?&]radius=20/);
-    await expect(page.getByText(/dalam radius 20 km\./)).toBeVisible();
+    await expect(page.locator('.user-dot')).toHaveCount(0);
+    await expect(page.locator('.leaflet-overlay-pane path')).toHaveCount(0);
+
+    await page.getByRole('button', { name: 'Gunakan lokasi saya' }).click();
+    await expect(page.getByText(/dalam radius 20 km\./)).toBeVisible({ timeout: 10_000 });
+    await expect(page.locator('.user-dot')).toHaveCount(1);
+    await expect(page.locator('.leaflet-overlay-pane path')).toHaveCount(1);
 
     // Kontrol lapisan peta Leaflet
     const layerBtn = page.getByRole('button', { name: 'Atur lapisan peta' });
@@ -114,19 +126,20 @@ test.describe('Public Beranda (/) — Peta, Filter, Pencarian, Tema & Responsivi
     await expect(radiusToggle).toBeChecked();
     await radiusToggle.uncheck();
     await expect(radiusToggle).not.toBeChecked();
+    await expect(page.locator('.leaflet-overlay-pane path')).toHaveCount(0);
 
     await page.getByRole('button', { name: 'Perbesar', exact: true }).click();
     await page.getByRole('button', { name: 'Perkecil', exact: true }).click();
     await page.getByRole('button', { name: 'Pusatkan titik acuan', exact: true }).click();
   });
 
-  test('updates origin when geolocation permission is granted and user clicks Gunakan lokasi saya', async ({
+  test('updates origin when geolocation permission is granted and shows user & radius indicator only after radius is also selected', async ({
     context,
     page,
     waitAppReady,
   }) => {
     await context.grantPermissions(['geolocation']);
-    await context.setGeolocation({ latitude: -6.5971, longitude: 106.806 });
+    await context.setGeolocation({ latitude: -6.5885, longitude: 106.8125 });
 
     await page.goto('/');
     await waitAppReady(page);
@@ -136,6 +149,24 @@ test.describe('Public Beranda (/) — Peta, Filter, Pencarian, Tema & Responsivi
 
     await expect(page.getByText('Titik acuan: Lokasi Anda')).toBeVisible({ timeout: 10_000 });
     await expect(page.getByRole('button', { name: 'Perbarui lokasi' })).toBeVisible();
+    await expect(page.locator('.user-dot')).toHaveCount(0);
+    await expect(page.locator('.leaflet-overlay-pane path')).toHaveCount(0);
+
+    await page.getByLabel('Radius').selectOption('10');
+    await expect(page.locator('.user-dot')).toHaveCount(1);
+    await expect(page.locator('.leaflet-overlay-pane path')).toHaveCount(1);
+
+    const nearbyRouteBtn = page.locator('aside').getByRole('button', { name: /Petunjuk arah/i }).first();
+    if (await nearbyRouteBtn.isVisible()) {
+      await nearbyRouteBtn.click();
+      const dialog = page.getByRole('dialog', { name: 'Petunjuk Arah' });
+      await expect(dialog).toBeVisible();
+      await expect(dialog.getByRole('link', { name: /Buka di Google Maps/i })).toHaveAttribute(
+        'href',
+        /origin=-6\.5885%2C106\.8125/
+      );
+      await page.keyboard.press('Escape');
+    }
   });
 
   test('toggles dark mode and persists theme preference in localStorage across reloads', async ({

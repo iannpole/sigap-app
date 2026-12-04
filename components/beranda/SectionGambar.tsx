@@ -8,6 +8,15 @@ type Section = { eyebrow: string; judul: string; deskripsi: string; gambar: Gamb
 
 export default function SectionGambar() {
   const [data, setData] = useState<Section | null>(null);
+  const [gelap, setGelap] = useState(false);
+
+  useEffect(() => {
+    const sync = () => setGelap(document.documentElement.classList.contains("dark"));
+    sync();
+    const pengamat = new MutationObserver(sync);
+    pengamat.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    return () => pengamat.disconnect();
+  }, []);
 
   useEffect(() => {
     const ac = new AbortController();
@@ -37,7 +46,7 @@ export default function SectionGambar() {
       {punyaTeks && (
         <div className="space-y-4">
           {data.eyebrow && (
-            <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#1F5FD1]">{data.eyebrow}</p>
+            <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#1F5FD1] dark:text-[#8FB4FF]">{data.eyebrow}</p>
           )}
           {data.judul && (
             <h2
@@ -65,7 +74,7 @@ export default function SectionGambar() {
             skewAmount={5}
             visibleCards={Math.min(4, items.length)}
             cardRadius={20}
-            theme="light"
+            theme={gelap ? "dark" : "light"}
             pauseOnHover
             draggable
             delay={4000}
