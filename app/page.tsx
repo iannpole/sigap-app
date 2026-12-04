@@ -270,7 +270,7 @@ export default function Page() {
         </section>
 
         {status === "loading" && (
-          <div className="grid gap-5 lg:h-[740px] lg:grid-cols-[minmax(0,1fr)_360px]" role="status" aria-live="polite">
+          <div className="grid gap-5 lg:h-[clamp(480px,calc(100dvh-7.5rem),700px)] lg:grid-cols-[minmax(0,1fr)_360px]" role="status" aria-live="polite">
             <div className="grid h-[480px] place-items-center rounded-2xl bg-[var(--mist)] lg:h-full">
               <div className="text-center">
                 <span className="brick-loader mx-auto block" aria-hidden="true" />
@@ -333,7 +333,7 @@ export default function Page() {
               </p>
             )}
 
-            <div ref={stageRef} className="relative grid gap-5 lg:h-[740px] lg:grid-cols-[minmax(0,1fr)_360px] [&:fullscreen]:overflow-auto [&:fullscreen]:bg-[var(--latar)] [&:fullscreen]:p-4">
+            <div ref={stageRef} className="relative grid gap-5 lg:h-[clamp(480px,calc(100dvh-7.5rem),700px)] lg:grid-cols-[minmax(0,1fr)_360px] [&:fullscreen]:h-full [&:fullscreen]:overflow-auto [&:fullscreen]:bg-[var(--latar)] [&:fullscreen]:p-4">
               <div className="relative h-[480px] overflow-hidden rounded-2xl bg-[var(--mist)] shadow-soft lg:h-full">
                 <MapView
                   facilities={filtered}

@@ -20,6 +20,9 @@ interface Props {
   colors: Record<number, string>;
 }
 
+const PAGE_STEP = 10;
+const DESC_PREVIEW_LIMIT = 110;
+
 const routeUrl = (item: LokasiView, asal?: { lat: number; lng: number } | null) =>
   ruteGoogle({ lat: item.lat, lng: item.lng }, asal, "driving");
 
@@ -27,9 +30,14 @@ const phoneUrl = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 
 export default function NearbyPanel({ items, selectedId, onPick, radiusKm, active = false, origin, colors }: Props) {
   const [mobileDetailId, setMobileDetailId] = useState<number | null>(null);
+  const [expandedDesc, setExpandedDesc] = useState<Record<number, boolean>>({});
   const isActive = Boolean(active && radiusKm !== null);
-  const list = isActive ? items.slice(0, 5) : [];
-  const mobileDetail = list.find((item) => item.id === mobileDetailId) ?? null;
+  const listKey = `${radiusKm ?? "none"}-${origin.lat.toFixed(4)}-${origin.lng.toFixed(4)}-${items.length}`;
+  const [paging, setPaging] = useState({ key: listKey, limit: PAGE_STEP });
+  const visibleLimit = paging.key === listKey ? paging.limit : PAGE_STEP;
+  const list = isActive ? items.slice(0, visibleLimit) : [];
+  const remaining = isActive ? Math.max(0, items.length - list.length) : 0;
+  const mobileDetail = (isActive ? items : []).find((item) => item.id === mobileDetailId) ?? null;
 
   const header = (
     <div className="border-b border-black/5 bg-[var(--mist)] px-5 py-4 dark:border-white/10">
@@ -42,7 +50,12 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
       </div>
       <p className="mt-1 text-xs text-[var(--abu)]">
         {isActive ? (
-          <>Dari <span className="font-semibold text-[var(--tinta)]">{origin.label}</span></>
+          <>
+            Dari <span className="font-semibold text-[var(--tinta)]">{origin.label}</span>
+            {items.length > 0 && (
+              <> · Menampilkan <span className="font-semibold text-[var(--tinta)]">{list.length}</span> dari {items.length}</>
+            )}
+          </>
         ) : (
           "Pilih radius dan aktifkan lokasi Anda"
         )}
@@ -51,7 +64,7 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
   );
 
   const cards = (mobile: boolean) => (
-    <div className="flex-1 space-y-3 overflow-y-auto p-4">
+    <div className="flex-1 space-y-3 overflow-x-hidden overflow-y-auto p-4">
       {!isActive && (
         <div className="bg-[var(--mist)] p-5 text-center">
           <MapPinned size={24} className="mx-auto text-[var(--abu)]" aria-hidden="true" />
@@ -71,8 +84,8 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
         return (
           <article
             key={f.id}
-            style={{ animationDelay: `${index * 45}ms` }}
-            className={`facility-result border p-4 transition hover:border-brand dark:hover:border-[#5EEAD4] ${
+            style={{ animationDelay: `${Math.min(index, 9) * 35}ms` }}
+            className={`facility-result border p-3.5 transition hover:border-brand dark:hover:border-[#5EEAD4] ${
               selected ? "border-brand bg-[var(--mist)] dark:border-[#5EEAD4]" : "border-black/10 bg-[var(--panel)] dark:border-white/10"
             }`}
           >
@@ -99,22 +112,55 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
                   {f.jamOperasional && <p className="mt-2 text-[11px] font-semibold text-[var(--tinta)]">{f.jamOperasional}</p>}
                 </div>
               </div>
-              {f.deskripsi && <p className="mt-3 text-xs leading-relaxed text-[var(--tinta)]">{f.deskripsi}</p>}
-              {f.alamat && <p className="mt-2 text-xs leading-relaxed text-[var(--abu)]">{f.alamat}</p>}
             </button>
-            <div className="mt-3 flex flex-wrap gap-2 border-t border-black/5 pt-3 dark:border-white/10">
-              <button type="button" onClick={() => onPick(f.id)} className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-black/10 px-3 py-2 text-xs font-bold text-[var(--tinta)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15">
-                <MapPinned size={15} aria-hidden="true" />
-                Lihat di peta
-              </button>
+            {f.deskripsi && (
+              <div className="mt-2.5">
+                <p
+                  className={`text-xs leading-relaxed text-[var(--tinta)] ${
+                    expandedDesc[f.id] ? "" : "line-clamp-2"
+                  }`}
+                >
+                  {f.deskripsi}
+                </p>
+                {f.deskripsi.length > DESC_PREVIEW_LIMIT && (
+                  <button
+                    type="button"
+                    aria-expanded={Boolean(expandedDesc[f.id])}
+                    onClick={() =>
+                      setExpandedDesc((prev) => ({ ...prev, [f.id]: !prev[f.id] }))
+                    }
+                    className="mt-1 text-[11px] font-bold text-[#1F5FD1] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:text-[#8FB4FF]"
+                  >
+                    {expandedDesc[f.id] ? "Tampilkan lebih sedikit" : "Baca selengkapnya"}
+                  </button>
+                )}
+              </div>
+            )}
+            {f.alamat && <p className="mt-2 text-xs leading-relaxed text-[var(--abu)]">{f.alamat}</p>}
+            <div className="mt-3 space-y-2 border-t border-black/5 pt-3 dark:border-white/10">
               <TombolRute tujuan={{ lat: f.lat, lng: f.lng, alamat: f.alamat }} asal={isActive ? origin : null} nama={f.nama} telepon={f.noKontak} ringkas />
-              <Link href={`/layanan/${f.id}`} className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-black/10 px-3 py-2 text-xs font-bold text-[var(--tinta)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15">
-                Detail lengkap
-              </Link>
+              <div className="grid grid-cols-2 gap-2">
+                <button type="button" onClick={() => onPick(f.id)} className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg border border-black/10 px-2.5 py-2 text-xs font-bold text-[var(--tinta)] hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15">
+                  <MapPinned size={14} aria-hidden="true" />
+                  Lihat di peta
+                </button>
+                <Link href={`/layanan/${f.id}`} className="inline-flex min-h-10 items-center justify-center rounded-lg border border-black/10 px-2.5 py-2 text-xs font-bold text-[var(--tinta)] hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15">
+                  Detail lengkap
+                </Link>
+              </div>
             </div>
           </article>
         );
       })}
+      {remaining > 0 && (
+        <button
+          type="button"
+          onClick={() => setPaging({ key: listKey, limit: visibleLimit + PAGE_STEP })}
+          className="w-full min-h-11 rounded-xl border border-black/10 bg-[var(--mist)] px-4 py-2.5 text-xs font-bold text-[var(--tinta)] transition hover:border-brand dark:border-white/15 dark:hover:border-[#5EEAD4]"
+        >
+          Tampilkan lebih banyak...
+        </button>
+      )}
     </div>
   );
 
@@ -166,7 +212,7 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
             Layanan terdekat
           </span>
           <span className="text-xs text-[var(--abu)] group-open:hidden">
-            {isActive ? `${list.length} lokasi · Buka` : "Belum aktif · Buka"}
+            {isActive ? `${items.length} lokasi · Buka` : "Belum aktif · Buka"}
           </span>
           <span className="hidden text-xs text-[var(--abu)] group-open:inline">Tutup</span>
         </summary>
