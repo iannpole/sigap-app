@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { createPortal } from "react-dom";
 import { Navigation, Phone } from "lucide-react";
+import { pilihNomorHubungi } from "@/lib/rute";
 import PetunjukArahModal from "./PetunjukArahModal";
 
 interface Props {
@@ -10,13 +11,14 @@ interface Props {
   asal?: { lat: number; lng: number; label?: string } | null;
   nama: string;
   telepon?: string | null;
+  teleponDarurat?: string | null;
   ringkas?: boolean;
 }
 
 /** Tombol rute yang membuka modal petunjuk arah. Modal dirender ke body agar tidak terkurung popup peta. */
-export default function TombolRute({ tujuan, asal, nama, telepon, ringkas = false }: Props) {
+export default function TombolRute({ tujuan, asal, nama, telepon, teleponDarurat, ringkas = false }: Props) {
   const [bukaModal, setBukaModal] = useState(false);
-  const tel = telepon?.replace(/[^\d+]/g, "") ?? null;
+  const tel = pilihNomorHubungi(telepon, teleponDarurat);
 
   return (
     <>

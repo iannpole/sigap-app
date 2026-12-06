@@ -195,7 +195,7 @@ function FacilityMarker({ f, selected, onSelect, color, user }: { f: LokasiView;
             )}
 
             <div className="flex flex-col gap-1.5 pt-1">
-              <TombolRute tujuan={{ lat: f.lat, lng: f.lng, alamat: f.alamat }} asal={user} nama={f.nama} telepon={f.noKontak} ringkas />
+              <TombolRute tujuan={{ lat: f.lat, lng: f.lng, alamat: f.alamat }} asal={user} nama={f.nama} telepon={f.noKontak} teleponDarurat={detail?.hotlineDarurat} ringkas />
               <Link
                 href={`/layanan/${f.id}`}
                 className="inline-flex min-h-9 w-full items-center justify-center rounded-lg border border-black/10 bg-[var(--mist)] px-3 py-1.5 text-xs font-bold text-[var(--tinta)]! shadow-sm hover:bg-[#E7ECF5] focus-visible:outline-2 focus-visible:outline-[#1F5FD1] dark:border-white/15 dark:hover:bg-[#2D3C57]"
@@ -473,7 +473,7 @@ export default function MapView({ facilities, selectedId, onSelect, user, locati
               <Maximize2 size={18} />
             </button>
           </div>
-          <div className="absolute bottom-3 right-3 z-[1000] flex flex-col items-end gap-2">
+          <div className="absolute bottom-20 right-3 z-[1000] flex flex-col items-end gap-2 lg:bottom-3">
             {menu && <div className="w-56 rounded-2xl bg-[var(--panel)] p-3 text-xs text-[var(--tinta)] shadow-soft">
               <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--abu)]">Peta Dasar</p>
               {(Object.keys(BASES) as BaseKey[]).map((k) => <button type="button" key={k} onClick={() => setBase(k)} className="flex w-full items-center justify-between rounded-lg px-2 py-2 font-bold hover:bg-[var(--mist)]">{BASES[k].name}{base === k && <Check size={14} className="text-brand dark:text-[#5EEAD4]" />}</button>)}
