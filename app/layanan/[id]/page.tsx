@@ -106,7 +106,7 @@ export default async function DetailLayananPage({ params }: Params) {
 
             <div className="rounded-2xl bg-[var(--panel)] p-5 shadow-card">
               <p className="mb-3 text-sm font-extrabold text-[var(--tinta)]">Petunjuk arah</p>
-              <TombolRute tujuan={{ lat, lng }} nama={lokasi.nama} telepon={lokasi.noKontak} />
+              <TombolRute tujuan={{ lat, lng }} nama={lokasi.nama} telepon={lokasi.noKontak} teleponDarurat={detail.hotlineDarurat} />
             </div>
 
             <section className="rounded-2xl bg-[var(--panel)] p-6 shadow-card" aria-labelledby="info-fasilitas">

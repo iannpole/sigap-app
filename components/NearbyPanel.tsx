@@ -7,7 +7,7 @@ import FacilityVisual from "@/components/FacilityVisual";
 import TombolRute from "@/components/TombolRute";
 import { warnaKategori, warnaKategoriGelap } from "@/lib/category-color";
 import { formatKm } from "@/lib/geo";
-import { ruteGoogle } from "@/lib/rute";
+import { pilihNomorHubungi, ruteGoogle } from "@/lib/rute";
 import type { LokasiView } from "@/lib/types";
 
 interface Props {
@@ -26,8 +26,6 @@ const DESC_PREVIEW_LIMIT = 110;
 const routeUrl = (item: LokasiView, asal?: { lat: number; lng: number } | null) =>
   ruteGoogle({ lat: item.lat, lng: item.lng }, asal, "driving");
 
-const phoneUrl = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
-
 export default function NearbyPanel({ items, selectedId, onPick, radiusKm, active = false, origin, colors }: Props) {
   const [mobileDetailId, setMobileDetailId] = useState<number | null>(null);
   const [expandedDesc, setExpandedDesc] = useState<Record<number, boolean>>({});
@@ -38,6 +36,9 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
   const list = isActive ? items.slice(0, visibleLimit) : [];
   const remaining = isActive ? Math.max(0, items.length - list.length) : 0;
   const mobileDetail = (isActive ? items : []).find((item) => item.id === mobileDetailId) ?? null;
+  const mobileDetailPhone = mobileDetail
+    ? pilihNomorHubungi(mobileDetail.noKontak, mobileDetail.detailFasilitas?.hotlineDarurat)
+    : null;
 
   const header = (
     <div className="border-b border-black/5 bg-[var(--mist)] px-5 py-4 dark:border-white/10">
@@ -138,7 +139,7 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
             )}
             {f.alamat && <p className="mt-2 text-xs leading-relaxed text-[var(--abu)]">{f.alamat}</p>}
             <div className="mt-3 space-y-2 border-t border-black/5 pt-3 dark:border-white/10">
-              <TombolRute tujuan={{ lat: f.lat, lng: f.lng, alamat: f.alamat }} asal={isActive ? origin : null} nama={f.nama} telepon={f.noKontak} ringkas />
+              <TombolRute tujuan={{ lat: f.lat, lng: f.lng, alamat: f.alamat }} asal={isActive ? origin : null} nama={f.nama} telepon={f.noKontak} teleponDarurat={f.detailFasilitas?.hotlineDarurat} ringkas />
               <div className="grid grid-cols-2 gap-2">
                 <button type="button" onClick={() => onPick(f.id)} className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg border border-black/10 px-2.5 py-2 text-xs font-bold text-[var(--tinta)] hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15">
                   <MapPinned size={14} aria-hidden="true" />
@@ -187,8 +188,8 @@ export default function NearbyPanel({ items, selectedId, onPick, radiusKm, activ
             <Navigation size={16} aria-hidden="true" />
             Buka rute
           </a>
-          {mobileDetail.noKontak && (
-            <a href={phoneUrl(mobileDetail.noKontak)} className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-black/10 px-4 py-2 text-sm font-bold text-[var(--tinta)] dark:border-white/15">
+          {mobileDetailPhone && (
+            <a href={`tel:${mobileDetailPhone}`} className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-black/10 px-4 py-2 text-sm font-bold text-[var(--tinta)] dark:border-white/15">
               <Phone size={16} aria-hidden="true" />
               Telepon
             </a>

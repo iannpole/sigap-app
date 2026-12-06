@@ -188,7 +188,7 @@ export default function DaftarLayanan() {
                   <p className="text-xs leading-relaxed text-[var(--abu)]">{item.alamat ?? item.wilayah}</p>
                   {item.jamOperasional && <p className="text-xs font-semibold text-[var(--tinta)]">{item.jamOperasional}</p>}
                   <div className="mt-auto flex flex-col gap-2">
-                    <TombolRute tujuan={{ lat: item.lat, lng: item.lng, alamat: item.alamat }} nama={item.nama} telepon={item.noKontak} />
+                    <TombolRute tujuan={{ lat: item.lat, lng: item.lng, alamat: item.alamat }} nama={item.nama} telepon={item.noKontak} teleponDarurat={item.detailFasilitas?.hotlineDarurat} />
                     <Link
                       href={`/layanan/${item.id}`}
                       className="inline-flex min-h-11 items-center justify-center rounded-xl border border-black/10 px-4 py-2.5 text-sm font-bold text-[var(--tinta)] hover:bg-[var(--mist)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5FD1] dark:border-white/15"
