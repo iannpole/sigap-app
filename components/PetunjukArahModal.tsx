@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Bike, Bus, Car, ExternalLink, Footprints, LocateFixed, MapPin, Navigation, X } from "lucide-react";
+import { Bus, Car, ExternalLink, Footprints, LocateFixed, MapPin, Motorbike, Navigation, X } from "lucide-react";
 import { ruteGoogle, ruteOsm, type Moda } from "@/lib/rute";
 import { distanceKm, formatKm } from "@/lib/geo";
 
@@ -19,7 +19,7 @@ const STORAGE_KEY = "sigap-user-origin";
 
 const MODA_LIST: { id: Moda; label: string; icon: typeof Car; desc: string }[] = [
   { id: "driving", label: "Berkendara", icon: Car, desc: "Mobil / Taksi" },
-  { id: "bicycling", label: "Sepeda / Motor", icon: Bike, desc: "Roda dua" },
+  { id: "two-wheeler", label: "Motor", icon: Motorbike, desc: "Roda dua" },
   { id: "transit", label: "Angkutan Umum", icon: Bus, desc: "Biskita / Angkot" },
   { id: "walking", label: "Jalan Kaki", icon: Footprints, desc: "Rute pejalan" },
 ];

@@ -1,10 +1,10 @@
-export type Moda = "driving" | "walking" | "transit" | "bicycling";
+export type Moda = "driving" | "walking" | "transit" | "two-wheeler";
 
 export const MODA_LABEL: Record<Moda, string> = {
   driving: "Berkendara",
   walking: "Jalan kaki",
   transit: "Angkutan umum",
-  bicycling: "Bersepeda",
+  "two-wheeler": "Motor",
 };
 
 /**
