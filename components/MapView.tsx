@@ -4,7 +4,8 @@ import "leaflet/dist/leaflet.css";
 import L from "leaflet";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Circle, MapContainer, Marker, Popup, TileLayer, useMap, useMapEvents } from "react-leaflet";
+import type { Feature, FeatureCollection } from "geojson";
+import { Circle, GeoJSON, MapContainer, Marker, Popup, TileLayer, useMap, useMapEvents } from "react-leaflet";
 import { Check, Layers, LocateFixed, Maximize2, Minus, Plus } from "lucide-react";
 import FacilityVisual from "@/components/FacilityVisual";
 import TombolRute from "@/components/TombolRute";
@@ -432,12 +433,39 @@ function UserMarker({ user }: { user: Props["user"] }) {
   return <Marker ref={ref} position={[user.lat, user.lng]} icon={userIcon} interactive={false} />;
 }
 
+function BatasBogorLayer({ data, gelap }: { data: FeatureCollection | null; gelap: boolean }) {
+  if (!data) return null;
+  const warnaKab = gelap ? "#5EEAD4" : "#005144";
+  const warnaKota = gelap ? "#6E9BFF" : "#1F5FD1";
+
+  const style = (feature?: Feature): L.PathOptions => {
+    const isKota = feature?.properties?.wilayah === "Kota Bogor";
+    return isKota
+      ? { color: warnaKota, weight: 2.5, opacity: 0.95, fillColor: warnaKota, fillOpacity: gelap ? 0.08 : 0.06 }
+      : { color: warnaKab, weight: 2.2, opacity: 0.85, dashArray: "7 5", fillColor: warnaKab, fillOpacity: gelap ? 0.05 : 0.04 };
+  };
+
+  return <GeoJSON key={gelap ? "batas-dark" : "batas-light"} data={data} style={style} interactive={false} />;
+}
+
 export default function MapView({ facilities, selectedId, onSelect, user, locationActive = false, radiusKm, showUserIndicator = false, focus, onFullscreen, colors }: Props) {
   const [map, setMap] = useState<L.Map | null>(null);
   const [base, setBase] = useState<BaseKey>("standar");
   const [showRadius, setShowRadius] = useState(true);
+  const [showBatas, setShowBatas] = useState(true);
+  const [batasBogor, setBatasBogor] = useState<FeatureCollection | null>(null);
   const [menu, setMenu] = useState(false);
   const [gelap, setGelap] = useState(false);
+  useEffect(() => {
+    const ac = new AbortController();
+    fetch("/batas-bogor.geojson", { signal: ac.signal })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json: FeatureCollection | null) => {
+        if (json?.type === "FeatureCollection") setBatasBogor(json);
+      })
+      .catch(() => {});
+    return () => ac.abort();
+  }, []);
   useEffect(() => {
     const sync = () => setGelap(document.documentElement.classList.contains("dark"));
     sync();
@@ -453,6 +481,7 @@ export default function MapView({ facilities, selectedId, onSelect, user, locati
     <div className="relative h-full w-full">
       <MapContainer ref={setMap} center={[user.lat, user.lng]} zoom={14} zoomControl={false} className="h-full w-full">
         <TileLayer key={`${base}-${gelap}`} url={peta.url} attribution={peta.attr} />
+        {showBatas && <BatasBogorLayer data={batasBogor} gelap={gelap} />}
         {hasIndicator && showRadius && radiusKm !== null && (
           <Circle center={[user.lat, user.lng]} radius={radiusKm * 1000} pathOptions={{ color: "#005144", weight: 1.5, fillColor: "#005144", fillOpacity: 0.07 }} />
         )}
@@ -466,6 +495,21 @@ export default function MapView({ facilities, selectedId, onSelect, user, locati
         />
         <Fit facilities={facilities} /><Focus focus={focus} />
       </MapContainer>
+      {showBatas && batasBogor && (
+        <div
+          aria-label="Legenda batas wilayah Bogor"
+          className="pointer-events-none absolute left-3 top-3 z-[1000] flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl bg-[var(--panel)]/95 px-3 py-2 text-[11px] font-bold text-[var(--tinta)] shadow-card"
+        >
+          <span className="inline-flex items-center gap-1.5">
+            <span className="inline-block w-4 border-t-2 border-dashed border-[#005144] dark:border-[#5EEAD4]" aria-hidden="true" />
+            Kab. Bogor
+          </span>
+          <span className="inline-flex items-center gap-1.5">
+            <span className="inline-block w-4 border-t-2 border-[#1F5FD1] dark:border-[#6E9BFF]" aria-hidden="true" />
+            Kota Bogor
+          </span>
+        </div>
+      )}
       {map && (
         <>
           <div className="absolute right-3 top-3 z-[1000]">
@@ -477,11 +521,10 @@ export default function MapView({ facilities, selectedId, onSelect, user, locati
             {menu && <div className="w-56 rounded-2xl bg-[var(--panel)] p-3 text-xs text-[var(--tinta)] shadow-soft">
               <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--abu)]">Peta Dasar</p>
               {(Object.keys(BASES) as BaseKey[]).map((k) => <button type="button" key={k} onClick={() => setBase(k)} className="flex w-full items-center justify-between rounded-lg px-2 py-2 font-bold hover:bg-[var(--mist)]">{BASES[k].name}{base === k && <Check size={14} className="text-brand dark:text-[#5EEAD4]" />}</button>)}
+              <p className="mb-2 mt-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--abu)]">Lapisan</p>
+              <label className="flex items-center justify-between rounded-lg px-2 py-2 font-bold">Batas wilayah Bogor<input type="checkbox" checked={showBatas} onChange={() => setShowBatas((v) => !v)} /></label>
               {hasIndicator && radiusKm !== null && (
-                <>
-                  <p className="mb-2 mt-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--abu)]">Lapisan</p>
-                  <label className="flex items-center justify-between rounded-lg px-2 py-2 font-bold">Radius {radiusKm} km<input type="checkbox" checked={showRadius} onChange={() => setShowRadius((v) => !v)} /></label>
-                </>
+                <label className="flex items-center justify-between rounded-lg px-2 py-2 font-bold">Radius {radiusKm} km<input type="checkbox" checked={showRadius} onChange={() => setShowRadius((v) => !v)} /></label>
               )}
             </div>}
             <button type="button" aria-label="Pusatkan titik acuan" className={btn} onClick={() => map.flyTo([user.lat, user.lng], 15, { duration: 0.8 })}><LocateFixed size={18} /></button>
